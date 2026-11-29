@@ -6956,13 +6956,32 @@
     "sd_s": 0.060811
    },
    "slope_MEDIUM": {
-    "mean": 0.050921,
-    "sd": 0.049117,
+    "mean": 0.077518,
+    "sd": 0.034219,
     "n_races": 4,
     "last_year": 2025,
-    "source": "track",
-    "mean_s": 0.045876,
-    "sd_s": 0.044251
+    "source": "track + weekend long runs",
+    "mean_s": 0.069837,
+    "sd_s": 0.030829,
+    "history": {
+     "mean": 0.050921,
+     "sd": 0.049117,
+     "source": "track"
+    },
+    "weekend": {
+     "race_key": "2026_22",
+     "sessions": [
+      "fp2"
+     ],
+     "practice_slope_pct": 0.108651,
+     "laps": 145,
+     "runs": 15,
+     "calibration": {
+      "a": 0.0326,
+      "b": 0.3747,
+      "resid_var": 0.0022
+     }
+    }
    },
    "slope_HARD": {
     "mean": 0.027374,
