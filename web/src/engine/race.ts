@@ -21,6 +21,7 @@ export interface RaceResult {
   status: Uint8Array;                   // per lap (index 1..N)
   wetness: Float32Array | null;         // inter ratio per lap, null if dry
   trace?: Float32Array[];               // per car: gap to leader at end of each lap
+  grid?: number[];                      // per car: 1-based starting slot (recorded runs only)
   userCum?: Float64Array;               // user's cumulative time per lap
 }
 
@@ -700,5 +701,5 @@ export function simulateRace(s: RaceSetup, prep: Prepared, seed: number, fallbac
     stints[i][stints[i].length - 1].to = lapsDone[i];
     cars[i] = { pos: k + 1, dnf: dnfLap[i] !== 0, dnfLap: dnfLap[i], time: cum[i], stints: stints[i], parts: parts[i] };
   });
-  return { cars, status, wetness, trace, userCum };
+  return { cars, status, wetness, trace, userCum, grid: opt.record ? Array.from(slotOf, (g) => g + 1) : undefined };
 }

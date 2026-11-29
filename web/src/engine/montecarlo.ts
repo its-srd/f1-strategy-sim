@@ -31,7 +31,7 @@ export interface MCResult {
   chosen: StrategyEval; alternative: StrategyEval | null; candidates: StrategyEval[];
   deltaByLap: { p25: number[]; p50: number[]; p75: number[] } | null;   // chosen - alternative, s (positive = chosen behind)
   // gaps: gap to the leader at the end of each lap (NaN once retired), for the race replay
-  representative: { stints: { code: string; stints: RaceResult["cars"][number]["stints"]; pos: number; dnf: boolean; gaps: number[] }[]; status: number[]; wetness: number[] | null };
+  representative: { stints: { code: string; stints: RaceResult["cars"][number]["stints"]; pos: number; grid: number; dnf: boolean; gaps: number[] }[]; status: number[]; wetness: number[] | null };
   neutralShare: { sc: number; vsc: number; red: number; wet: number };
   wetCallEval: { label: string; yoursExpPts: number; defaultExpPts: number; dExpPts: number; dExpPtsSE: number; dMedianTime: number | null; sims: number } | null;
   warnings: string[];
@@ -249,7 +249,7 @@ export function runMonteCarlo(params: Params, sc: Scenario, onProgress: Progress
     scenario: sc, laps: N, trackName: T.name, sims: S, elapsedMs: Date.now() - t0,
     drivers, chosen, alternative, candidates: [chosenPaired, ...candidates], deltaByLap,
     representative: {
-      stints: setup.cars.map((c, i) => ({ code: c.code, stints: rep!.cars[i].stints, pos: rep!.cars[i].pos, dnf: rep!.cars[i].dnf,
+      stints: setup.cars.map((c, i) => ({ code: c.code, stints: rep!.cars[i].stints, pos: rep!.cars[i].pos, grid: rep!.grid?.[i] ?? 0, dnf: rep!.cars[i].dnf,
         gaps: rep!.trace ? Array.from(rep!.trace[i]).slice(1, N + 1) : [] })).sort((a, b) => a.pos - b.pos),
       status: Array.from(rep!.status).slice(1, N + 1), wetness: rep!.wetness ? Array.from(rep!.wetness).slice(1, N + 1) : null,
     },

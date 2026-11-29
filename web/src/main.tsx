@@ -536,10 +536,10 @@ function Results({ p, r }: { p: Params; r: MCResult }) {
 
       {r.representative.stints[0]?.gaps.length > 0 && <div class="panel reveal" style={{ "--i": 5 }}>
         <h2>Race replay · lap chart<span class="docno">same representative race</span></h2>
-        <div class="sub">The race above, replayed: the timing tower orders cars by their gap to the leader at the end of each lap, and the lap chart beside it draws every car's position as the laps go by. Drag the bar to scrub (SC, VSC and red-flag laps are marked on it); hover a car or a line to find it in the other charts.</div>
+        <div class="sub">The race above, replayed from the starting grid: the timing tower orders cars by their gap to the leader at the end of each lap, and the lap chart beside it draws every car's position as the laps go by. Drag the bar to scrub (SC, VSC and red-flag laps are marked on it); hover a car or a line to find it in the other charts.</div>
         <RaceReplay rows={r.representative.stints.map((s) => {
           const d = r.drivers.find((x) => x.code === s.code), k = d ? top.indexOf(d) : -1;
-          return { code: s.code, user: s.code === me.code, dnf: s.dnf, gaps: s.gaps, stints: s.stints, color: k >= 0 ? colors[k] : undefined, emphasis: k >= 0 };
+          return { code: s.code, user: s.code === me.code, dnf: s.dnf, grid: s.grid, gaps: s.gaps, stints: s.stints, color: k >= 0 ? colors[k] : undefined, emphasis: k >= 0 };
         })}
           laps={r.laps} status={r.representative.status} focus={focus} onFocus={setFocus} />
       </div>}
