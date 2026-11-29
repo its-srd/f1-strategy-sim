@@ -1,0 +1,461 @@
+{
+ "split": "cmp_sim_tune",
+ "years": [
+  "2024"
+ ],
+ "n_races": 18,
+ "n_driver_races": 360,
+ "metrics": {
+  "win": {
+   "brier_model": 0.033771,
+   "brier_grid": 0.034315,
+   "skill_vs_grid": 0.01586,
+   "skill_ci95": [
+    -0.118133,
+    0.131761
+   ]
+  },
+  "podium": {
+   "brier_model": 0.064586,
+   "brier_grid": 0.065269,
+   "skill_vs_grid": 0.010462,
+   "skill_ci95": [
+    -0.094573,
+    0.102802
+   ]
+  },
+  "points": {
+   "brier_model": 0.099782,
+   "brier_grid": 0.13417,
+   "skill_vs_grid": 0.256301,
+   "skill_ci95": [
+    0.181224,
+    0.338223
+   ]
+  },
+  "dnf": {
+   "brier_model": 0.09062,
+   "brier_grid": 0.091157,
+   "skill_vs_grid": 0.005888,
+   "skill_ci95": [
+    -0.034505,
+    0.063051
+   ]
+  },
+  "winner_logloss": {
+   "model": 1.470901,
+   "grid": 1.565348
+  },
+  "rank_corr": {
+   "model": 0.812744,
+   "grid": 0.75184,
+   "pace_only": 0.790588,
+   "grid_pace_avg": 0.801854,
+   "model_minus_grid_ci95": [
+    0.031145,
+    0.088568
+   ],
+   "model_minus_grid_pace_avg_ci95": [
+    0.002557,
+    0.017857
+   ]
+  },
+  "rank_corr_finishers": {
+   "model": 0.871642,
+   "grid": 0.802991,
+   "pace_only": 0.850017,
+   "grid_pace_avg": 0.860966,
+   "model_minus_grid_pace_avg_ci95": [
+    0.002909,
+    0.017795
+   ],
+   "model_minus_grid_ci95": [
+    0.03387,
+    0.097741
+   ]
+  },
+  "position_logloss": 2.351412,
+  "interval80_coverage": 0.869444,
+  "interval80_nominal": 0.875871,
+  "pit_central80": 0.811111,
+  "track_position": {
+   "real_grid_finish_rho": 0.802991,
+   "sim_grid_finish_rho": 0.814479,
+   "real_places_moved": 2.240817,
+   "sim_places_moved": 2.257543
+  }
+ },
+ "favourite_won": 0.5,
+ "pole_won": 0.5,
+ "races": [
+  {
+   "real_grid_finish_rho": 0.931373,
+   "real_places_moved": 1.411765,
+   "sim_grid_finish_rho": 0.858511,
+   "sim_places_moved": 2.030951,
+   "race": "2024_04",
+   "event": "Japanese Grand Prix",
+   "winner": "max_verstappen",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.622,
+   "p_winner": 0.622,
+   "pole": "max_verstappen"
+  },
+  {
+   "real_grid_finish_rho": 0.855392,
+   "real_places_moved": 1.764706,
+   "sim_grid_finish_rho": 0.792933,
+   "sim_places_moved": 2.417933,
+   "race": "2024_05",
+   "event": "Chinese Grand Prix",
+   "winner": "max_verstappen",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.6084,
+   "p_winner": 0.6084,
+   "pole": "max_verstappen"
+  },
+  {
+   "real_grid_finish_rho": 0.805263,
+   "real_places_moved": 2.736842,
+   "sim_grid_finish_rho": 0.812509,
+   "sim_places_moved": 2.178481,
+   "race": "2024_06",
+   "event": "Miami Grand Prix",
+   "winner": "norris",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.6104,
+   "p_winner": 0.0248,
+   "pole": "max_verstappen"
+  },
+  {
+   "real_grid_finish_rho": 0.910526,
+   "real_places_moved": 1.789474,
+   "sim_grid_finish_rho": 0.888346,
+   "sim_places_moved": 1.775811,
+   "race": "2024_07",
+   "event": "Emilia Romagna Grand Prix",
+   "winner": "max_verstappen",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.5484,
+   "p_winner": 0.5484,
+   "pole": "max_verstappen"
+  },
+  {
+   "real_grid_finish_rho": 0.979412,
+   "real_places_moved": 0.5,
+   "sim_grid_finish_rho": 0.859457,
+   "sim_places_moved": 1.967228,
+   "race": "2024_08",
+   "event": "Monaco Grand Prix",
+   "winner": "leclerc",
+   "model_fav": "leclerc",
+   "model_fav_p": 0.5122,
+   "p_winner": 0.5122,
+   "pole": "leclerc"
+  },
+  {
+   "real_grid_finish_rho": 0.947368,
+   "real_places_moved": 1.5,
+   "sim_grid_finish_rho": 0.785613,
+   "sim_places_moved": 2.511983,
+   "race": "2024_10",
+   "event": "Spanish Grand Prix",
+   "winner": "max_verstappen",
+   "model_fav": "norris",
+   "model_fav_p": 0.3688,
+   "p_winner": 0.3602,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.640602,
+   "real_places_moved": 3.2,
+   "sim_grid_finish_rho": 0.888256,
+   "sim_places_moved": 1.752131,
+   "race": "2024_11",
+   "event": "Austrian Grand Prix",
+   "winner": "russell",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.5544,
+   "p_winner": 0.0356,
+   "pole": "max_verstappen"
+  },
+  {
+   "real_grid_finish_rho": 0.787719,
+   "real_places_moved": 2.631579,
+   "sim_grid_finish_rho": 0.825996,
+   "sim_places_moved": 2.238656,
+   "race": "2024_13",
+   "event": "Hungarian Grand Prix",
+   "winner": "piastri",
+   "model_fav": "norris",
+   "model_fav_p": 0.3672,
+   "p_winner": 0.1562,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.722807,
+   "real_places_moved": 2.842105,
+   "sim_grid_finish_rho": 0.790695,
+   "sim_places_moved": 2.54416,
+   "race": "2024_14",
+   "event": "Belgian Grand Prix",
+   "winner": "hamilton",
+   "model_fav": "leclerc",
+   "model_fav_p": 0.3184,
+   "p_winner": 0.0856,
+   "pole": "leclerc"
+  },
+  {
+   "real_grid_finish_rho": 0.846617,
+   "real_places_moved": 2.5,
+   "sim_grid_finish_rho": 0.892251,
+   "sim_places_moved": 1.742548,
+   "race": "2024_15",
+   "event": "Dutch Grand Prix",
+   "winner": "norris",
+   "model_fav": "norris",
+   "model_fav_p": 0.5486,
+   "p_winner": 0.5486,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.884211,
+   "real_places_moved": 1.894737,
+   "sim_grid_finish_rho": 0.89808,
+   "sim_places_moved": 1.72326,
+   "race": "2024_16",
+   "event": "Italian Grand Prix",
+   "winner": "leclerc",
+   "model_fav": "norris",
+   "model_fav_p": 0.5734,
+   "p_winner": 0.074,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.805882,
+   "real_places_moved": 2.125,
+   "sim_grid_finish_rho": 0.759365,
+   "sim_places_moved": 2.59368,
+   "race": "2024_17",
+   "event": "Azerbaijan Grand Prix",
+   "winner": "piastri",
+   "model_fav": "leclerc",
+   "model_fav_p": 0.4822,
+   "p_winner": 0.2514,
+   "pole": "leclerc"
+  },
+  {
+   "real_grid_finish_rho": 0.900929,
+   "real_places_moved": 1.777778,
+   "sim_grid_finish_rho": 0.906311,
+   "sim_places_moved": 1.617714,
+   "race": "2024_18",
+   "event": "Singapore Grand Prix",
+   "winner": "norris",
+   "model_fav": "norris",
+   "model_fav_p": 0.6132,
+   "p_winner": 0.6132,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.601754,
+   "real_places_moved": 3.789474,
+   "sim_grid_finish_rho": 0.656714,
+   "sim_places_moved": 3.097265,
+   "race": "2024_19",
+   "event": "United States Grand Prix",
+   "winner": "leclerc",
+   "model_fav": "norris",
+   "model_fav_p": 0.4956,
+   "p_winner": 0.0974,
+   "pole": "norris"
+  },
+  {
+   "real_grid_finish_rho": 0.848039,
+   "real_places_moved": 1.882353,
+   "sim_grid_finish_rho": 0.691124,
+   "sim_places_moved": 2.935912,
+   "race": "2024_20",
+   "event": "Mexico City Grand Prix",
+   "winner": "sainz",
+   "model_fav": "sainz",
+   "model_fav_p": 0.2946,
+   "p_winner": 0.2946,
+   "pole": "sainz"
+  },
+  {
+   "real_grid_finish_rho": 0.822497,
+   "real_places_moved": 2.222222,
+   "sim_grid_finish_rho": 0.816785,
+   "sim_places_moved": 2.440718,
+   "race": "2024_22",
+   "event": "Las Vegas Grand Prix",
+   "winner": "russell",
+   "model_fav": "sainz",
+   "model_fav_p": 0.3532,
+   "p_winner": 0.257,
+   "pole": "russell"
+  },
+  {
+   "real_grid_finish_rho": 0.742857,
+   "real_places_moved": 2.266667,
+   "sim_grid_finish_rho": 0.861979,
+   "sim_places_moved": 2.05075,
+   "race": "2024_23",
+   "event": "Qatar Grand Prix",
+   "winner": "max_verstappen",
+   "model_fav": "max_verstappen",
+   "model_fav_p": 0.2708,
+   "p_winner": 0.2708,
+   "pole": "russell"
+  },
+  {
+   "real_grid_finish_rho": 0.420588,
+   "real_places_moved": 3.5,
+   "sim_grid_finish_rho": 0.675705,
+   "sim_places_moved": 3.016594,
+   "race": "2024_24",
+   "event": "Abu Dhabi Grand Prix",
+   "winner": "norris",
+   "model_fav": "norris",
+   "model_fav_p": 0.5618,
+   "p_winner": 0.5618,
+   "pole": "norris"
+  }
+ ],
+ "calibration": [
+  {
+   "outcome": "win",
+   "bin": "0%\u20135%",
+   "n": 288,
+   "predicted": 0.004599,
+   "observed": 0.006944
+  },
+  {
+   "outcome": "win",
+   "bin": "5%\u201315%",
+   "n": 31,
+   "predicted": 0.089542,
+   "observed": 0.096774
+  },
+  {
+   "outcome": "win",
+   "bin": "15%\u201330%",
+   "n": 24,
+   "predicted": 0.225058,
+   "observed": 0.208333
+  },
+  {
+   "outcome": "win",
+   "bin": "30%\u201350%",
+   "n": 7,
+   "predicted": 0.392229,
+   "observed": 0.142857
+  },
+  {
+   "outcome": "win",
+   "bin": "50%\u201370%",
+   "n": 10,
+   "predicted": 0.57528,
+   "observed": 0.7
+  },
+  {
+   "outcome": "podium",
+   "bin": "0%\u20135%",
+   "n": 233,
+   "predicted": 0.004555,
+   "observed": 0.0
+  },
+  {
+   "outcome": "podium",
+   "bin": "5%\u201315%",
+   "n": 21,
+   "predicted": 0.086838,
+   "observed": 0.095238
+  },
+  {
+   "outcome": "podium",
+   "bin": "15%\u201330%",
+   "n": 27,
+   "predicted": 0.2112,
+   "observed": 0.259259
+  },
+  {
+   "outcome": "podium",
+   "bin": "30%\u201350%",
+   "n": 30,
+   "predicted": 0.408667,
+   "observed": 0.366667
+  },
+  {
+   "outcome": "podium",
+   "bin": "50%\u201370%",
+   "n": 29,
+   "predicted": 0.606828,
+   "observed": 0.586207
+  },
+  {
+   "outcome": "podium",
+   "bin": "70%\u201390%",
+   "n": 20,
+   "predicted": 0.77773,
+   "observed": 0.85
+  },
+  {
+   "outcome": "points",
+   "bin": "0%\u20135%",
+   "n": 46,
+   "predicted": 0.021426,
+   "observed": 0.0
+  },
+  {
+   "outcome": "points",
+   "bin": "5%\u201315%",
+   "n": 49,
+   "predicted": 0.094759,
+   "observed": 0.040816
+  },
+  {
+   "outcome": "points",
+   "bin": "15%\u201330%",
+   "n": 42,
+   "predicted": 0.221205,
+   "observed": 0.119048
+  },
+  {
+   "outcome": "points",
+   "bin": "30%\u201350%",
+   "n": 40,
+   "predicted": 0.397105,
+   "observed": 0.4
+  },
+  {
+   "outcome": "points",
+   "bin": "50%\u201370%",
+   "n": 35,
+   "predicted": 0.5922,
+   "observed": 0.6
+  },
+  {
+   "outcome": "points",
+   "bin": "70%\u201390%",
+   "n": 109,
+   "predicted": 0.853708,
+   "observed": 0.908257
+  },
+  {
+   "outcome": "points",
+   "bin": "90%\u2013100%",
+   "n": 39,
+   "predicted": 0.908082,
+   "observed": 0.948718
+  },
+  {
+   "outcome": "dnf",
+   "bin": "5%\u201315%",
+   "n": 360,
+   "predicted": 0.096142,
+   "observed": 0.1
+  }
+ ]
+}

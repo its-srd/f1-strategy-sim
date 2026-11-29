@@ -9,6 +9,9 @@ it only does what is due.
    applied, from OpenF1) is published and before the race starts, simulate it
    with the current model and save the forecast untouched in data/forecasts/.
    The qualifying order alone is never used: penalties may still change it.
+   Right after, the ML challenger (model/ml_challenger.py) forecasts the same
+   grid, and the 50/50 blend of the two is saved too (<key>_ml.json,
+   <key>_blend.json). All three are scored after the race.
 4. Rewrite docs/live_record.md (shown on the site's Track record tab).
 5. Publish: if anything changed, commit the results (fitted parameters,
    forecasts, docs) to the GitHub repository and republish the website
@@ -219,7 +222,7 @@ def forecast_next(races: list[dict], now: datetime, data_through: dict) -> str |
             continue
         path = FORECASTS / f"{race['key']}.json"
         if path.exists():
-            return f"{race['name']}: forecast already saved"
+            return f"{race['name']}: forecast already saved" + forecast_ml(race)
         if (race["year"], race["round"]) <= (data_through["year"], data_through["round"]):
             return f"{race['name']}: model already contains this race, no genuine forecast possible"
         grid = build_grid(race)
@@ -240,16 +243,40 @@ def forecast_next(races: list[dict], now: datetime, data_through: dict) -> str |
             "penalties": grid["penalties"], "wet_qualifying": grid["wet_quali"], **pred}, indent=1))
         tmp_in.unlink(); tmp_out.unlink()
         fav = max(pred["drivers"], key=lambda d: d["win"])
-        return f"{race['name']}: forecast saved; favourite {fav['code']} {fav['win']:.0%}"
+        return f"{race['name']}: forecast saved; favourite {fav['code']} {fav['win']:.0%}" + forecast_ml(race)
     return "no upcoming race this season"
 
 
+def forecast_ml(race: dict) -> str:
+    """ML challenger + blend forecast from the simulator's saved grid, if not
+    saved yet. A failure here never blocks the simulator's forecast."""
+    if (FORECASTS / f"{race['key']}_ml.json").exists():
+        return ""
+    try:
+        import contextlib
+        import io
+        import ml_challenger as ML
+        with contextlib.redirect_stdout(io.StringIO()):
+            ML.forecast_live(race["key"])
+        b = json.loads((FORECASTS / f"{race['key']}_blend.json").read_text())
+        fav = max(b["drivers"], key=lambda d: d["win"])
+        return f"; ML + blend forecast saved, blend favourite {fav['code']} {fav['win']:.0%}"
+    except (Exception, SystemExit) as exc:
+        return f"; ML forecast failed ({exc.__class__.__name__}: {exc})"
+
+
 # ------------------------------------------------------------------ score
+def forecast_files():
+    """Saved forecasts: the simulator's <key>.json, and the challenger's
+    <key>_ml.json and blend <key>_blend.json."""
+    return sorted(p for p in FORECASTS.glob("20??_??*.json")
+                  if p.stem.count("_") == 1 or p.stem.endswith(("_ml", "_blend")))
+
 def score_pending() -> list[str]:
     done = []
     res_hist = pd.read_csv(ROOT / "data" / "processed" / "results.csv", dtype={"ClassifiedPosition": str})
     res_hist["RaceKey"] = res_hist["Year"].astype(str) + "_" + res_hist["Round"].astype(str).str.zfill(2)
-    for path in sorted(FORECASTS.glob("20??_??.json")):
+    for path in forecast_files():
         f = json.loads(path.read_text())
         if "score" in f:
             continue
@@ -282,39 +309,57 @@ def score_pending() -> list[str]:
                       "favourite": fav, "favourite_won": fav == winner, "rank_corr": float(rank), "metrics": m,
                       "actual": {c: actual_pos[c] for c in common}, "scored_utc": datetime.now(timezone.utc).isoformat()}
         path.write_text(json.dumps(f, indent=1))
-        done.append(f"{f['race']}: scored; winner {winner} (forecast {f['score']['p_winner']:.0%}), favourite {fav} "
+        done.append(f"{f['race']} ({MODEL_NAME[model_of(path)]}): scored; winner {winner} (forecast {f['score']['p_winner']:.0%}), favourite {fav} "
                     f"{'won' if fav == winner else 'did not win'}")
     return done
 
 
+MODEL_NAME = {"sim": "Simulator", "ml": "ML challenger", "blend": "Blend"}
+
+
+def model_of(path: Path) -> str:
+    return "ml" if path.stem.endswith("_ml") else "blend" if path.stem.endswith("_blend") else "sim"
+
+
 def write_live_record() -> bool:
-    rows = [json.loads(p.read_text()) for p in sorted(FORECASTS.glob("20??_??.json"))]
+    files = forecast_files()
+    rows = [(model_of(p), json.loads(p.read_text())) for p in files]
+    rows.sort(key=lambda r: (r[1]["key"], list(MODEL_NAME).index(r[0])))
     L = ["# Live track record", "",
-         "Forecasts saved automatically **before** each race, from the official starting grid, by a model "
+         "Forecasts saved automatically **before** each race, from the official starting grid, by models "
          "that had not seen the race. Each forecast is scored once the result is published, and never changed "
-         "afterwards. Unlike the backtest, this cannot be tuned after the fact.", ""]
+         "afterwards. Unlike the backtest, this cannot be tuned after the fact.", "",
+         "Three forecasts per race: the **simulator** (the race engine behind this site), the **ML challenger** "
+         "(a ranking model learned from past results, `model/ml_challenger.py`), and the **blend**, the average of "
+         "the two. The challenger and blend start with the 2026 Qatar Grand Prix.", ""]
     if not rows:
         L += ["No forecasts saved yet. The first one is made once the next race's official starting grid is published.", ""]
     else:
-        L += ["| Race | Saved (UTC) | Favourite | Winner | Forecast for the winner | Win / podium / points vs grid | Order match (model / grid) |",
-              "|---|---|---|---|---|---|---|"]
-        sk = {o: [] for o in ("win", "podium", "points")}
-        for f in rows:
+        L += ["| Race | Model | Saved (UTC) | Favourite | Winner | Forecast for the winner | Win / podium / points vs grid | Order match |",
+              "|---|---|---|---|---|---|---|---|"]
+        sk = {m: {o: [] for o in ("win", "podium", "points")} for m in MODEL_NAME}
+        for m, f in rows:
             fav = max(f["drivers"], key=lambda d: d["win"])
             s = f.get("score")
+            head = f"| {f['race']} {f['year']} | {MODEL_NAME[m]} | {f['created_utc'][:16]} | {fav['code']} {fav['win']:.0%} |"
             if not s:
-                L.append(f"| {f['race']} {f['year']} | {f['created_utc'][:16]} | {fav['code']} {fav['win']:.0%} | pending | – | – | – |")
+                L.append(f"{head} pending | – | – | – |")
                 continue
-            for o in sk:
-                sk[o].append(s["metrics"][o])
+            for o in sk[m]:
+                sk[m][o].append(s["metrics"][o])
             skill = " / ".join(f"{1 - s['metrics'][o]['brier_model'] / s['metrics'][o]['brier_grid']:+.0%}" for o in ("win", "podium", "points"))
-            L.append(f"| {f['race']} {f['year']} | {f['created_utc'][:16]} | {fav['code']} {fav['win']:.0%} | {s['winner']} | "
-                     f"{s['p_winner']:.0%} | {skill} | {s['rank_corr']:.2f} |")
-        scored = [f for f in rows if f.get("score")]
-        if scored:
-            tot = " / ".join(f"{1 - np.mean([x['brier_model'] for x in sk[o]]) / np.mean([x['brier_grid'] for x in sk[o]]):+.0%}" for o in sk)
-            L += ["", f"**So far:** {len(scored)} race(s) scored; favourite won {sum(f['score']['favourite_won'] for f in scored)} of {len(scored)}; "
-                  f"win / podium / points vs grid baseline: {tot}. Positive = better than the grid baseline. "
+            L.append(f"{head} {s['winner']} | {s['p_winner']:.0%} | {skill} | {s['rank_corr']:.2f} |")
+        so_far = []
+        for m in MODEL_NAME:
+            scored = [f for mm, f in rows if mm == m and f.get("score")]
+            if not scored:
+                continue
+            tot = " / ".join(f"{1 - np.mean([x['brier_model'] for x in sk[m][o]]) / np.mean([x['brier_grid'] for x in sk[m][o]]):+.0%}"
+                             for o in sk[m])
+            so_far.append(f"- **{MODEL_NAME[m]}:** {len(scored)} race(s) scored; favourite won "
+                          f"{sum(f['score']['favourite_won'] for f in scored)} of {len(scored)}; win / podium / points vs grid baseline: {tot}.")
+        if so_far:
+            L += ["", "**So far** (positive = better than the grid baseline):", "", *so_far, "",
                   "A handful of races says little either way; read this together with the backtest below."]
         L += [""]
     out = ROOT / "docs" / "live_record.md"

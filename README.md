@@ -38,6 +38,7 @@ Structural choices and every sample size are in
 | 3 | Simulation engine (TypeScript, Web Worker) | Done: `web/src/engine/` |
 | 4 | Website | Done: `web/` (static build in `web/dist/`) |
 | – | Backtest | Done: 18 tuning races (2024), 18 practice races (2025) and 14 exam races (2026), see [docs/backtest.md](docs/backtest.md); 13 wet races (2022–2026): the rain model gets tyre choices broadly right but predicts the order no better than ignoring rain |
+| – | ML challenger + blend | Done 2026-11-29: `model/ml_challenger.py`, a ranking model learned from past results. Its 50/50 blend with the simulator beats the simulator alone on win and podium chances over 32 unseen races (small gain). Forecasts saved before every race from Qatar 2026 on, see [docs/backtest.md](docs/backtest.md) |
 | – | Claude explanation panel | Optional proxy in `web/server/`; off unless configured |
 
 ## Layout
@@ -113,6 +114,8 @@ works (GitHub Pages, Cloudflare Pages, Netlify).
    simulates the race with the current model and saves the forecast
    untouched in `data/forecasts/`. It never forecasts from the bare
    qualifying order.
+   The ML challenger and the blend are forecast from the same grid
+   (`<race>_ml.json`, `<race>_blend.json`) and scored alongside it.
 2. **Score:** when the result is published, it compares the forecast with
    what happened and with the grid-only baseline.
 3. **Retrain:** it runs `scripts/update.sh` once a finished race isn't in
