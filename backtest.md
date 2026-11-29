@@ -286,6 +286,57 @@ laps (rule W10) made predictions slightly worse on top of that too-steep penalty
 so it stays off until that slope is calibrated. The website shows the
 real-race figure next to the model's number.
 
+### ML challenger and blend (added 29 Nov 2026)
+
+A second, independent model (`model/ml_challenger.py`) skips the race
+engine and learns the finishing order straight from about 3,900 past
+driver-races. It uses only what is known before the race: grid slot, dry
+qualifying gap, and team and driver race-pace form, retirement rates and
+how much the circuit shuffles the grid, all from earlier races. Retirements
+come from a logistic model. The finishing order comes from a Plackett–Luce
+ranking model fitted on the first 3 places of each race (fitting the whole
+order let the noisy midfield flatten the gaps at the front), with its
+strengths scaled by 1.25. Each race is predicted by a model trained only on
+races before it, on exactly the races and with the same scorer as the
+simulator above. The **blend** is the average of the two models'
+probabilities.
+
+Choices: the form half-life (3 races) on 2024; the top-3 fit and the 1.25
+scale on 2025, out of 15 combinations. The 2026 exam was scored with
+those settings unchanged. It had also been scored once with the first
+version, which was too cautious at the front.
+
+| Races | Model | Win | Podium | Points | Position score | Full order |
+|---|---|---|---|---|---|---|
+| 2024 (tuning) | Simulator | +2% | +1% | +26% | 2.351 | 0.813 |
+| | ML challenger | −4% | −3% | +26% | 2.441 | 0.809 |
+| | Blend | 0% | +1% | +27% | **2.345** | 0.814 |
+| 2025 (practice) | Simulator | −2% | +1% | 0% | 2.486 | 0.648 |
+| | ML challenger | +5% | +4% | +4% | 2.471 | 0.668 |
+| | Blend | +3% | +4% | +4% | **2.435** | 0.662 |
+| 2026 (exam) | Simulator | −9% | +7% | +9% | 2.373 | 0.704 |
+| | ML challenger | +1% | +11% | +7% | 2.456 | 0.705 |
+| | Blend | −1% | **+11%** | +9% | **2.372** | 0.704 |
+
+Win / podium / points are Brier skill against the grid-only baseline.
+Position score is the log-loss of the whole position distribution,
+retirement included (lower is better).
+
+Blend against simulator, paired race by race (2,000 resamples of races):
+
+| Races | Win | Podium | Points | Position score |
+|---|---|---|---|---|
+| 2025 (18) | better in 90% of resamples | 91% | 93% | **99%** |
+| 2026 (14) | 95% | 96% | 59% | 52% |
+| 2025 + 2026 (32) | **98%** (95% interval starts at zero) | **98%** (interval above zero) | 92% | 95% |
+
+**In plain English:** the blend is a small but real improvement over the
+simulator alone on win and podium chances, and level or better on the rest.
+The ML model on its own is good at the front and weaker further back.
+Neither model has solved winners yet: against the grid the blend is level on
+wins in 2026, not ahead. From the 2026 Qatar Grand Prix, all three forecasts
+are saved before each race and scored in the live record above.
+
 ## What the improvements were
 
 | Code | Change | Why the data supported it |
@@ -334,6 +385,8 @@ cd .. && .venv/bin/python model/score_backtest.py dev       # `tune` for 2024
 .venv/bin/python model/strategy_pairs.py
 cd web && PATH="$HOME/.local/node/bin:$PATH" node --experimental-strip-types scripts/strategy-check.ts 1000
 cd .. && .venv/bin/python model/score_strategy.py
+# ML challenger + blend: walk-forward predictions next to the simulator's, scored on all three splits (~8 min)
+.venv/bin/python model/ml_challenger.py                     # `tune` for the 2024 settings search
 # after-review tests
 .venv/bin/python scripts/export_practice.py                 # weekend long runs (Practice 2 / Sprint)
 .venv/bin/python model/practice_wear.py                     # measure them; practice_wear.evaluate() for the test
