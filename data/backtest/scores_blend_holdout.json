@@ -7,30 +7,30 @@
  "n_driver_races": 307,
  "metrics": {
   "win": {
-   "brier_model": 0.024517,
+   "brier_model": 0.024807,
    "brier_grid": 0.024171,
-   "skill_vs_grid": -0.014351,
+   "skill_vs_grid": -0.026333,
    "skill_ci95": [
-    -0.22609,
-    0.147921
+    -0.249176,
+    0.140745
    ]
   },
   "podium": {
-   "brier_model": 0.064898,
+   "brier_model": 0.064943,
    "brier_grid": 0.073115,
-   "skill_vs_grid": 0.112386,
+   "skill_vs_grid": 0.11178,
    "skill_ci95": [
-    0.01343,
-    0.196123
+    0.012493,
+    0.19595
    ]
   },
   "points": {
-   "brier_model": 0.147084,
+   "brier_model": 0.147096,
    "brier_grid": 0.161199,
-   "skill_vs_grid": 0.087564,
+   "skill_vs_grid": 0.087489,
    "skill_ci95": [
-    -0.01279,
-    0.195399
+    -0.013792,
+    0.195625
    ]
   },
   "dnf": {
@@ -43,41 +43,41 @@
    ]
   },
   "winner_logloss": {
-   "model": 1.139711,
+   "model": 1.152788,
    "grid": 1.548817
   },
   "rank_corr": {
-   "model": 0.704285,
+   "model": 0.704767,
    "grid": 0.646004,
-   "pace_only": 0.713693,
-   "grid_pace_avg": 0.695022,
+   "pace_only": 0.711989,
+   "grid_pace_avg": 0.693574,
    "model_minus_grid_ci95": [
-    0.014609,
-    0.096897
+    0.01304,
+    0.099054
    ],
    "model_minus_grid_pace_avg_ci95": [
-    -0.006219,
-    0.023914
+    -0.006766,
+    0.027347
    ]
   },
   "rank_corr_finishers": {
-   "model": 0.840227,
+   "model": 0.840655,
    "grid": 0.770174,
-   "pace_only": 0.842682,
-   "grid_pace_avg": 0.828458,
+   "pace_only": 0.834709,
+   "grid_pace_avg": 0.826362,
    "model_minus_grid_pace_avg_ci95": [
-    0.001124,
-    0.02219
+    0.002004,
+    0.02579
    ],
    "model_minus_grid_ci95": [
-    0.031989,
-    0.105085
+    0.030701,
+    0.106706
    ]
   },
-  "position_logloss": 2.371936,
-  "interval80_coverage": 0.892508,
-  "interval80_nominal": 0.934338,
-  "pit_central80": 0.729642
+  "position_logloss": 2.363999,
+  "interval80_coverage": 0.882736,
+  "interval80_nominal": 0.933642,
+  "pit_central80": 0.736156
  },
  "favourite_won": 0.714286,
  "pole_won": 0.714286,
@@ -91,8 +91,8 @@
    "event": "Miami Grand Prix",
    "winner": "antonelli",
    "model_fav": "antonelli",
-   "model_fav_p": 0.603,
-   "p_winner": 0.603,
+   "model_fav_p": 0.60105,
+   "p_winner": 0.60105,
    "pole": "antonelli"
   },
   {
@@ -104,8 +104,8 @@
    "event": "Monaco Grand Prix",
    "winner": "antonelli",
    "model_fav": "antonelli",
-   "model_fav_p": 0.6329,
-   "p_winner": 0.6329,
+   "model_fav_p": 0.63745,
+   "p_winner": 0.63745,
    "pole": "antonelli"
   },
   {
@@ -117,8 +117,8 @@
    "event": "Barcelona Grand Prix",
    "winner": "hamilton",
    "model_fav": "russell",
-   "model_fav_p": 0.5373,
-   "p_winner": 0.1307,
+   "model_fav_p": 0.5352,
+   "p_winner": 0.1282,
    "pole": "russell"
   },
   {
@@ -130,8 +130,8 @@
    "event": "Austrian Grand Prix",
    "winner": "russell",
    "model_fav": "russell",
-   "model_fav_p": 0.53505,
-   "p_winner": 0.53505,
+   "model_fav_p": 0.5309,
+   "p_winner": 0.5309,
    "pole": "russell"
   },
   {
@@ -143,8 +143,8 @@
    "event": "British Grand Prix",
    "winner": "leclerc",
    "model_fav": "antonelli",
-   "model_fav_p": 0.5612,
-   "p_winner": 0.19645,
+   "model_fav_p": 0.55805,
+   "p_winner": 0.19445,
    "pole": "antonelli"
   },
   {
@@ -156,8 +156,8 @@
    "event": "Belgian Grand Prix",
    "winner": "antonelli",
    "model_fav": "antonelli",
-   "model_fav_p": 0.50525,
-   "p_winner": 0.50525,
+   "model_fav_p": 0.4977,
+   "p_winner": 0.4977,
    "pole": "antonelli"
   },
   {
@@ -169,8 +169,8 @@
    "event": "Hungarian Grand Prix",
    "winner": "norris",
    "model_fav": "norris",
-   "model_fav_p": 0.3646,
-   "p_winner": 0.3646,
+   "model_fav_p": 0.36055,
+   "p_winner": 0.36055,
    "pole": "norris"
   },
   {
@@ -182,8 +182,8 @@
    "event": "Dutch Grand Prix",
    "winner": "norris",
    "model_fav": "norris",
-   "model_fav_p": 0.40695,
-   "p_winner": 0.40695,
+   "model_fav_p": 0.3987,
+   "p_winner": 0.3987,
    "pole": "norris"
   },
   {
@@ -195,8 +195,8 @@
    "event": "Italian Grand Prix",
    "winner": "antonelli",
    "model_fav": "russell",
-   "model_fav_p": 0.32,
-   "p_winner": 0.075,
+   "model_fav_p": 0.31495,
+   "p_winner": 0.07595,
    "pole": "gasly"
   },
   {
@@ -208,8 +208,8 @@
    "event": "Azerbaijan Grand Prix",
    "winner": "russell",
    "model_fav": "russell",
-   "model_fav_p": 0.6662,
-   "p_winner": 0.6662,
+   "model_fav_p": 0.65335,
+   "p_winner": 0.65335,
    "pole": "russell"
   },
   {
@@ -221,8 +221,8 @@
    "event": "Singapore Grand Prix",
    "winner": "max_verstappen",
    "model_fav": "max_verstappen",
-   "model_fav_p": 0.50565,
-   "p_winner": 0.50565,
+   "model_fav_p": 0.50225,
+   "p_winner": 0.50225,
    "pole": "max_verstappen"
   },
   {
@@ -234,8 +234,8 @@
    "event": "United States Grand Prix",
    "winner": "antonelli",
    "model_fav": "antonelli",
-   "model_fav_p": 0.336,
-   "p_winner": 0.336,
+   "model_fav_p": 0.3254,
+   "p_winner": 0.3254,
    "pole": "antonelli"
   },
   {
@@ -247,8 +247,8 @@
    "event": "Mexico City Grand Prix",
    "winner": "max_verstappen",
    "model_fav": "hamilton",
-   "model_fav_p": 0.34865,
-   "p_winner": 0.10405,
+   "model_fav_p": 0.3493,
+   "p_winner": 0.104,
    "pole": "hamilton"
   },
   {
@@ -260,8 +260,8 @@
    "event": "Las Vegas Grand Prix",
    "winner": "max_verstappen",
    "model_fav": "max_verstappen",
-   "model_fav_p": 0.33875,
-   "p_winner": 0.33875,
+   "model_fav_p": 0.32005,
+   "p_winner": 0.32005,
    "pole": "max_verstappen"
   }
  ],
@@ -269,127 +269,127 @@
   {
    "outcome": "win",
    "bin": "0%\u20135%",
-   "n": 243,
-   "predicted": 0.004633,
+   "n": 241,
+   "predicted": 0.004374,
    "observed": 0.0
   },
   {
    "outcome": "win",
    "bin": "5%\u201315%",
-   "n": 34,
-   "predicted": 0.091401,
-   "observed": 0.088235
+   "n": 35,
+   "predicted": 0.0883,
+   "observed": 0.085714
   },
   {
    "outcome": "win",
    "bin": "15%\u201330%",
-   "n": 16,
-   "predicted": 0.194066,
-   "observed": 0.0625
+   "n": 17,
+   "predicted": 0.192374,
+   "observed": 0.058824
   },
   {
    "outcome": "win",
    "bin": "30%\u201350%",
-   "n": 6,
-   "predicted": 0.352492,
-   "observed": 0.666667
+   "n": 7,
+   "predicted": 0.366664,
+   "observed": 0.714286
   },
   {
    "outcome": "win",
    "bin": "50%\u201370%",
-   "n": 8,
-   "predicted": 0.568319,
-   "observed": 0.75
+   "n": 7,
+   "predicted": 0.574036,
+   "observed": 0.714286
   },
   {
    "outcome": "podium",
    "bin": "0%\u20135%",
    "n": 205,
-   "predicted": 0.003553,
+   "predicted": 0.003605,
    "observed": 0.0
   },
   {
    "outcome": "podium",
    "bin": "5%\u201315%",
    "n": 14,
-   "predicted": 0.100586,
+   "predicted": 0.104314,
    "observed": 0.214286
   },
   {
    "outcome": "podium",
    "bin": "15%\u201330%",
-   "n": 31,
-   "predicted": 0.22044,
-   "observed": 0.16129
+   "n": 30,
+   "predicted": 0.2195,
+   "observed": 0.166667
   },
   {
    "outcome": "podium",
    "bin": "30%\u201350%",
-   "n": 20,
-   "predicted": 0.404753,
-   "observed": 0.55
+   "n": 22,
+   "predicted": 0.403411,
+   "observed": 0.5
   },
   {
    "outcome": "podium",
    "bin": "50%\u201370%",
-   "n": 22,
-   "predicted": 0.598589,
-   "observed": 0.454545
+   "n": 21,
+   "predicted": 0.602298,
+   "observed": 0.47619
   },
   {
    "outcome": "podium",
    "bin": "70%\u201390%",
    "n": 15,
-   "predicted": 0.784387,
+   "predicted": 0.77948,
    "observed": 0.866667
   },
   {
    "outcome": "points",
    "bin": "0%\u20135%",
-   "n": 79,
-   "predicted": 0.011688,
-   "observed": 0.050633
+   "n": 77,
+   "predicted": 0.011366,
+   "observed": 0.038961
   },
   {
    "outcome": "points",
    "bin": "5%\u201315%",
-   "n": 27,
-   "predicted": 0.090902,
-   "observed": 0.222222
+   "n": 29,
+   "predicted": 0.090947,
+   "observed": 0.275862
   },
   {
    "outcome": "points",
    "bin": "15%\u201330%",
    "n": 21,
-   "predicted": 0.214476,
-   "observed": 0.190476
+   "predicted": 0.217329,
+   "observed": 0.142857
   },
   {
    "outcome": "points",
    "bin": "30%\u201350%",
-   "n": 29,
-   "predicted": 0.397309,
-   "observed": 0.413793
+   "n": 28,
+   "predicted": 0.39328,
+   "observed": 0.428571
   },
   {
    "outcome": "points",
    "bin": "50%\u201370%",
-   "n": 30,
-   "predicted": 0.591228,
-   "observed": 0.566667
+   "n": 32,
+   "predicted": 0.588392,
+   "observed": 0.53125
   },
   {
    "outcome": "points",
    "bin": "70%\u201390%",
-   "n": 115,
-   "predicted": 0.846394,
-   "observed": 0.791304
+   "n": 114,
+   "predicted": 0.847026,
+   "observed": 0.798246
   },
   {
    "outcome": "points",
    "bin": "90%\u2013100%",
    "n": 6,
-   "predicted": 0.920642,
+   "predicted": 0.9203,
    "observed": 1.0
   },
   {

@@ -70,6 +70,11 @@ def one_step(car: pd.DataFrame, omega: float, sigma: float) -> pd.Series:
 def grid_effect(sk: dict, dr: pd.DataFrame, res: pd.DataFrame, form: dict) -> dict:
     """How much does a starting position say about a car's pace that weekend?
 
+    Leaky by construction: the prior uses each driver's skill for the whole
+    season, which already includes the race being explained. Exported only
+    as a fallback; the engine uses the leak-free refit from
+    model/calibrate_pace.py, and the backtest skips any race without one.
+
     For each driver-race: prior = car forecast before the race + driver's
     skill that season. Expected slot = rank of the prior among the starters.
     The regression of (actual race pace - prior) on (actual grid slot -
@@ -105,6 +110,9 @@ def grid_effect(sk: dict, dr: pd.DataFrame, res: pd.DataFrame, form: dict) -> di
 
 def quali_effect(sk: dict, dr: pd.DataFrame, quali: pd.DataFrame, form: dict) -> dict | None:
     """Blend of season form and this weekend's qualifying gap (I4).
+
+    Same caveat as grid_effect: the whole-season skill in the prior makes
+    this leaky; model/calibrate_pace.py holds the version the engine uses.
 
     For each driver-race with a dry qualifying lap: prior = car forecast
     before the race + driver's skill that season; q = qualifying gap to the

@@ -23,9 +23,12 @@ for (const key of readdirSync(root).filter((k) => /^\d{4}_\d{2}$/.test(k) && k.s
     global: L("global.json"), grid: L("grid_2026.json"), meta: L("meta.json"),
     calibration: JSON.parse(readFileSync(new URL("../../data/params/calibration.json", import.meta.url), "utf8")) };
   // A season is scored with the pace blend fitted on earlier seasons only.
+  // Without one, the race is skipped: the in-model blend in global.json
+  // (model/car_form.py) uses each driver's whole-season skill, so its prior
+  // already knows the race it explains.
   const fwd = params.calibration?.pace_blend_forward?.[key.slice(0, 4)];
+  if (!NO_WEEKEND_INFO && !fwd) { console.log(`${key}: no pace blend fitted on earlier seasons, skipped`); continue; }
   if (params.calibration && fwd) params.calibration = { ...params.calibration, pace_blend: fwd };
-  else if (params.calibration && key.slice(0, 4) !== "2026") delete params.calibration.pace_blend;
   // I5: the season's form spread as it stood before this race.
   if (params.calibration) params.calibration.season_form_ratio = params.calibration.season_form?.per_race?.[key]?.ratio ?? 1;
   const t = params.tracks[race.track];

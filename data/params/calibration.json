@@ -69,85 +69,114 @@
  "rival_switch_spread": false,
  "rival_switch_spread_note": "W10, chosen on the wet-race backtest. Rival switch laps spread like real teams' (SD 1.1 laps, 23 transitions) made wet predictions slightly worse (rank correlation 0.615 vs 0.618 with a rain window, winner log-loss 1.49 vs 1.44; 1.57 vs 1.38 with the real conditions replayed), because the model punishes a late switch about 3-4 times harder than real races show (W3 slope is assumed, not fitted). Off until that slope is calibrated.",
  "pace_blend": {
-  "n_driver_races": 687,
-  "n_races": 36,
+  "n_driver_races": 991,
+  "n_races": 52,
   "seasons": [
+   2023,
    2024,
    2025
   ],
   "quali": {
-   "weight_prior": 0.633873,
-   "weight_quali": 0.35935,
+   "weight_prior": 0.660426,
+   "weight_quali": 0.311251,
    "se": [
-    0.032352,
-    0.029609
+    0.026209,
+    0.022301
    ],
-   "form_sd_after_quali_pct": 0.298903,
-   "form_sd_prior_only_pct": 0.354107,
-   "quali_gap_clip_pct": 4.564698,
-   "n_driver_races": 644
+   "form_sd_after_quali_pct": 0.292183,
+   "form_sd_prior_only_pct": 0.344272,
+   "quali_gap_clip_pct": 4.73955,
+   "n_driver_races": 884
   },
   "grid": {
-   "pct_per_grid_place": 0.042071,
-   "se": 0.002954,
-   "form_sd_before_grid_pct": 0.348842,
-   "form_sd_after_grid_pct": 0.303939,
-   "n_driver_races": 686
+   "pct_per_grid_place": 0.039795,
+   "se": 0.002298,
+   "form_sd_before_grid_pct": 0.346343,
+   "form_sd_after_grid_pct": 0.302099,
+   "n_driver_races": 989
   },
   "note": "I2/I4 refitted on as-of priors (docs/assumptions.md); used by the website and the exam"
  },
  "pace_blend_forward": {
-  "2025": {
-   "n_driver_races": 345,
-   "n_races": 18,
+  "2024": {
+   "n_driver_races": 304,
+   "n_races": 16,
    "seasons": [
+    2023
+   ],
+   "quali": {
+    "weight_prior": 0.667898,
+    "weight_quali": 0.243497,
+    "se": [
+     0.045449,
+     0.031743
+    ],
+    "form_sd_after_quali_pct": 0.263722,
+    "form_sd_prior_only_pct": 0.316528,
+    "quali_gap_clip_pct": 5.185193,
+    "n_driver_races": 240
+   },
+   "grid": {
+    "pct_per_grid_place": 0.035869,
+    "se": 0.003623,
+    "form_sd_before_grid_pct": 0.340648,
+    "form_sd_after_grid_pct": 0.297031,
+    "n_driver_races": 303
+   }
+  },
+  "2025": {
+   "n_driver_races": 649,
+   "n_races": 34,
+   "seasons": [
+    2023,
     2024
    ],
    "quali": {
-    "weight_prior": 0.671831,
-    "weight_quali": 0.317471,
+    "weight_prior": 0.685484,
+    "weight_quali": 0.276784,
     "se": [
-     0.040965,
-     0.036304
+     0.029876,
+     0.024041
     ],
-    "form_sd_after_quali_pct": 0.286361,
-    "form_sd_prior_only_pct": 0.340497,
-    "quali_gap_clip_pct": 4.938171,
-    "n_driver_races": 323
+    "form_sd_after_quali_pct": 0.27866,
+    "form_sd_prior_only_pct": 0.330482,
+    "quali_gap_clip_pct": 5.037673,
+    "n_driver_races": 563
    },
    "grid": {
-    "pct_per_grid_place": 0.048974,
-    "se": 0.004339,
-    "form_sd_before_grid_pct": 0.336588,
-    "form_sd_after_grid_pct": 0.281594,
-    "n_driver_races": 344
+    "pct_per_grid_place": 0.041493,
+    "se": 0.0028,
+    "form_sd_before_grid_pct": 0.338486,
+    "form_sd_after_grid_pct": 0.29017,
+    "n_driver_races": 647
    }
   },
   "2026": {
-   "n_driver_races": 687,
-   "n_races": 36,
+   "n_driver_races": 991,
+   "n_races": 52,
    "seasons": [
+    2023,
     2024,
     2025
    ],
    "quali": {
-    "weight_prior": 0.633873,
-    "weight_quali": 0.35935,
+    "weight_prior": 0.660426,
+    "weight_quali": 0.311251,
     "se": [
-     0.032352,
-     0.029609
+     0.026209,
+     0.022301
     ],
-    "form_sd_after_quali_pct": 0.298903,
-    "form_sd_prior_only_pct": 0.354107,
-    "quali_gap_clip_pct": 4.564698,
-    "n_driver_races": 644
+    "form_sd_after_quali_pct": 0.292183,
+    "form_sd_prior_only_pct": 0.344272,
+    "quali_gap_clip_pct": 4.73955,
+    "n_driver_races": 884
    },
    "grid": {
-    "pct_per_grid_place": 0.042071,
-    "se": 0.002954,
-    "form_sd_before_grid_pct": 0.348842,
-    "form_sd_after_grid_pct": 0.303939,
-    "n_driver_races": 686
+    "pct_per_grid_place": 0.039795,
+    "se": 0.002298,
+    "form_sd_before_grid_pct": 0.346343,
+    "form_sd_after_grid_pct": 0.302099,
+    "n_driver_races": 989
    }
   }
  },
@@ -192,237 +221,363 @@
  "season_form": {
   "note": "I5: the target season's own form spread (form + qualifying leave this much race pace unexplained), blended with the long-run value by driver-races so far; per_race = as of each backtest race",
   "current": {
-   "sd": 0.439059,
-   "ratio": 1.468902,
-   "season_sd": 0.464225,
-   "n": 273,
-   "weight": 0.81982,
+   "sd": 0.433862,
+   "ratio": 1.484895,
+   "season_sd": 0.458998,
+   "n": 275,
+   "weight": 0.820896,
    "season": 2026
   },
   "per_race": {
-   "2025_05": {
-    "sd": 0.286361,
+   "2024_04": {
+    "sd": 0.263722,
     "ratio": 1.0,
-    "season_sd": 0.286361,
+    "season_sd": 0.263722,
+    "n": 0,
+    "weight": 0.0
+   },
+   "2024_05": {
+    "sd": 0.294082,
+    "ratio": 1.115119,
+    "season_sd": 0.378065,
+    "n": 18,
+    "weight": 0.230769
+   },
+   "2024_06": {
+    "sd": 0.287106,
+    "ratio": 1.088666,
+    "season_sd": 0.320573,
+    "n": 38,
+    "weight": 0.387755
+   },
+   "2024_07": {
+    "sd": 0.274788,
+    "ratio": 1.041959,
+    "season_sd": 0.285784,
+    "n": 58,
+    "weight": 0.491525
+   },
+   "2024_08": {
+    "sd": 0.274124,
+    "ratio": 1.039443,
+    "season_sd": 0.281964,
+    "n": 77,
+    "weight": 0.562044
+   },
+   "2024_10": {
+    "sd": 0.302872,
+    "ratio": 1.148451,
+    "season_sd": 0.325642,
+    "n": 93,
+    "weight": 0.607843
+   },
+   "2024_11": {
+    "sd": 0.311819,
+    "ratio": 1.182377,
+    "season_sd": 0.334559,
+    "n": 113,
+    "weight": 0.653179
+   },
+   "2024_13": {
+    "sd": 0.299497,
+    "ratio": 1.135653,
+    "season_sd": 0.314306,
+    "n": 133,
+    "weight": 0.689119
+   },
+   "2024_14": {
+    "sd": 0.295762,
+    "ratio": 1.121491,
+    "season_sd": 0.307417,
+    "n": 153,
+    "weight": 0.71831
+   },
+   "2024_15": {
+    "sd": 0.295762,
+    "ratio": 1.121491,
+    "season_sd": 0.307417,
+    "n": 153,
+    "weight": 0.71831
+   },
+   "2024_16": {
+    "sd": 0.291772,
+    "ratio": 1.106362,
+    "season_sd": 0.300943,
+    "n": 172,
+    "weight": 0.741379
+   },
+   "2024_17": {
+    "sd": 0.290183,
+    "ratio": 1.100336,
+    "season_sd": 0.298011,
+    "n": 191,
+    "weight": 0.760956
+   },
+   "2024_18": {
+    "sd": 0.297217,
+    "ratio": 1.127008,
+    "season_sd": 0.306073,
+    "n": 211,
+    "weight": 0.778598
+   },
+   "2024_19": {
+    "sd": 0.291704,
+    "ratio": 1.106101,
+    "season_sd": 0.298543,
+    "n": 231,
+    "weight": 0.793814
+   },
+   "2024_20": {
+    "sd": 0.29233,
+    "ratio": 1.108477,
+    "season_sd": 0.298789,
+    "n": 250,
+    "weight": 0.806452
+   },
+   "2024_22": {
+    "sd": 0.291889,
+    "ratio": 1.106802,
+    "season_sd": 0.29783,
+    "n": 268,
+    "weight": 0.817073
+   },
+   "2024_23": {
+    "sd": 0.289369,
+    "ratio": 1.097249,
+    "season_sd": 0.294431,
+    "n": 288,
+    "weight": 0.827586
+   },
+   "2024_24": {
+    "sd": 0.292887,
+    "ratio": 1.110588,
+    "season_sd": 0.298289,
+    "n": 305,
+    "weight": 0.835616
+   },
+   "2025_05": {
+    "sd": 0.27866,
+    "ratio": 1.0,
+    "season_sd": 0.27866,
     "n": 0,
     "weight": 0.0
    },
    "2025_06": {
-    "sd": 0.285682,
-    "ratio": 0.997628,
-    "season_sd": 0.283406,
+    "sd": 0.284096,
+    "ratio": 1.019506,
+    "season_sd": 0.301508,
     "n": 18,
     "weight": 0.230769
    },
    "2025_07": {
-    "sd": 0.324305,
-    "ratio": 1.132505,
-    "season_sd": 0.380653,
+    "sd": 0.323429,
+    "ratio": 1.160656,
+    "season_sd": 0.388348,
     "n": 35,
     "weight": 0.368421
    },
    "2025_08": {
-    "sd": 0.305711,
-    "ratio": 1.067573,
-    "season_sd": 0.325867,
+    "sd": 0.304074,
+    "ratio": 1.091199,
+    "season_sd": 0.330024,
     "n": 54,
     "weight": 0.473684
    },
    "2025_09": {
-    "sd": 0.347366,
-    "ratio": 1.213036,
-    "season_sd": 0.390434,
+    "sd": 0.350552,
+    "ratio": 1.257992,
+    "season_sd": 0.400084,
     "n": 73,
     "weight": 0.548872
    },
    "2025_10": {
-    "sd": 0.345285,
-    "ratio": 1.205769,
-    "season_sd": 0.378808,
+    "sd": 0.350262,
+    "ratio": 1.25695,
+    "season_sd": 0.389938,
     "n": 92,
     "weight": 0.605263
    },
    "2025_11": {
-    "sd": 0.339831,
-    "ratio": 1.186724,
-    "season_sd": 0.365271,
+    "sd": 0.3456,
+    "ratio": 1.240221,
+    "season_sd": 0.376598,
     "n": 112,
     "weight": 0.651163
    },
    "2025_14": {
-    "sd": 0.3392,
-    "ratio": 1.18452,
-    "season_sd": 0.361152,
+    "sd": 0.344333,
+    "ratio": 1.235672,
+    "season_sd": 0.370937,
     "n": 129,
     "weight": 0.68254
    },
    "2025_15": {
-    "sd": 0.336709,
-    "ratio": 1.17582,
-    "season_sd": 0.354972,
+    "sd": 0.342144,
+    "ratio": 1.227817,
+    "season_sd": 0.364599,
     "n": 149,
     "weight": 0.712919
    },
    "2025_16": {
-    "sd": 0.33122,
-    "ratio": 1.156652,
-    "season_sd": 0.345834,
+    "sd": 0.336759,
+    "ratio": 1.208495,
+    "season_sd": 0.355214,
     "n": 168,
     "weight": 0.736842
    },
    "2025_17": {
-    "sd": 0.322506,
-    "ratio": 1.126221,
-    "season_sd": 0.333274,
+    "sd": 0.327479,
+    "ratio": 1.175192,
+    "season_sd": 0.341668,
     "n": 187,
     "weight": 0.757085
    },
    "2025_18": {
-    "sd": 0.323969,
-    "ratio": 1.131329,
-    "season_sd": 0.334127,
+    "sd": 0.328439,
+    "ratio": 1.178637,
+    "season_sd": 0.341577,
     "n": 206,
     "weight": 0.774436
    },
    "2025_19": {
-    "sd": 0.319219,
-    "ratio": 1.114742,
-    "season_sd": 0.327389,
+    "sd": 0.323732,
+    "ratio": 1.161744,
+    "season_sd": 0.33468,
     "n": 226,
     "weight": 0.79021
    },
    "2025_20": {
-    "sd": 0.314653,
-    "ratio": 1.098799,
-    "season_sd": 0.321229,
+    "sd": 0.318401,
+    "ratio": 1.142613,
+    "season_sd": 0.327435,
     "n": 244,
     "weight": 0.802632
    },
    "2025_21": {
-    "sd": 0.311766,
-    "ratio": 1.088715,
-    "season_sd": 0.317276,
+    "sd": 0.314571,
+    "ratio": 1.12887,
+    "season_sd": 0.322204,
     "n": 263,
     "weight": 0.814241
    },
    "2025_22": {
-    "sd": 0.314359,
-    "ratio": 1.097772,
-    "season_sd": 0.32002,
+    "sd": 0.317125,
+    "ratio": 1.138035,
+    "season_sd": 0.324748,
     "n": 281,
     "weight": 0.824047
    },
    "2025_23": {
-    "sd": 0.314359,
-    "ratio": 1.097772,
-    "season_sd": 0.32002,
+    "sd": 0.317125,
+    "ratio": 1.138035,
+    "season_sd": 0.324748,
     "n": 281,
     "weight": 0.824047
    },
    "2025_24": {
-    "sd": 0.312554,
-    "ratio": 1.091468,
-    "season_sd": 0.317517,
+    "sd": 0.315566,
+    "ratio": 1.132439,
+    "season_sd": 0.322418,
     "n": 301,
     "weight": 0.833795
    },
    "2026_04": {
-    "sd": 0.298903,
+    "sd": 0.292183,
     "ratio": 1.0,
-    "season_sd": 0.298903,
+    "season_sd": 0.292183,
     "n": 0,
     "weight": 0.0
    },
    "2026_06": {
-    "sd": 0.332972,
-    "ratio": 1.11398,
-    "season_sd": 0.437719,
+    "sd": 0.330795,
+    "ratio": 1.13215,
+    "season_sd": 0.446799,
     "n": 16,
     "weight": 0.210526
    },
    "2026_07": {
-    "sd": 0.38501,
-    "ratio": 1.288077,
-    "season_sd": 0.499186,
-    "n": 35,
-    "weight": 0.368421
+    "sd": 0.379902,
+    "ratio": 1.300217,
+    "season_sd": 0.492527,
+    "n": 36,
+    "weight": 0.375
    },
    "2026_08": {
-    "sd": 0.409458,
-    "ratio": 1.369869,
-    "season_sd": 0.503079,
-    "n": 55,
-    "weight": 0.478261
+    "sd": 0.410696,
+    "ratio": 1.40561,
+    "season_sd": 0.507859,
+    "n": 56,
+    "weight": 0.482759
    },
    "2026_09": {
-    "sd": 0.415147,
-    "ratio": 1.3889,
-    "season_sd": 0.490478,
-    "n": 73,
-    "weight": 0.548872
+    "sd": 0.418573,
+    "ratio": 1.432571,
+    "season_sd": 0.498037,
+    "n": 74,
+    "weight": 0.552239
    },
    "2026_10": {
-    "sd": 0.409724,
-    "ratio": 1.370759,
-    "season_sd": 0.467481,
-    "n": 93,
-    "weight": 0.607843
+    "sd": 0.412167,
+    "ratio": 1.410646,
+    "season_sd": 0.473101,
+    "n": 94,
+    "weight": 0.61039
    },
    "2026_11": {
-    "sd": 0.410071,
-    "ratio": 1.37192,
-    "season_sd": 0.459088,
-    "n": 111,
-    "weight": 0.649123
+    "sd": 0.411657,
+    "ratio": 1.408901,
+    "season_sd": 0.463153,
+    "n": 112,
+    "weight": 0.651163
    },
    "2026_12": {
-    "sd": 0.443175,
-    "ratio": 1.48267,
-    "season_sd": 0.495418,
-    "n": 131,
-    "weight": 0.685864
+    "sd": 0.44513,
+    "ratio": 1.523461,
+    "season_sd": 0.499399,
+    "n": 132,
+    "weight": 0.6875
    },
    "2026_13": {
-    "sd": 0.448242,
-    "ratio": 1.499622,
-    "season_sd": 0.495532,
-    "n": 150,
-    "weight": 0.714286
+    "sd": 0.449889,
+    "ratio": 1.53975,
+    "season_sd": 0.498901,
+    "n": 151,
+    "weight": 0.71564
    },
    "2026_15": {
-    "sd": 0.440589,
-    "ratio": 1.474018,
-    "season_sd": 0.480501,
-    "n": 171,
-    "weight": 0.74026
+    "sd": 0.441396,
+    "ratio": 1.510682,
+    "season_sd": 0.482715,
+    "n": 172,
+    "weight": 0.741379
    },
    "2026_17": {
-    "sd": 0.446681,
-    "ratio": 1.494402,
-    "season_sd": 0.483876,
-    "n": 191,
-    "weight": 0.760956
+    "sd": 0.443289,
+    "ratio": 1.517159,
+    "season_sd": 0.480681,
+    "n": 193,
+    "weight": 0.762846
    },
    "2026_18": {
-    "sd": 0.443978,
-    "ratio": 1.485358,
-    "season_sd": 0.477245,
-    "n": 211,
-    "weight": 0.778598
+    "sd": 0.440344,
+    "ratio": 1.50708,
+    "season_sd": 0.473788,
+    "n": 213,
+    "weight": 0.78022
    },
    "2026_19": {
-    "sd": 0.441172,
-    "ratio": 1.47597,
-    "season_sd": 0.470899,
-    "n": 233,
-    "weight": 0.795222
+    "sd": 0.437748,
+    "ratio": 1.498198,
+    "season_sd": 0.467709,
+    "n": 235,
+    "weight": 0.79661
    },
    "2026_21": {
-    "sd": 0.434974,
-    "ratio": 1.455233,
-    "season_sd": 0.461394,
-    "n": 253,
-    "weight": 0.808307
+    "sd": 0.43064,
+    "ratio": 1.47387,
+    "season_sd": 0.457164,
+    "n": 255,
+    "weight": 0.809524
    }
   }
  }

@@ -26,8 +26,10 @@ scores both on identical races. A 50/50 blend is written as
 predictions_blend.json.
 
 Walk-forward: every race is predicted by a model trained only on races
-before it. Settings are chosen on the 2024 tuning races; 2025 (practice) and
-2026 (exam) are scored with them unchanged.
+before it, with every feature (including overall averages) built from
+earlier races only. The form half-life was chosen on the 2024 tuning races,
+the top-3 fit and the 1.25 sharpening on the 2025 practice races, so only
+the 2026 exam is scored with settings it played no part in choosing.
 
     .venv/bin/python model/ml_challenger.py          # predict + score all splits
     .venv/bin/python model/ml_challenger.py tune     # settings search on 2024 only
@@ -132,15 +134,17 @@ def build_features(res, races, pace, quali, p=DEFAULTS) -> pd.DataFrame:
     starters = starters.merge(q, on=["RaceKey", "DriverId"], how="left")
 
     rows = []
-    glob_rho = np.nanmean(list(rho.values()))
     for k, g in starters.groupby("RaceKey"):
         r = races.loc[races.RaceKey == k].iloc[0]
         prev = races[(races.CircuitId == r.CircuitId) & (races.idx < r.idx)]
+        prev_all = races[races.idx < r.idx]
+        # Overall means from earlier races only (no future race may shape a
+        # forecast); the constants are used only before any race is known.
+        glob_rho = prev_all["rho"].mean() if prev_all["rho"].notna().any() else 0.5
+        tdnf_all = prev_all["dnf_rate"].mean() if prev_all["dnf_rate"].notna().any() else 0.15
         # Shrink the circuit's history toward the overall mean (3 pseudo-races).
         trho = (prev["rho"].sum() + 3 * glob_rho) / (prev["rho"].notna().sum() + 3)
-        prev_all = races[races.idx < r.idx]
-        tdnf_all = prev_all["dnf_rate"].mean() if len(prev_all) else 0.15
-        tdnf = (prev["dnf_rate"].sum() + 3 * tdnf_all) / (len(prev) + 3)
+        tdnf = (prev["dnf_rate"].sum() + 3 * tdnf_all) / (prev["dnf_rate"].notna().sum() + 3)
         n = len(g)
         gap = g["GapPct"].where(g["GapPct"] < 5.0)        # crashes / no time set: treated as missing
         for (_, d), gp in zip(g.iterrows(), gap):
@@ -148,7 +152,7 @@ def build_features(res, races, pace, quali, p=DEFAULTS) -> pd.DataFrame:
             rows.append({
                 "RaceKey": k, "Year": int(r.Year), "race_idx": int(r.idx), "DriverId": d.DriverId, "TeamId": d.TeamId,
                 "n": n, "grid": int(min(d.grid, n)), "pit_lane": float(d.GridPosition == 0),
-                "qgap_raw": gp, "track_rho": trho, "track_dnf": tdnf,
+                "qgap_raw": gp, "track_rho": trho, "glob_rho": glob_rho, "track_dnf": tdnf,
                 "team_form": ew_form(team_seq.get(d.TeamId, []), at, order, p["team_hl"], p["season_w"], p["team_prior"]),
                 "drv_form": ew_form(drv_seq.get(d.DriverId, []), at, order, p["drv_hl"], 1.0, p["drv_prior"], reset=False),
                 "team_dnf": ew_form(team_dnf.get(d.TeamId, []), at, order, 10, 0.7, 3, mean=tdnf_all),
@@ -159,7 +163,9 @@ def build_features(res, races, pace, quali, p=DEFAULTS) -> pd.DataFrame:
     f["neg_log_grid"] = -np.log(f["grid"])
     f["log_grid"] = np.log(f["grid"])
     f["shuffle"] = 1 - f["track_rho"]
-    f["neg_log_grid_x_shuffle"] = f["neg_log_grid"] * (f["shuffle"] - f["shuffle"].mean())
+    # Centred on the average shuffle known before the race, not on the
+    # whole table's mean (which would include later races).
+    f["neg_log_grid_x_shuffle"] = f["neg_log_grid"] * (f["shuffle"] - (1 - f["glob_rho"]))
     f["qgap_missing"] = f["qgap_raw"].isna().astype(float)
     med = f.groupby("RaceKey")["qgap_raw"].transform("median")
     f["qgap"] = -f["qgap_raw"].fillna(med * 1.5).fillna(0.0)   # faster = larger; missing = slower than median; wet session = no signal
@@ -267,13 +273,20 @@ def _diag(hist, grid):
 
 
 def blend(a: dict, b: dict, w: float = 0.5) -> dict:
+    """Average two forecasts of the same field. Both must cover exactly the
+    same drivers with position histograms of the same length, or the
+    retirement bin (the last) would not line up."""
     bb = {x["driver"]: x for x in b["drivers"]}
+    da, db = {x["driver"] for x in a["drivers"]}, set(bb)
+    if da != db:
+        raise ValueError(f"{a.get('key')}: models cover different drivers: only first {sorted(da - db)}, "
+                         f"only second {sorted(db - da)}")
     out = []
     for x in a["drivers"]:
-        y = bb.get(x["driver"])
-        if y is None:
-            continue
-        h = (w * np.array(x["pos_hist"]) + (1 - w) * np.array(y["pos_hist"])).tolist()
+        y = bb[x["driver"]]
+        if len(x["pos_hist"]) != len(y["pos_hist"]):
+            raise ValueError(f"{a.get('key')}: position histograms differ in length for {x['driver']}")
+        h =(w * np.array(x["pos_hist"]) + (1 - w) * np.array(y["pos_hist"])).tolist()
         out.append({**x, **{k: w * x[k] + (1 - w) * y[k] for k in ("win", "podium", "points", "dnf")}, "pos_hist": h})
     return {"key": a["key"], "drivers": out, "diag": {}}
 

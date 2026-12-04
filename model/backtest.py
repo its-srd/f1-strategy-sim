@@ -26,7 +26,11 @@ import common as C  # noqa: E402
 import fit_all as F  # noqa: E402
 
 OUT = C.ROOT / "data" / "backtest"
-SEASONS = {2024: 4, 2025: 5, 2026: 4}   # first round tested per season: every team needs earlier races that season (2024: only for fitting the pace blend on as-of priors, never scored)
+# First round tested per season: every team needs earlier races that season.
+# 2023 is fitted only so model/calibrate_pace.py has as-of priors to fit the
+# 2024 pace blend on (never simulated or scored); without it the 2024 races
+# would fall back to the in-model blend, whose prior already knows the race.
+SEASONS = {2023: 4, 2024: 4, 2025: 5, 2026: 4}
 
 
 def test_races(races: pd.DataFrame) -> pd.DataFrame:
@@ -58,8 +62,10 @@ def fit_all_tests(season: int | None = None, redo: bool = False):
         dest = OUT / key / "params"
         if (OUT / key / "race.json").exists() and (dest / "meta.json").exists() and not redo:
             continue                         # race.json is written only after a complete fit
-        (OUT / key / "predictions.json").unlink(missing_ok=True)
-        (OUT / key / "race.json").unlink(missing_ok=True)
+        # Every forecast made from the old parameters goes, so none is scored
+        # against (or blended with) the new ones.
+        for f in ("predictions.json", "predictions_ml.json", "predictions_blend.json", "race.json"):
+            (OUT / key / f).unlink(missing_ok=True)
         before = (races["Year"] < r.Year) | ((races["Year"] == r.Year) & (races["Round"] < r.Round))
         keys = set(races.loc[before, "RaceKey"])
         data = (laps[laps.RaceKey.isin(keys)].copy(), res[res.RaceKey.isin(keys)].copy(), races[before].copy())

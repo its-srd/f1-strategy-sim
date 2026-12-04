@@ -38,7 +38,7 @@ Structural choices and every sample size are in
 | 3 | Simulation engine (TypeScript, Web Worker) | Done: `web/src/engine/` |
 | 4 | Website | Done: `web/` (static build in `web/dist/`) |
 | – | Backtest | Done: 18 tuning races (2024), 18 practice races (2025) and 14 exam races (2026), see [docs/backtest.md](docs/backtest.md); 13 wet races (2022–2026): the rain model gets tyre choices broadly right but predicts the order no better than ignoring rain |
-| – | ML challenger + blend | Done 2026-11-29: `model/ml_challenger.py`, a ranking model learned from past results. Its 50/50 blend with the simulator beats the simulator alone on win and podium chances over 32 unseen races (small gain). Forecasts saved before every race from Qatar 2026 on, see [docs/backtest.md](docs/backtest.md) |
+| – | ML challenger + blend | Done 2026-11-29: `model/ml_challenger.py`, a ranking model learned from past results. Its 50/50 blend with the simulator beats the simulator alone on win and podium chances (small gain), over 32 races of which 14 (2026) are fully unseen; two ML settings were chosen on the 2025 races. Forecasts saved before every race from Qatar 2026 on, see [docs/backtest.md](docs/backtest.md) |
 | – | Claude explanation panel | Optional proxy in `web/server/`; off unless configured |
 
 ## Layout

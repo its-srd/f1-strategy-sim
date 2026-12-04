@@ -21,6 +21,7 @@ The races are split in two:
 
 | Set | Races | Used for |
 |---|---|---|
+| Calibration only | 16 dry races of 2023 (rounds 4–22) | Fitted, never simulated or scored: the as-of priors the 2024 pace blend is fitted on |
 | Tuning (added after the review) | 18 dry races of 2024 (rounds 4–24) | Fitting the pace blend on as-of priors, testing the overtaking model, choosing the spread |
 | Practice | 18 dry races of 2025 (rounds 5–24) | Trying improvements; kept only if the score improved |
 | Final exam | 2026 dry races from round 4 (13 at first, 14 once Las Vegas was raced) | Scored at the end of each round of improvements, to check the gains are real |
@@ -34,6 +35,18 @@ race at that circuit.
 - The 2022/2026 "keep or reset" decisions (V1/V2) were made on all the data.
 - The structure of the model (filters, equations) was designed while looking
   at all the data.
+
+**Leaks found and fixed (code review, 2026-12-04):**
+- The 2024 races had no pace blend fitted on earlier seasons, so they used
+  the in-model blend, whose prior already knew each race. 2023 is now fitted
+  as calibration data, every season gets a blend from earlier seasons only,
+  and the backtest skips any race without one. The 2025 and 2026 blends
+  gained 2023 too.
+- The ML challenger's overall averages (how much a circuit shuffles the
+  grid, the retirement rate) and the centring of one feature were taken over
+  all races, future ones included. They now use earlier races only.
+- Effect: small. Every score below moved by a percent or two at most; the
+  tables show the numbers after the fix.
 
 ## How to read the scores
 
@@ -68,6 +81,7 @@ race at that circuit.
 | + rivals pick the quickest of 5 nearby strategies, randomness × 0.35 | −7% | −2% | +2% | 1.12 | 0.647 | 93% | 50% |
 | + second-review changes (below), randomness × 0.7 | **−3%** | **+2%** | 0% | **1.03** | 0.648 | PIT 80% | **61%** |
 | + open items: weekend long runs, season form spread, fitted SC reaction, cheaper SC stops | −3% | 0% | 0% | 1.04 | 0.648 | PIT 80% | 61% |
+| + leak fixes: pace blend from 2023–2024, no in-model fallback | −4% | 0% | +1% | 1.06 | 0.652 | PIT 81% | 50% |
 
 The "80% range" column up to the last row uses the old, faulty measure.
 The second-review changes: car pace shared by teammates, tyre values that
@@ -84,6 +98,7 @@ with a proper calibration check.
 | After the second review (14 races) | −7% | **+7%** | **+8%** | **1.21** | **0.705** | 76% | **71%** (10 of 14) |
 | The same, on the original 13 races | −4% | +8% | +6% | 1.22 | – | – | – |
 | After the open items too (14 races) | −9% | +7% | **+9%** | 1.21 | 0.704 | 76% | 71% |
+| After the leak fixes (14 races) | −11% | +7% | +8% | 1.23 | 0.703 | 75% | 71% |
 | Grid-only baseline (14 races) | 0 | 0 | 0 | 1.55 | 0.646 | – | pole: 71% |
 
 **In plain English:**
@@ -108,21 +123,21 @@ order:
 | Predictor | 2024 (tuning) | 2025 (practice) | 2026 (exam) |
 |---|---|---|---|
 | Grid only | 0.752 | 0.661 | 0.646 |
-| Pace forecast only (no simulation) | 0.791 | 0.629 | 0.714 |
-| Grid rank and pace rank, averaged | 0.802 | **0.666** | 0.695 |
-| Full simulation | **0.813** | 0.648 | **0.704** |
-| Among finishers only: average vs simulation | 0.861 vs **0.872** | **0.791** vs 0.774 | 0.828 vs **0.842** |
+| Pace forecast only (no simulation) | 0.791 | 0.629 | 0.712 |
+| Grid rank and pace rank, averaged | 0.802 | **0.668** | 0.694 |
+| Full simulation | **0.813** | 0.652 | **0.703** |
+| Among finishers only: average vs simulation | 0.862 vs **0.873** | **0.793** vs 0.776 | 0.826 vs **0.842** |
 
-(Final configuration, after the open items.) In two of three seasons the
+(Final configuration, after the leak fixes.) In two of three seasons the
 simulation beats the simple average, and among finishers both are now clear
-of luck (2024: +0.003 to +0.017; 2026: +0.004 to +0.022); in 2025 the
-average beats it (−0.031 to −0.003). Part of the review's gap came from the measure: the
+of luck (2024: +0.002 to +0.018; 2026: +0.006 to +0.025); in 2025 the
+average beats it (−0.030 to −0.004). Part of the review's gap came from the measure: the
 model's expected position mixes in retirement risk, which the baselines
 ignore, so finishers are compared separately.
 
 **Track position.** How strongly the grid order survives to the flag
 (classified finishers): real 0.80 / 0.76 / 0.77 in 2024 / 2025 / 2026,
-simulated 0.80 / 0.79 / 0.85. The review suspected the engine turns pace into
+simulated 0.81 / 0.78 / 0.84. The review suspected the engine turns pace into
 places too readily; the data says the opposite in 2025–2026: the engine
 keeps grid order a little more than real races. Making overtaking easier
 (tested on 2024) changed nothing beyond noise, so the fitted pass model
@@ -309,14 +324,14 @@ version, which was too cautious at the front.
 | Races | Model | Win | Podium | Points | Position score | Full order |
 |---|---|---|---|---|---|---|
 | 2024 (tuning) | Simulator | +2% | +1% | +26% | 2.351 | 0.813 |
-| | ML challenger | −4% | −3% | +26% | 2.441 | 0.809 |
-| | Blend | 0% | +1% | +27% | **2.345** | 0.814 |
-| 2025 (practice) | Simulator | −2% | +1% | 0% | 2.486 | 0.648 |
-| | ML challenger | +5% | +4% | +4% | 2.471 | 0.668 |
-| | Blend | +3% | +4% | +4% | **2.435** | 0.662 |
-| 2026 (exam) | Simulator | −9% | +7% | +9% | 2.373 | 0.704 |
-| | ML challenger | +1% | +11% | +7% | 2.456 | 0.705 |
-| | Blend | −1% | **+11%** | +9% | **2.372** | 0.704 |
+| | ML challenger | −4% | −3% | +27% | 2.439 | 0.809 |
+| | Blend | +1% | +1% | +27% | **2.344** | 0.813 |
+| 2025 (practice) | Simulator | −4% | 0% | +1% | 2.466 | 0.652 |
+| | ML challenger | +5% | +4% | +4% | 2.471 | 0.669 |
+| | Blend | +2% | +4% | +4% | **2.429** | 0.661 |
+| 2026 (exam) | Simulator | −11% | +7% | +8% | 2.368 | 0.703 |
+| | ML challenger | 0% | +10% | +7% | 2.455 | 0.705 |
+| | Blend | −3% | **+11%** | +9% | **2.364** | 0.705 |
 
 Win / podium / points are Brier skill against the grid-only baseline.
 Position score is the log-loss of the whole position distribution,
@@ -326,12 +341,15 @@ Blend against simulator, paired race by race (2,000 resamples of races):
 
 | Races | Win | Podium | Points | Position score |
 |---|---|---|---|---|
-| 2025 (18) | better in 90% of resamples | 91% | 93% | **99%** |
-| 2026 (14) | 95% | 96% | 59% | 52% |
-| 2025 + 2026 (32) | **98%** (95% interval starts at zero) | **98%** (interval above zero) | 92% | 95% |
+| 2025 (18, used to choose two ML settings) | better in 94% of resamples | 93% | 91% | **98%** |
+| 2026 (14, unseen) | 96% | 97% | 60% | 55% |
+| 2025 + 2026 (32) | **99%** (interval above zero) | **99%** (interval above zero) | 90% | 90% |
 
-**In plain English:** the blend is a small but real improvement over the
-simulator alone on win and podium chances, and level or better on the rest.
+**In plain English:** the blend is a small improvement over the simulator
+alone on win and podium chances, and level or better on the rest. Only the
+14 exam races are truly unseen by the ML challenger (its top-3 fit and 1.25
+sharpening were chosen on 2025); on those alone the win and podium gains are
+in 96–97% of resamples, the points and position scores level.
 The ML model on its own is good at the front and weaker further back.
 Neither model has solved winners yet: against the grid the blend is level on
 wins in 2026, not ahead. From the 2026 Qatar Grand Prix, all three forecasts
@@ -342,8 +360,8 @@ are saved before each race and scored in the live record above.
 | Code | Change | Why the data supported it |
 |---|---|---|
 | I1 | Within a season, a team's recent races count more (car pace drifts race to race). | Predicting each next race improved by 35 log-likelihood units over equal weights (91 team-seasons). |
-| I2 | Qualifying behind where a car's pace says it should is slower race pace that weekend: 0.042% of lap time per place. Uses the qualifying position, so grid penalties and pit-lane starts no longer count as slowness. | Refitted after the review on the priors the engine really has (687 driver-races, 2024–2025). |
-| I4 | When dry qualifying times are known, race pace = 0.63 × season form + 0.36 × qualifying gap. | Refitted after the review the same way; the weights barely moved. |
+| I2 | Qualifying behind where a car's pace says it should is slower race pace that weekend: 0.040% of lap time per place. Uses the qualifying position, so grid penalties and pit-lane starts no longer count as slowness. | Refitted after the review on the priors the engine really has (991 driver-races, 2023–2025). |
+| I4 | When dry qualifying times are known, race pace = 0.66 × season form + 0.31 × qualifying gap. | Refitted after the review the same way; the weights barely moved. |
 | A1b | Rival strategies are drawn from drivers who started within 2 places (widened until at least 5 examples). | Teams choose strategies by grid position. |
 | A1c | Each rival draws 5 such strategies and runs the quickest under this year's tyre model. | Practice score improved from best-of-1 up to 5; 8 and 12 were no better. |
 | I3 | With qualifying known, pace randomness is scaled by 0.7 (0.35 before the review). Without it, the full fitted spread is kept. | Re-chosen on 2024 + 2025 with proper scores after the review found the old coverage check was faulty. |
@@ -374,6 +392,7 @@ are saved before each race and scored in the live record above.
 ```bash
 .venv/bin/python scripts/export_quali.py                   # qualifying times (once)
 .venv/bin/python scripts/build_processed.py
+.venv/bin/python model/backtest.py fit 2023                 # calibration-only fits: priors for the 2024 pace blend
 .venv/bin/python model/backtest.py fit 2024                 # tuning fits (~10 min each season)
 .venv/bin/python model/backtest.py fit 2025 --redo
 .venv/bin/python model/calibrate_pace.py                    # pace blend on as-of priors (I2, I4)
