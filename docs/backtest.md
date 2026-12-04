@@ -11,7 +11,8 @@ Each test race is predicted the way it would be in real life, before the race:
    before the test race.
 2. **Start from the real grid.** Qualifying happens before the race, so its
    grid order and lap-time gaps are fair to use.
-3. **Simulate 10,000 races**, then compare the predicted odds with what
+3. **Simulate 5,000 races per test race** (the website and the live
+   forecasts use 10,000), then compare the predicted odds with what
    actually happened.
 4. **Compare with a simple baseline that only knows the grid**: how often
    each grid slot has won, made the podium or scored points in the past.
@@ -317,9 +318,13 @@ simulator above. The **blend** is the average of the two models'
 probabilities.
 
 Choices: the form half-life (3 races) on 2024; the top-3 fit and the 1.25
-scale on 2025, out of 15 combinations. The 2026 exam was scored with
-those settings unchanged. It had also been scored once with the first
-version, which was too cautious at the front.
+scale on 2025, out of 15 combinations. **The 2026 exam is no longer a clean
+test of the ML model or the blend:** it was scored with a first version
+(whole-order fit, no scaling), that result was seen ("too cautious at the
+front"), and only then were the top-3 fit and the 1.25 scale added. They
+were chosen on 2025, but the decision to look for them came from the exam.
+For the ML model and the blend, 2026 now counts as a second practice
+season, not as an exam. The simulator's 2026 numbers are unaffected.
 
 | Races | Model | Win | Podium | Points | Position score | Full order |
 |---|---|---|---|---|---|---|
@@ -337,23 +342,48 @@ Win / podium / points are Brier skill against the grid-only baseline.
 Position score is the log-loss of the whole position distribution,
 retirement included (lower is better).
 
-Blend against simulator, paired race by race (2,000 resamples of races):
+Blend against simulator, paired race by race, every season shown
+(`model/compare_models.py`, 2,000 resamples of races, fixed seed; share of
+resamples in which the blend scores better):
 
-| Races | Win | Podium | Points | Position score |
-|---|---|---|---|---|
-| 2025 (18, used to choose two ML settings) | better in 94% of resamples | 93% | 91% | **98%** |
-| 2026 (14, unseen) | 96% | 97% | 60% | 55% |
-| 2025 + 2026 (32) | **99%** (interval above zero) | **99%** (interval above zero) | 90% | 90% |
+| Races | Win | Podium | Points | Position score | Pole-sitter's win chance: simulator / blend / what happened |
+|---|---|---|---|---|---|
+| 2024 (18, tuning) | 36% | 46% | 91% | 72% | 48% / 54% / 50% |
+| 2025 (18, two ML settings chosen here) | 93% | 93% | 93% | 98% | 43% / 47% / 67% |
+| 2026 (14, seen before the settings were final) | 96% | 97% | 59% | 55% | 38% / 45% / 71% |
+| All 50 | 94% | 94% | 95% | 94% | 43% / 49% / 62% |
 
-**In plain English:** the blend is a small improvement over the simulator
-alone on win and podium chances, and level or better on the rest. Only the
-14 exam races are truly unseen by the ML challenger (its top-3 fit and 1.25
-sharpening were chosen on 2025); on those alone the win and podium gains are
-in 96–97% of resamples, the points and position scores level.
-The ML model on its own is good at the front and weaker further back.
-Neither model has solved winners yet: against the grid the blend is level on
-wins in 2026, not ahead. From the 2026 Qatar Grand Prix, all three forecasts
-are saved before each race and scored in the live record above.
+An independent review on 29 Nov 2026 (`docs/project-review.md`) checked
+these numbers and found where the gain comes from. A plain grid-only
+ranking model, blended with the simulator, did better on win chances than
+the real blend (+7.9% against +2.5% in 2025). So the help comes from trusting
+the pole-sitter more, not from the ML model's other features. The simulator
+gives the pole-sitter less than they win, and the gap has widened as 2025
+and 2026 turned into seasons where pole usually won.
+
+**In plain English: promising, not proven.** The blend scores better than
+the simulator in 2025 and 2026, mostly because it backs the pole-sitter more.
+That paid off in seasons where pole won two races in three, and not in 2024,
+where pole won half the time and the simulator was already about right
+(there the blend is better on wins in only 36% of resamples). Every 2025 and
+2026 race was used, directly or indirectly, to shape the ML settings, so
+none of these races can prove the blend is better.
+
+**The exam from now on is the live record.** From the 2026 Qatar Grand Prix,
+all three forecasts are saved before each race with settings fixed on
+29 Nov 2026, and scored afterwards. Decided in advance, so the result can't
+be chosen after the fact:
+- **Main measures:** position score (log-loss of the whole finishing
+  distribution) and winner log-loss, both summed over the live races. The
+  blend is called better only if it is ahead on both, with a paired race
+  resample above 95%.
+- **Settings are frozen:** no ML or blend setting changes during the
+  test. A change starts a new, separately counted live record.
+- **When to judge:** after at least 10 live races, which will be early in
+  2027. Until then, read the live record as information, not a verdict.
+
+The simulator's own weakness that this exposes, too little confidence in
+the pole-sitter, is next on the list (`docs/project-review.md`, Part 3).
 
 ## What the improvements were
 
@@ -406,6 +436,7 @@ cd web && PATH="$HOME/.local/node/bin:$PATH" node --experimental-strip-types scr
 cd .. && .venv/bin/python model/score_strategy.py
 # ML challenger + blend: walk-forward predictions next to the simulator's, scored on all three splits (~8 min)
 .venv/bin/python model/ml_challenger.py                     # `tune` for the 2024 settings search
+.venv/bin/python model/compare_models.py                    # blend vs simulator, paired by race, per season
 # after-review tests
 .venv/bin/python scripts/export_practice.py                 # weekend long runs (Practice 2 / Sprint)
 .venv/bin/python model/practice_wear.py                     # measure them; practice_wear.evaluate() for the test

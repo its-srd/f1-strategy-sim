@@ -13,7 +13,7 @@ published to GitHub Pages.
 - Refit everything: `.venv/bin/python model/fit_all.py`, then `.venv/bin/python model/report.py`
 - Full update after a race weekend: `./scripts/update.sh`
 - Backtest: see "Reproduce" in docs/backtest.md (about 25 min). Score: `.venv/bin/python model/score_backtest.py dev|holdout`
-- ML challenger + blend: `.venv/bin/python model/ml_challenger.py`
+- ML challenger + blend: `.venv/bin/python model/ml_challenger.py`; paired comparison: `.venv/bin/python model/compare_models.py`
 - Site: `npm run dev` (localhost:5178), `npm run build`, `npm test` (engine invariants)
 
 ## Rules
@@ -36,7 +36,7 @@ published to GitHub Pages.
 
 ## Where things are
 - `model/common.py`: data loading, clean-lap filter, Kalman/AR(1) helpers
-- `model/fit_all.py`: runs every fit; `TARGET` must move forward for 2027
+- `model/fit_all.py`: runs every fit; `TARGET` follows the latest season in the data
 - `model/backtest.py`: per-race as-of refits in `data/backtest/<race>/params`
 - `model/calibrate_pace.py`: leak-free pace blend → `data/params/calibration.json`
 - `scripts/weekend.py`: live forecast → score → retrain → publish loop

@@ -33,12 +33,12 @@ Structural choices and every sample size are in
 
 | Phase | What | State |
 |---|---|---|
-| 1 | Data export | Done 2026-11-22: 193 races, 2018 R1 to 2026 R20 |
+| 1 | Data export | Done 2026-11-22: 194 races, 2018 R1 to 2026 R21 |
 | 2 | Model fitting (Python) | Done: `data/params/*.json` |
 | 3 | Simulation engine (TypeScript, Web Worker) | Done: `web/src/engine/` |
 | 4 | Website | Done: `web/` (static build in `web/dist/`) |
 | – | Backtest | Done: 18 tuning races (2024), 18 practice races (2025) and 14 exam races (2026), see [docs/backtest.md](docs/backtest.md); 13 wet races (2022–2026): the rain model gets tyre choices broadly right but predicts the order no better than ignoring rain |
-| – | ML challenger + blend | Done 2026-11-29: `model/ml_challenger.py`, a ranking model learned from past results. Its 50/50 blend with the simulator beats the simulator alone on win and podium chances (small gain), over 32 races of which 14 (2026) are fully unseen; two ML settings were chosen on the 2025 races. Forecasts saved before every race from Qatar 2026 on, see [docs/backtest.md](docs/backtest.md) |
+| – | ML challenger + blend | Done 2026-11-29: `model/ml_challenger.py`, a ranking model learned from past results. Its 50/50 blend with the simulator scored better in 2025 and 2026, mostly by backing the pole-sitter more, but not in 2024, and those seasons helped shape its settings: promising, not proven. The live record, with settings frozen from Qatar 2026, is the test. Forecasts saved before every race from Qatar 2026 on, see [docs/backtest.md](docs/backtest.md) |
 | – | Claude explanation panel | Optional proxy in `web/server/`; off unless configured |
 
 ## Layout
@@ -127,9 +127,10 @@ works (GitHub Pages, Cloudflare Pages, Netlify).
 
 A scheduled task in the Claude desktop app (`f1-race-weekend`) runs it every
 4 hours, Friday to Monday. It runs only while the app is open and the Mac is
-awake; a missed run happens on the next launch. The current setup covers the
-2026 season. The 2027 season needs the target year moved forward (`TARGET` in
-`model/fit_all.py` and the 2026 calendar file).
+awake; a missed run happens on the next launch. The target season follows
+the data (`TARGET` in `model/fit_all.py` is set to the latest season with a
+race), so 2027 switches over by itself once its first race is in; see U2 in
+docs/assumptions.md.
 
 ## Data sources
 
