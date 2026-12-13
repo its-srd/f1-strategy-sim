@@ -232,25 +232,25 @@ Percentages: Brier skill against the grid baseline (positive = better). The stra
 
 <!-- AUTO:START -->
 
-_Generated 2026-11-22T20:41 UTC by `model/report.py` from `data/params/`. Do not edit by hand._
+_Generated 2026-12-04T22:05 UTC by `model/report.py` from `data/params/`. Do not edit by hand._
 
 ## Fitted results
 
 ### Data used
 
-194 races (2018 Australian Grand Prix to 2026 Las Vegas Grand Prix), 214,121 driver-laps. Dry-pace fits use 149,627 clean laps from 170 dry races. 2,674 outlier laps and 848 laps on thinly-run compounds were removed (F8, F10).
+195 races (2018 Australian Grand Prix to 2026 Qatar Grand Prix), 215,261 driver-laps. Dry-pace fits use 150,616 clean laps from 171 dry races. 2,694 outlier laps and 848 laps on thinly-run compounds were removed (F8, F10).
 
 | Clean-lap rule (applied in order) | Laps removed |
 |---|---|
 | excluded race (2021 Spa) | 60 |
 | ghost lap | 349 |
-| no lap time | 133 |
-| lap 1 | 3,757 |
-| pit in or out lap | 13,175 |
-| not green for the whole lap | 20,114 |
-| first lap after SC/VSC/red | 3,460 |
-| FastF1 IsAccurate false | 193 |
-| deleted by race control | 1,732 |
+| no lap time | 134 |
+| lap 1 | 3,779 |
+| pit in or out lap | 13,258 |
+| not green for the whole lap | 20,128 |
+| first lap after SC/VSC/red | 3,480 |
+| FastF1 IsAccurate false | 194 |
+| deleted by race control | 1,742 |
 | race where wet tyres were used | 18,104 |
 | rainfall reported on lap | 2,555 |
 | not a dry compound / no tyre age | 862 |
@@ -258,50 +258,50 @@ _Generated 2026-11-22T20:41 UTC by `model/report.py` from `data/params/`. Do not
 
 ### Driver skill vs car pace
 
-Mixed model on 3,272 driver-race pace values. Fitted: extra race-to-race noise tau = 0.269%, year-to-year skill drift omega = 0.092% per season (the recency weighting), spread of skill at a driver's first season sigma0 = 0.213%. 9 outlier driver-races were down-weighted.
+Mixed model on 3,294 driver-race pace values. Fitted: extra race-to-race noise tau = 0.270%, year-to-year skill drift omega = 0.093% per season (the recency weighting), spread of skill at a driver's first season sigma0 = 0.216%. 9 outlier driver-races were down-weighted.
 
 Current grid, skill projected to 2026 (negative = faster than the average driver; ±1 SD):
 
 | Driver | Skill % | SD % | Dry races fitted | Wet adj. % (pooled) |
 |---|---|---|---|---|
-| Max Verstappen | -0.861 | 0.120 | 160 | +0.44 ± 0.19 (14 wet races) |
-| Sergio Pérez | -0.392 | 0.143 | 142 | +0.20 ± 0.21 (10 wet races) |
-| Lando Norris | -0.352 | 0.170 | 148 | +0.00 ± 0.20 (14 wet races) |
-| Pierre Gasly | -0.314 | 0.132 | 159 | +0.36 ± 0.16 (11 wet races) |
-| Charles Leclerc | -0.278 | 0.138 | 160 | -0.21 ± 0.23 (12 wet races) |
-| Carlos Sainz | -0.230 | 0.136 | 160 | -0.11 ± 0.23 (11 wet races) |
-| Isack Hadjar | -0.191 | 0.126 | 35 | +0.46 ± 0.19 (2 wet races) |
-| Lewis Hamilton | -0.186 | 0.138 | 165 | -0.18 ± 0.23 (13 wet races) |
-| Andrea Kimi Antonelli | -0.181 | 0.150 | 38 | +0.29 ± 0.27 (3 wet races) |
-| Fernando Alonso | -0.178 | 0.162 | 129 | -0.59 ± 0.18 (11 wet races) |
-| Alexander Albon | -0.177 | 0.136 | 125 | -0.25 ± 0.24 (8 wet races) |
-| Nico Hülkenberg | -0.176 | 0.152 | 115 | -0.27 ± 0.19 (8 wet races) |
-| Oliver Bearman | -0.116 | 0.131 | 39 | +0.06 ± 0.17 (5 wet races) |
-| Oscar Piastri | -0.053 | 0.171 | 76 | -0.08 ± 0.21 (9 wet races) |
-| George Russell | -0.032 | 0.148 | 148 | -0.48 ± 0.24 (11 wet races) |
-| Gabriel Bortoleto | -0.014 | 0.154 | 35 | -1.20 ± 0.20 (3 wet races) |
-| Arvid Lindblad | -0.010 | 0.128 | 18 | +0.92 ± 0.30 (1 wet races) |
-| Franco Colapinto | +0.003 | 0.134 | 41 | +0.39 ± 0.20 (2 wet races) |
-| Liam Lawson | +0.068 | 0.122 | 46 | +0.35 ± 0.17 (5 wet races) |
-| Lance Stroll | +0.077 | 0.162 | 159 | -0.61 ± 0.19 (12 wet races) |
-| Rafael Camara | +0.081 | 0.189 | 1 | +0.93 ± 0.33 (1 wet races) |
-| Valtteri Bottas | +0.272 | 0.148 | 146 | +0.59 ± 0.37 (10 wet races) |
+| Max Verstappen | -0.860 | 0.120 | 161 | +0.44 ± 0.19 (14 wet races) |
+| Sergio Pérez | -0.390 | 0.144 | 143 | +0.20 ± 0.21 (10 wet races) |
+| Lando Norris | -0.349 | 0.172 | 149 | +0.01 ± 0.20 (14 wet races) |
+| Pierre Gasly | -0.320 | 0.133 | 160 | +0.37 ± 0.16 (11 wet races) |
+| Charles Leclerc | -0.283 | 0.139 | 161 | -0.21 ± 0.23 (12 wet races) |
+| Carlos Sainz | -0.238 | 0.137 | 161 | -0.11 ± 0.23 (11 wet races) |
+| Isack Hadjar | -0.218 | 0.126 | 36 | +0.47 ± 0.19 (2 wet races) |
+| Fernando Alonso | -0.196 | 0.164 | 130 | -0.57 ± 0.18 (11 wet races) |
+| Andrea Kimi Antonelli | -0.195 | 0.151 | 39 | +0.29 ± 0.27 (3 wet races) |
+| Lewis Hamilton | -0.188 | 0.139 | 166 | -0.19 ± 0.23 (13 wet races) |
+| Alexander Albon | -0.178 | 0.137 | 126 | -0.25 ± 0.24 (8 wet races) |
+| Nico Hülkenberg | -0.170 | 0.154 | 116 | -0.28 ± 0.19 (8 wet races) |
+| Oliver Bearman | -0.164 | 0.129 | 40 | +0.08 ± 0.17 (5 wet races) |
+| Oscar Piastri | -0.064 | 0.172 | 77 | -0.08 ± 0.21 (9 wet races) |
+| Gabriel Bortoleto | -0.026 | 0.155 | 36 | -1.20 ± 0.20 (3 wet races) |
+| George Russell | -0.024 | 0.149 | 149 | -0.48 ± 0.24 (11 wet races) |
+| Franco Colapinto | -0.013 | 0.135 | 42 | +0.40 ± 0.20 (2 wet races) |
+| Arvid Lindblad | +0.021 | 0.128 | 19 | +0.88 ± 0.29 (1 wet races) |
+| Liam Lawson | +0.040 | 0.123 | 47 | +0.37 ± 0.17 (5 wet races) |
+| Lance Stroll | +0.085 | 0.164 | 160 | -0.60 ± 0.19 (12 wet races) |
+| Rafael Camara | +0.200 | 0.177 | 2 | +0.82 ± 0.33 (1 wet races) |
+| Valtteri Bottas | +0.269 | 0.149 | 147 | +0.59 ± 0.37 (10 wet races) |
 
 2026 car pace (team-season mean, percent of lap time; negative = faster):
 
 | Team | Car % | SD % | 2026 races | Retirement rate 2026 (EB) |
 |---|---|---|---|---|
-| Mercedes | -1.065 | 0.260 | 18 | 0.117 (4/42) |
-| Ferrari | -0.936 | 0.260 | 18 | 0.117 (4/42) |
-| McLaren | -0.823 | 0.262 | 17 | 0.124 (4/39) |
-| Red Bull | -0.371 | 0.259 | 18 | 0.153 (6/42) |
-| RB F1 Team | -0.037 | 0.258 | 18 | 0.101 (3/41) |
-| Alpine F1 Team | +0.052 | 0.259 | 18 | 0.135 (5/42) |
-| Audi | +0.216 | 0.261 | 18 | 0.121 (4/40) |
-| Haas F1 Team | +0.568 | 0.259 | 18 | 0.171 (7/42) |
-| Williams | +0.946 | 0.263 | 18 | 0.215 (9/40) |
-| Aston Martin | +1.531 | 0.268 | 17 | 0.424 (21/42) |
-| Cadillac F1 Team | +1.764 | 0.260 | 17 | 0.340 (16/41) |
+| Mercedes | -1.222 | 0.258 | 19 | 0.112 (4/44) |
+| Ferrari | -0.959 | 0.257 | 19 | 0.112 (4/44) |
+| McLaren | -0.919 | 0.259 | 18 | 0.118 (4/41) |
+| Red Bull | -0.455 | 0.257 | 19 | 0.147 (6/44) |
+| RB F1 Team | +0.060 | 0.256 | 19 | 0.114 (4/43) |
+| Alpine F1 Team | +0.135 | 0.257 | 19 | 0.130 (5/44) |
+| Audi | +0.188 | 0.258 | 19 | 0.116 (4/42) |
+| Haas F1 Team | +0.553 | 0.256 | 19 | 0.165 (7/44) |
+| Williams | +1.015 | 0.260 | 19 | 0.207 (9/42) |
+| Aston Martin | +1.483 | 0.263 | 18 | 0.445 (23/44) |
+| Cadillac F1 Team | +1.940 | 0.259 | 18 | 0.328 (16/43) |
 
 ### Validation V1 (2026 rules) and V2 (2022 18-inch tyres)
 
@@ -309,36 +309,36 @@ Score = one-step-ahead predictive log-likelihood (per-track parameters) or margi
 
 | Quantity | V2: break - carry (2022) | Decision | V1: break - carry (2026) | Decision | n obs after 2026 |
 |---|---|---|---|---|---|
-| fuel | +4.3 | break | +1.6 | carry_over | 18 |
-| fuel2 | +4.7 | break | -0.6 | carry_over | 18 |
-| traffic | +8.6 | break | -8.0 | carry_over | 18 |
-| curve | +4.5 | break | +0.3 | carry_over | 18 |
+| fuel | +4.3 | break | +1.4 | carry_over | 19 |
+| fuel2 | +4.6 | break | -0.7 | carry_over | 19 |
+| traffic | +8.7 | break | -8.2 | carry_over | 19 |
+| curve | +4.1 | break | +0.5 | carry_over | 19 |
 | slope_SOFT | +5.2 | break | -0.5 | carry_over | 15 |
-| slope_MEDIUM | +10.0 | break | -1.7 | carry_over | 18 |
-| slope_HARD | +3.7 | break | -0.3 | carry_over | 14 |
+| slope_MEDIUM | +10.0 | break | -0.6 | carry_over | 19 |
+| slope_HARD | +3.8 | break | +2.2 | break | 15 |
 | offset_SOFT | -0.0 | carry_over | +0.1 | carry_over | 15 |
-| offset_HARD | +4.2 | break | +0.1 | carry_over | 14 |
-| sigma | +1.0 | carry_over | -7.9 | carry_over | 18 |
-| driver skill | -7.1 | carry_over | -5.9 | carry_over | – |
+| offset_HARD | +4.0 | break | +0.1 | carry_over | 15 |
+| sigma | +1.0 | carry_over | -8.2 | carry_over | 19 |
+| driver skill | -7.0 | carry_over | -5.7 | carry_over | – |
 
-Team order correlation with the previous season (team-season mean car pace): 2019: 0.92, 2020: 0.79, 2021: 0.92, 2022: 0.73, 2023: 0.76, 2024: 0.64, 2025: 0.94, 2026: 0.71. Car pace is never carried across seasons. It is fitted per team per race.
+Team order correlation with the previous season (team-season mean car pace): 2019: 0.92, 2020: 0.79, 2021: 0.92, 2022: 0.73, 2023: 0.76, 2024: 0.64, 2025: 0.95, 2026: 0.71. Car pace is never carried across seasons. It is fitted per team per race.
 
 ### Pooled lap-time parameters
 
 | Parameter | Pooled mean (% of lap) | Between-track SD | Drift per season | Tracks | Breaks used |
 |---|---|---|---|---|---|
-| fuel | -0.0633 | 0.0383 | 0.0341 | 31 | 2022 |
-| fuel2 | 0.0000 | 0.0005 | 0.0005 | 31 | 2022 |
-| traffic | 0.2763 | 0.2144 | 0.1413 | 31 | 2022 |
-| curve | -0.0001 | 0.0011 | 0.0009 | 31 | 2022 |
+| fuel | -0.0634 | 0.0383 | 0.0341 | 31 | 2022 |
+| fuel2 | 0.0001 | 0.0005 | 0.0005 | 31 | 2022 |
+| traffic | 0.2777 | 0.2144 | 0.1413 | 31 | 2022 |
+| curve | -0.0001 | 0.0012 | 0.0010 | 31 | 2022 |
 | slope_SOFT | 0.0876 | 0.0748 | 0.0663 | 31 | 2022 |
-| slope_MEDIUM | 0.0690 | 0.0555 | 0.0478 | 31 | 2022 |
-| slope_HARD | 0.0536 | 0.0538 | 0.0428 | 31 | 2022 |
+| slope_MEDIUM | 0.0698 | 0.0565 | 0.0502 | 31 | 2022 |
+| slope_HARD | 0.0597 | 0.0583 | 0.0448 | 31 | 2022, 2026 |
 | offset_SOFT | -0.2106 | 0.4205 | 0.4185 | 31 | – |
-| offset_HARD | 0.2382 | 0.2935 | 0.2897 | 31 | 2022 |
-| sigma | 0.4143 | 0.1497 | 0.1136 | 31 | – |
+| offset_HARD | 0.2350 | 0.2929 | 0.2891 | 31 | 2022 |
+| sigma | 0.4142 | 0.1492 | 0.1132 | 31 | – |
 
-Track temperature (within-track, across years): slope_SOFT: +0.00031 ± 0.00079 %/°C (n=105); slope_MEDIUM: +0.00039 ± 0.00051 %/°C (n=162); slope_HARD: +0.00056 ± 0.00056 %/°C (n=145); fuel: +0.00043 ± 0.00030 %/°C (n=165). **No effect is distinguishable from zero**, so the simulator applies none (T1).
+Track temperature (within-track, across years): slope_SOFT: +0.00031 ± 0.00079 %/°C (n=105); slope_MEDIUM: +0.00040 ± 0.00052 %/°C (n=163); slope_HARD: +0.00056 ± 0.00056 %/°C (n=146); fuel: +0.00042 ± 0.00031 %/°C (n=166). **No effect is distinguishable from zero**, so the simulator applies none (T1).
 
 ### 2026 calendar tracks
 
@@ -346,29 +346,29 @@ Wear in seconds per lap of tyre age (net of fuel). Source `track` = fitted at th
 
 | Track | Dry races | Base lap s | Wear S / M / H (s/lap) | Pit loss s | SC / VSC per race | Overtake difficulty | Notes |
 |---|---|---|---|---|---|---|---|
-| Australian Grand Prix | 6 | 86.19 | +0.064 / +0.023 / +0.053 | 21.8 | 0.75 / 0.69 | -0.28 |  |
-| Chinese Grand Prix | 5 | 98.99 | +0.103 / +0.120 / +0.036 | 23.0 | 0.75 / 0.57 | 0.65 |  |
-| Japanese Grand Prix | 6 | 96.73 | +0.072 / +0.039 / +0.028 | 23.4 | 0.75 / 0.56 | -0.05 |  |
-| Miami Grand Prix | 5 | 94.76 | +0.004 / +0.043 / +0.030 | 19.6 | 0.75 / 0.58 | 0.51 |  |
-| Canadian Grand Prix | 5 | 78.23 | +0.069 / +0.066 / +0.026 | 19.7 | 0.75 / 0.59 | -0.50 |  base scaled from 2025 |
-| Monaco Grand Prix | 6 | 78.82 | -0.054 / -0.034 / -0.021 | 21.8 | 0.75 / 0.56 | -3.53 | negative net wear: SOFT, MEDIUM, HARD |
-| Barcelona Grand Prix | 9 | 83.78 | +0.224 / +0.191 / +0.146 | 23.8 | 0.75 / 0.54 | 0.44 |  |
-| Austrian Grand Prix | 11 | 73.61 | +0.050 / +0.057 / +0.038 | 21.3 | 0.75 / 0.58 | 0.62 |  |
-| British Grand Prix | 8 | 96.07 | +0.081 / +0.078 / +0.105 | 21.3 | 0.75 / 0.55 | 0.25 |  |
-| Belgian Grand Prix | 7 | 111.95 | +0.099 / +0.116 / +0.084 | 19.7 | 0.75 / 0.56 | 0.34 |  |
-| Hungarian Grand Prix | 7 | 86.86 | +0.070 / +0.075 / +0.081 | 22.1 | 0.75 / 0.58 | -0.46 |  |
-| Dutch Grand Prix | 5 | 77.93 | +0.050 / +0.080 / +0.050 | 19.6 | 0.75 / 0.58 | -0.93 |  |
-| Italian Grand Prix | 9 | 87.89 | +0.047 / +0.011 / +0.003 | 25.3 | 0.75 / 0.62 | 0.24 |  |
-| Spanish Grand Prix | 1 | 102.68 | +0.029 / +0.064 / -0.011 | 26.6 | 0.75 / 0.60 | -1.26 | negative net wear: HARD |
-| Azerbaijan Grand Prix | 8 | 110.56 | -0.038 / -0.019 / +0.040 | 21.4 | 0.75 / 0.58 | -0.29 | negative net wear: SOFT, MEDIUM |
+| Australian Grand Prix | 6 | 86.19 | +0.064 / +0.023 / +0.056 | 21.8 | 0.75 / 0.66 | -0.28 |  |
+| Chinese Grand Prix | 5 | 98.99 | +0.103 / +0.120 / +0.028 | 23.0 | 0.75 / 0.58 | 0.66 |  |
+| Japanese Grand Prix | 6 | 96.73 | +0.072 / +0.039 / +0.030 | 23.4 | 0.75 / 0.57 | -0.04 |  |
+| Miami Grand Prix | 5 | 94.76 | +0.004 / +0.042 / +0.027 | 19.6 | 0.75 / 0.59 | 0.51 |  |
+| Canadian Grand Prix | 5 | 78.15 | +0.068 / +0.066 / +0.047 | 19.7 | 0.75 / 0.59 | -0.50 |  base scaled from 2025 |
+| Monaco Grand Prix | 6 | 78.82 | -0.054 / -0.035 / -0.027 | 21.8 | 0.75 / 0.57 | -3.52 | negative net wear: SOFT, MEDIUM, HARD |
+| Barcelona Grand Prix | 9 | 83.78 | +0.224 / +0.192 / +0.147 | 23.8 | 0.75 / 0.56 | 0.45 |  |
+| Austrian Grand Prix | 11 | 73.61 | +0.050 / +0.057 / +0.038 | 21.3 | 0.75 / 0.59 | 0.62 |  |
+| British Grand Prix | 8 | 96.07 | +0.081 / +0.079 / +0.106 | 21.3 | 0.75 / 0.57 | 0.25 |  |
+| Belgian Grand Prix | 7 | 111.95 | +0.099 / +0.116 / +0.081 | 19.7 | 0.75 / 0.57 | 0.35 |  |
+| Hungarian Grand Prix | 7 | 86.86 | +0.070 / +0.075 / +0.082 | 22.1 | 0.75 / 0.59 | -0.46 |  |
+| Dutch Grand Prix | 5 | 77.93 | +0.050 / +0.080 / +0.051 | 19.6 | 0.75 / 0.59 | -0.93 |  |
+| Italian Grand Prix | 9 | 87.89 | +0.047 / +0.011 / +0.005 | 25.3 | 0.75 / 0.61 | 0.24 |  |
+| Spanish Grand Prix | 1 | 102.68 | +0.029 / +0.064 / -0.011 | 26.6 | 0.75 / 0.60 | -1.24 | negative net wear: HARD |
+| Azerbaijan Grand Prix | 8 | 110.56 | -0.038 / -0.020 / +0.066 | 21.4 | 0.75 / 0.58 | -0.29 | negative net wear: SOFT, MEDIUM |
 | Bahrain Grand Prix in Malaysia | 0 | – | – | – | – | – | No dry race at this circuit (2026 race was wet). Not simulated. |
-| Singapore Grand Prix | 6 | 100.37 | +0.002 / -0.003 / +0.049 | 24.1 | 0.75 / 0.58 | -0.68 | negative net wear: MEDIUM |
-| United States Grand Prix | 8 | 102.63 | +0.085 / +0.090 / +0.077 | 21.7 | 0.75 / 0.60 | 0.90 |  |
-| Mexico City Grand Prix | 8 | 82.37 | +0.032 / +0.036 / +0.037 | 23.5 | 0.75 / 0.66 | 0.24 |  |
-| Brazilian Grand Prix | 6 | 75.84 | +0.085 / +0.066 / +0.083 | 22.1 | 0.75 / 0.60 | -0.25 |  base scaled from 2025 |
-| Las Vegas Grand Prix | 4 | 100.68 | -0.044 / -0.050 / +0.035 | 22.3 | 0.75 / 0.61 | 0.55 | negative net wear: SOFT, MEDIUM |
-| Qatar Grand Prix | 4 | 90.09 | +0.074 / +0.046 / +0.025 | 27.0 | 0.75 / 0.58 | -0.24 |  base scaled from 2025 |
-| Abu Dhabi Grand Prix | 8 | 91.57 | +0.083 / +0.090 / +0.066 | 22.7 | 0.75 / 0.57 | 0.92 |  base scaled from 2025 |
+| Singapore Grand Prix | 6 | 100.37 | +0.002 / -0.003 / +0.060 | 24.1 | 0.75 / 0.59 | -0.68 | negative net wear: MEDIUM |
+| United States Grand Prix | 8 | 102.63 | +0.085 / +0.090 / +0.082 | 21.7 | 0.75 / 0.60 | 0.91 |  |
+| Mexico City Grand Prix | 8 | 82.37 | +0.032 / +0.035 / +0.049 | 23.5 | 0.75 / 0.64 | 0.25 |  |
+| Brazilian Grand Prix | 6 | 75.77 | +0.085 / +0.065 / +0.045 | 22.1 | 0.75 / 0.60 | -0.26 |  base scaled from 2025 |
+| Las Vegas Grand Prix | 4 | 100.68 | -0.044 / -0.052 / +0.060 | 22.3 | 0.75 / 0.60 | 0.57 | negative net wear: SOFT, MEDIUM |
+| Qatar Grand Prix | 5 | 89.72 | +0.073 / +0.162 / +0.155 | 27.8 | 0.75 / 0.59 | -0.35 |  |
+| Abu Dhabi Grand Prix | 8 | 91.49 | +0.083 / +0.088 / +0.055 | 22.7 | 0.75 / 0.58 | 0.93 |  base scaled from 2025 |
 
 \* pooled value. Overtake difficulty = track intercept in the pass model (lower = harder; 0 = pooled average).
 
@@ -376,23 +376,23 @@ Wear in seconds per lap of tyre age (net of fuel). Source `track` = fitted at th
 
 | Type | Deployments | Rate per dry race | Variance/mean | Between-track difference detected | Wet ratio (95% CI) | 2026 vs earlier (95% CI) | 2026 ratio applied |
 |---|---|---|---|---|---|---|---|
-| SC | 153 | 0.755 | 0.91 | **no**: every track gets the pooled rate | 1.29 (0.87–1.89) | 1.02 (0.62–1.70) | no |
-| VSC | 121 | 0.591 | 1.03 | yes | 1.34 (0.88–2.06) | 2.13 (1.37–3.31) | yes |
-| RED | 28 | 0.126 | 1.67 | yes | 1.64 (0.69–3.87) | 1.42 (0.49–4.12) | no |
+| SC | 153 | 0.750 | 0.92 | **no**: every track gets the pooled rate | 1.29 (0.88–1.90) | 0.98 (0.59–1.62) | no |
+| VSC | 122 | 0.594 | 1.02 | yes | 1.34 (0.87–2.05) | 2.12 (1.37–3.27) | yes |
+| RED | 28 | 0.125 | 1.68 | yes | 1.65 (0.70–3.90) | 1.36 (0.47–3.93) | no |
 
-Lap time under SC = 1.497 x clean lap (n=4,299), under VSC = 1.344 x (n=337). Pit stop cost vs cars staying out: under SC 0.62 x green loss (n=393), under VSC 0.73 x (n=290). Green-flag stops measured: 3,629.
+Lap time under SC = 1.497 x clean lap (n=4,299), under VSC = 1.344 x (n=337). Pit stop cost vs cars staying out: under SC 0.62 x green loss (n=393), under VSC 0.74 x (n=296). Green-flag stops measured: 3,660.
 
 ### Retirements and starts
 
-Retirement rate by season: 2018: 0.195 (82/420), 2019: 0.136 (57/419), 2020: 0.165 (56/339), 2021: 0.138 (58/420), 2022: 0.166 (73/439), 2023: 0.136 (59/435), 2024: 0.103 (49/476), 2025: 0.107 (51/476), 2026: 0.183 (83/453). 14% of retirements happen on lap 1. Wet races 0.160 vs dry 0.144. Cause (mechanical vs incident) is not modelled: Jolpica reports 241 retirements as plain 'Retired' (R4).
+Retirement rate by season: 2018: 0.195 (82/420), 2019: 0.136 (57/419), 2020: 0.165 (56/339), 2021: 0.138 (58/420), 2022: 0.166 (73/439), 2023: 0.136 (59/435), 2024: 0.103 (49/476), 2025: 0.107 (51/476), 2026: 0.181 (86/475). 14% of retirements happen on lap 1. Wet races 0.160 vs dry 0.144. Cause (mechanical vs incident) is not modelled: Jolpica reports 241 retirements as plain 'Retired' (R4).
 
-Lap-1 position change: empirical distribution per grid slot from 3,137 dry starts; per-track spread scaled by an EB-shrunk ratio (between-track SD of log spread = 0.28).
+Lap-1 position change: empirical distribution per grid slot from 3,159 dry starts; per-track spread scaled by an EB-shrunk ratio (between-track SD of log spread = 0.28).
 
 ### Overtaking
 
-71,434 close-following pairs (within 3.0 s), 4,042 passes. Pace advantage coefficient 1.94 ± 0.07 per s/lap; gap -4.47 ± 0.11 per s; interaction 0.65 ± 0.08. Track penalty chosen by 5-fold CV: 1. Era offsets: 2018-21 -0.41 ± 0.20, 2022-25 -0.37 ± 0.20, 2026 -0.31 ± 0.20.
+71,828 close-following pairs (within 3.0 s), 4,063 passes. Pace advantage coefficient 1.94 ± 0.07 per s/lap; gap -4.47 ± 0.11 per s; interaction 0.64 ± 0.08. Track penalty chosen by 5-fold CV: 1. Era offsets: 2018-21 -0.40 ± 0.20, 2022-25 -0.37 ± 0.20, 2026 -0.33 ± 0.20.
 
-Calibration (mean predicted vs observed pass rate by decile of prediction): 0.000/0.001, 0.000/0.001, 0.000/0.001, 0.000/0.001, 0.001/0.004, 0.004/0.005, 0.013/0.009, 0.033/0.026, 0.091/0.082, 0.424/0.436.
+Calibration (mean predicted vs observed pass rate by decile of prediction): 0.000/0.001, 0.000/0.001, 0.000/0.001, 0.000/0.001, 0.001/0.003, 0.004/0.006, 0.013/0.009, 0.033/0.025, 0.090/0.081, 0.424/0.437.
 
 ### Wet weather (pooled across all tracks; labelled pooled on the site)
 

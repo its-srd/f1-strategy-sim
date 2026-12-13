@@ -17,13 +17,13 @@
   "dry_races": 6,
   "pace": {
    "fuel": {
-    "mean": -0.077734,
-    "sd": 0.013101,
+    "mean": -0.077748,
+    "sd": 0.013091,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.066996,
-    "sd_s": 0.011291
+    "mean_s": -0.067008,
+    "sd_s": 0.011282
    },
    "fuel2": {
     "mean": 0.000407,
@@ -35,22 +35,22 @@
     "sd_s": 0.00017
    },
    "traffic": {
-    "mean": 0.600038,
-    "sd": 0.090751,
+    "mean": 0.600195,
+    "sd": 0.090721,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.517146,
-    "sd_s": 0.078214
+    "mean_s": 0.517282,
+    "sd_s": 0.078188
    },
    "curve": {
-    "mean": -0.000276,
-    "sd": 0.000384,
+    "mean": -0.000288,
+    "sd": 0.000389,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000238,
-    "sd_s": 0.000331
+    "mean_s": -0.000248,
+    "sd_s": 0.000335
    },
    "slope_SOFT": {
     "mean": 0.074118,
@@ -62,22 +62,22 @@
     "sd_s": 0.014966
    },
    "slope_MEDIUM": {
-    "mean": 0.026898,
-    "sd": 0.016894,
+    "mean": 0.026831,
+    "sd": 0.016949,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.023182,
-    "sd_s": 0.014561
+    "mean_s": 0.023125,
+    "sd_s": 0.014607
    },
    "slope_HARD": {
-    "mean": 0.061315,
-    "sd": 0.019457,
+    "mean": 0.064565,
+    "sd": 0.025065,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.052845,
-    "sd_s": 0.016769
+    "mean_s": 0.055646,
+    "sd_s": 0.021602
    },
    "offset_SOFT": {
     "mean": -0.473778,
@@ -89,26 +89,26 @@
     "sd_s": 0.18629
    },
    "offset_HARD": {
-    "mean": -0.089219,
-    "sd": 0.195317,
+    "mean": -0.090007,
+    "sd": 0.19509,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.076894,
-    "sd_s": 0.168335
+    "mean_s": -0.077573,
+    "sd_s": 0.16814
    },
    "sigma": {
-    "mean": 0.490513,
-    "sd": 0.014745,
+    "mean": 0.490508,
+    "sd": 0.014718,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.422752,
-    "sd_s": 0.012708
+    "mean_s": 0.422748,
+    "sd_s": 0.012685
    }
   },
   "pit": {
-   "green_loss_s": 21.788981,
+   "green_loss_s": 21.78898,
    "sd": 1.280699,
    "n_stops": 78,
    "years": [
@@ -120,40 +120,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.692057,
-   "sd": 0.125203,
+   "rate_per_race": 0.661673,
+   "sd": 0.100638,
    "n_races": 6,
    "observed": 8
   },
   "red_rate": {
-   "rate_per_race": 0.548603,
-   "sd": 0.26735,
+   "rate_per_race": 0.548569,
+   "sd": 0.267385,
    "n_races": 6,
    "observed": 4
   },
   "overtake": {
-   "intercept": -0.28437,
-   "se": 0.218348,
+   "intercept": -0.281196,
+   "se": 0.218307,
    "pairs": 2306.0,
    "passes": 98.0,
    "races": 6.0,
    "raw_pass_rate_within_1s": 0.091087
   },
   "start": {
-   "raw_ratio": 0.87135,
+   "raw_ratio": 0.869829,
    "n_races": 6,
    "n": 118,
-   "ratio": 0.877423
+   "ratio": 0.875945
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999967,
+   "rate": 0.146449,
+   "ratio": 1.000009,
    "starts": 139
   },
   "max_stint": {
@@ -507,13 +507,13 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.061921,
-    "sd": 0.007997,
+    "mean": -0.061925,
+    "sd": 0.007981,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.063551,
-    "sd_s": 0.008208
+    "mean_s": -0.063555,
+    "sd_s": 0.008191
    },
    "fuel2": {
     "mean": -4e-05,
@@ -522,25 +522,25 @@
     "last_year": 2026,
     "source": "track",
     "mean_s": -4.1e-05,
-    "sd_s": 0.000134
+    "sd_s": 0.000133
    },
    "traffic": {
-    "mean": 0.24947,
-    "sd": 0.05881,
+    "mean": 0.249525,
+    "sd": 0.058764,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.256034,
-    "sd_s": 0.060358
+    "mean_s": 0.25609,
+    "sd_s": 0.06031
    },
    "curve": {
-    "mean": -0.000399,
-    "sd": 0.000456,
+    "mean": -0.000423,
+    "sd": 0.000466,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.00041,
-    "sd_s": 0.000468
+    "mean_s": -0.000434,
+    "sd_s": 0.000478
    },
    "slope_SOFT": {
     "mean": 0.082637,
@@ -552,22 +552,22 @@
     "sd_s": 0.018349
    },
    "slope_MEDIUM": {
-    "mean": 0.087588,
-    "sd": 0.014298,
+    "mean": 0.087951,
+    "sd": 0.014361,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.089892,
-    "sd_s": 0.014674
+    "mean_s": 0.090265,
+    "sd_s": 0.014739
    },
    "slope_HARD": {
-    "mean": 0.075467,
-    "sd": 0.016198,
+    "mean": 0.079425,
+    "sd": 0.02269,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.077452,
-    "sd_s": 0.016625
+    "mean_s": 0.081514,
+    "sd_s": 0.023287
    },
    "offset_SOFT": {
     "mean": -0.085831,
@@ -579,22 +579,22 @@
     "sd_s": 0.134674
    },
    "offset_HARD": {
-    "mean": 0.060206,
-    "sd": 0.119014,
+    "mean": 0.059886,
+    "sd": 0.11889,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.06179,
-    "sd_s": 0.122146
+    "mean_s": 0.061462,
+    "sd_s": 0.122018
    },
    "sigma": {
     "mean": 0.376126,
-    "sd": 0.011995,
+    "sd": 0.011961,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
     "mean_s": 0.386022,
-    "sd_s": 0.01231
+    "sd_s": 0.012276
    }
   },
   "pit": {
@@ -613,40 +613,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.597056,
-   "sd": 0.113744,
+   "rate_per_race": 0.597463,
+   "sd": 0.094199,
    "n_races": 8,
    "observed": 5
   },
   "red_rate": {
-   "rate_per_race": 0.021781,
-   "sd": 0.047446,
+   "rate_per_race": 0.021618,
+   "sd": 0.047275,
    "n_races": 8,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.901654,
-   "se": 0.203556,
+   "intercept": 0.908303,
+   "se": 0.203531,
    "pairs": 2699.0,
    "passes": 223.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.217442
   },
   "start": {
-   "raw_ratio": 1.206923,
+   "raw_ratio": 1.204816,
    "n_races": 8,
    "n": 162,
-   "ratio": 1.198517
+   "ratio": 1.196534
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.99996,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 162
   },
   "max_stint": {
@@ -1570,7 +1570,7 @@
   "has_dry_data": true,
   "total_laps": 57,
   "base_lap": {
-   "base_s": 100.867878,
+   "base_s": 100.772245,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -1581,40 +1581,40 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.059972,
-    "sd": 0.034494,
+    "mean": -0.060061,
+    "sd": 0.03449,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.060493,
-    "sd_s": 0.034793
+    "mean_s": -0.060524,
+    "sd_s": 0.034756
    },
    "fuel2": {
-    "mean": -7.3e-05,
+    "mean": -7.2e-05,
     "sd": 0.000494,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -7.4e-05,
+    "mean_s": -7.3e-05,
     "sd_s": 0.000498
    },
    "traffic": {
-    "mean": 0.236839,
-    "sd": 0.147184,
+    "mean": 0.237208,
+    "sd": 0.147166,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.238894,
-    "sd_s": 0.148462
+    "mean_s": 0.23904,
+    "sd_s": 0.148302
    },
    "curve": {
-    "mean": 0.000204,
-    "sd": 0.000972,
+    "mean": 0.000179,
+    "sd": 0.00107,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.000206,
-    "sd_s": 0.000981
+    "mean_s": 0.00018,
+    "sd_s": 0.001079
    },
    "slope_SOFT": {
     "mean": 0.105022,
@@ -1622,26 +1622,26 @@
     "n_races": 7,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.105934,
-    "sd_s": 0.067983
+    "mean_s": 0.105833,
+    "sd_s": 0.067919
    },
    "slope_MEDIUM": {
-    "mean": 0.082875,
-    "sd": 0.048771,
+    "mean": 0.081785,
+    "sd": 0.05103,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.083594,
-    "sd_s": 0.049194
+    "mean_s": 0.082416,
+    "sd_s": 0.051424
    },
    "slope_HARD": {
-    "mean": 0.092312,
-    "sd": 0.044238,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 7,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.093114,
-    "sd_s": 0.044622
+    "mean_s": 0.06013,
+    "sd_s": 0.058777
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -1649,26 +1649,26 @@
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.212431,
-    "sd_s": 0.424146
+    "mean_s": -0.212229,
+    "sd_s": 0.423744
    },
    "offset_HARD": {
-    "mean": 0.204693,
-    "sd": 0.292361,
+    "mean": 0.201765,
+    "sd": 0.291722,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.20647,
-    "sd_s": 0.294898
+    "mean_s": 0.203323,
+    "sd_s": 0.293975
    },
    "sigma": {
-    "mean": 0.364489,
-    "sd": 0.114029,
+    "mean": 0.364476,
+    "sd": 0.113614,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.367652,
-    "sd_s": 0.115019
+    "mean_s": 0.367291,
+    "sd_s": 0.114491
    }
   },
   "pit": {
@@ -1687,40 +1687,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 6
   },
   "vsc_rate": {
-   "rate_per_race": 0.575387,
-   "sd": 0.111661,
+   "rate_per_race": 0.582611,
+   "sd": 0.093021,
    "n_races": 8,
    "observed": 4
   },
   "red_rate": {
-   "rate_per_race": 0.125136,
-   "sd": 0.113725,
+   "rate_per_race": 0.125,
+   "sd": 0.113678,
    "n_races": 8,
    "observed": 1
   },
   "overtake": {
-   "intercept": 0.492104,
-   "se": 0.20776,
+   "intercept": 0.495657,
+   "se": 0.207741,
    "pairs": 2614.0,
    "passes": 198.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.194589
   },
   "start": {
-   "raw_ratio": 1.029131,
+   "raw_ratio": 1.027334,
    "n_races": 8,
    "n": 158,
-   "ratio": 1.028006
+   "ratio": 1.026283
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.99996,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 160
   },
   "max_stint": {
@@ -2274,7 +2274,7 @@
   "has_dry_data": true,
   "total_laps": 87,
   "base_lap": {
-   "base_s": 59.537319,
+   "base_s": 59.480872,
    "from_year": 2020,
    "scaled_by_years": [
     2021,
@@ -2290,40 +2290,40 @@
   "dry_races": 1,
   "pace": {
    "fuel": {
-    "mean": -0.063259,
-    "sd": 0.03834,
+    "mean": -0.063414,
+    "sd": 0.038337,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.037662,
-    "sd_s": 0.022827
+    "mean_s": -0.037719,
+    "sd_s": 0.022803
    },
    "fuel2": {
-    "mean": 4.9e-05,
+    "mean": 5.1e-05,
     "sd": 0.000547,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 2.9e-05,
+    "mean_s": 3e-05,
     "sd_s": 0.000326
    },
    "traffic": {
-    "mean": 0.276327,
-    "sd": 0.214399,
+    "mean": 0.277679,
+    "sd": 0.214387,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.164518,
-    "sd_s": 0.127648
+    "mean_s": 0.165166,
+    "sd_s": 0.127519
    },
    "curve": {
-    "mean": -0.000123,
-    "sd": 0.001082,
+    "mean": -0.000137,
+    "sd": 0.001168,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -7.3e-05,
-    "sd_s": 0.000644
+    "mean_s": -8.2e-05,
+    "sd_s": 0.000695
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -2331,26 +2331,26 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.052139,
-    "sd_s": 0.044542
+    "mean_s": 0.052089,
+    "sd_s": 0.0445
    },
    "slope_MEDIUM": {
-    "mean": 0.069037,
-    "sd": 0.055457,
+    "mean": 0.069801,
+    "sd": 0.056496,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.041103,
-    "sd_s": 0.033017
+    "mean_s": 0.041518,
+    "sd_s": 0.033604
    },
    "slope_HARD": {
-    "mean": 0.05363,
-    "sd": 0.053811,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.03193,
-    "sd_s": 0.032038
+    "mean_s": 0.035492,
+    "sd_s": 0.034693
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -2358,71 +2358,71 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.125387,
-    "sd_s": 0.250352
+    "mean_s": -0.125268,
+    "sd_s": 0.250115
    },
    "offset_HARD": {
-    "mean": 0.238229,
-    "sd": 0.293508,
+    "mean": 0.235017,
+    "sd": 0.292866,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.141835,
-    "sd_s": 0.174747
+    "mean_s": 0.13979,
+    "sd_s": 0.174199
    },
    "sigma": {
-    "mean": 0.412639,
-    "sd": 0.149321,
+    "mean": 0.412605,
+    "sd": 0.148777,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.245674,
-    "sd_s": 0.088902
+    "mean_s": 0.245421,
+    "sd_s": 0.088494
    }
   },
   "pit": {
-   "green_loss_s": 23.670583,
-   "sd": 2.471309,
+   "green_loss_s": 23.669024,
+   "sd": 2.471303,
    "n_stops": 20,
    "years": [
     2020
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 1,
    "observed": 2
   },
   "vsc_rate": {
-   "rate_per_race": 0.627182,
-   "sd": 0.126573,
+   "rate_per_race": 0.617059,
+   "sd": 0.101133,
    "n_races": 1,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.078768,
-   "sd": 0.171587,
+   "rate_per_race": 0.078234,
+   "sd": 0.171084,
    "n_races": 1,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.470209,
-   "se": 0.282149,
+   "intercept": 0.467128,
+   "se": 0.282102,
    "pairs": 693.0,
    "passes": 28.0,
    "races": 1.0,
    "raw_pass_rate_within_1s": 0.084639
   },
   "start": {
-   "raw_ratio": 1.634244,
+   "raw_ratio": 1.63139,
    "n_races": 1,
    "n": 18,
-   "ratio": 1.432891
+   "ratio": 1.431615
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 20
   },
   "max_stint": null,
@@ -2508,40 +2508,40 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.077005,
-    "sd": 0.013426,
+    "mean": -0.077018,
+    "sd": 0.013416,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.085136,
-    "sd_s": 0.014843
+    "mean_s": -0.08515,
+    "sd_s": 0.014833
    },
    "fuel2": {
-    "mean": 0.000256,
+    "mean": 0.000257,
     "sd": 0.000211,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000283,
+    "mean_s": 0.000284,
     "sd_s": 0.000233
    },
    "traffic": {
-    "mean": 0.226953,
-    "sd": 0.057959,
+    "mean": 0.227005,
+    "sd": 0.057912,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.250919,
-    "sd_s": 0.064079
+    "mean_s": 0.250976,
+    "sd_s": 0.064027
    },
    "curve": {
-    "mean": 0.001333,
-    "sd": 0.000363,
+    "mean": 0.001374,
+    "sd": 0.000368,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.001474,
-    "sd_s": 0.000401
+    "mean_s": 0.001519,
+    "sd_s": 0.000407
    },
    "slope_SOFT": {
     "mean": -0.034018,
@@ -2553,22 +2553,22 @@
     "sd_s": 0.020269
    },
    "slope_MEDIUM": {
-    "mean": -0.017129,
-    "sd": 0.017249,
+    "mean": -0.017679,
+    "sd": 0.017352,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.018938,
-    "sd_s": 0.01907
+    "mean_s": -0.019546,
+    "sd_s": 0.019185
    },
    "slope_HARD": {
-    "mean": 0.035783,
-    "sd": 0.043406,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.039562,
-    "sd_s": 0.047989
+    "mean_s": 0.06597,
+    "sd_s": 0.064485
    },
    "offset_SOFT": {
     "mean": -0.123795,
@@ -2580,22 +2580,22 @@
     "sd_s": 0.130509
    },
    "offset_HARD": {
-    "mean": 0.245137,
-    "sd": 0.29222,
+    "mean": 0.24221,
+    "sd": 0.29158,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.271022,
-    "sd_s": 0.323077
+    "mean_s": 0.267786,
+    "sd_s": 0.32237
    },
    "sigma": {
-    "mean": 0.302049,
-    "sd": 0.011351,
+    "mean": 0.30205,
+    "sd": 0.011316,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.333944,
-    "sd_s": 0.01255
+    "mean_s": 0.333945,
+    "sd_s": 0.012511
    }
   },
   "pit": {
@@ -2613,40 +2613,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 8
   },
   "vsc_rate": {
-   "rate_per_race": 0.575387,
-   "sd": 0.111661,
+   "rate_per_race": 0.582611,
+   "sd": 0.093021,
    "n_races": 8,
    "observed": 4
   },
   "red_rate": {
-   "rate_per_race": 0.125136,
-   "sd": 0.113725,
+   "rate_per_race": 0.125,
+   "sd": 0.113678,
    "n_races": 8,
    "observed": 1
   },
   "overtake": {
-   "intercept": -0.291554,
-   "se": 0.209127,
+   "intercept": -0.288256,
+   "se": 0.209132,
    "pairs": 2737.0,
    "passes": 150.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.111508
   },
   "start": {
-   "raw_ratio": 0.642324,
+   "raw_ratio": 0.641202,
    "n_races": 8,
    "n": 159,
-   "ratio": 0.653174
+   "ratio": 0.652034
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999966,
+   "rate": 0.146449,
+   "ratio": 1.000009,
    "starts": 162
   },
   "max_stint": {
@@ -3132,13 +3132,13 @@
   "dry_races": 9,
   "pace": {
    "fuel": {
-    "mean": -0.070543,
-    "sd": 0.009774,
+    "mean": -0.070549,
+    "sd": 0.009761,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.0591,
-    "sd_s": 0.008188
+    "mean_s": -0.059105,
+    "sd_s": 0.008177
    },
    "fuel2": {
     "mean": -2e-06,
@@ -3150,22 +3150,22 @@
     "sd_s": 0.000118
    },
    "traffic": {
-    "mean": 0.158096,
-    "sd": 0.064247,
+    "mean": 0.158163,
+    "sd": 0.064205,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.132452,
-    "sd_s": 0.053826
+    "mean_s": 0.132508,
+    "sd_s": 0.05379
    },
    "curve": {
-    "mean": -0.001047,
-    "sd": 0.000637,
+    "mean": -0.001081,
+    "sd": 0.000661,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000877,
-    "sd_s": 0.000534
+    "mean_s": -0.000906,
+    "sd_s": 0.000554
    },
    "slope_SOFT": {
     "mean": 0.267462,
@@ -3177,22 +3177,22 @@
     "sd_s": 0.022938
    },
    "slope_MEDIUM": {
-    "mean": 0.228057,
-    "sd": 0.019266,
+    "mean": 0.229515,
+    "sd": 0.019389,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.191064,
-    "sd_s": 0.016141
+    "mean_s": 0.192286,
+    "sd_s": 0.016244
    },
    "slope_HARD": {
-    "mean": 0.174391,
-    "sd": 0.021536,
+    "mean": 0.175606,
+    "sd": 0.026804,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.146103,
-    "sd_s": 0.018042
+    "mean_s": 0.147121,
+    "sd_s": 0.022456
    },
    "offset_SOFT": {
     "mean": -0.448982,
@@ -3204,22 +3204,22 @@
     "sd_s": 0.167883
    },
    "offset_HARD": {
-    "mean": 0.372353,
-    "sd": 0.143812,
+    "mean": 0.371497,
+    "sd": 0.143673,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.311954,
-    "sd_s": 0.120485
+    "mean_s": 0.311237,
+    "sd_s": 0.120368
    },
    "sigma": {
-    "mean": 0.487655,
-    "sd": 0.013656,
+    "mean": 0.487656,
+    "sd": 0.013626,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.408553,
-    "sd_s": 0.011441
+    "mean_s": 0.408554,
+    "sd_s": 0.011416
    }
   },
   "pit": {
@@ -3238,40 +3238,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 7,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.543833,
-   "sd": 0.109752,
+   "rate_per_race": 0.561242,
+   "sd": 0.091985,
    "n_races": 7,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.024291,
-   "sd": 0.052915,
+   "rate_per_race": 0.024111,
+   "sd": 0.052726,
    "n_races": 7,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.441124,
-   "se": 0.203185,
+   "intercept": 0.445509,
+   "se": 0.203173,
    "pairs": 3767.0,
    "passes": 230.0,
    "races": 9.0,
    "raw_pass_rate_within_1s": 0.186599
   },
   "start": {
-   "raw_ratio": 0.997022,
+   "raw_ratio": 0.995281,
    "n_races": 7,
    "n": 141,
-   "ratio": 0.997148
+   "ratio": 0.99548
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999958,
+   "rate": 0.146448,
+   "ratio": 1.000004,
    "starts": 181
   },
   "max_stint": {
@@ -4259,13 +4259,13 @@
   "dry_races": 7,
   "pace": {
    "fuel": {
-    "mean": -0.052847,
-    "sd": 0.010192,
+    "mean": -0.052854,
+    "sd": 0.010179,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.045904,
-    "sd_s": 0.008853
+    "mean_s": -0.04591,
+    "sd_s": 0.008842
    },
    "fuel2": {
     "mean": -5.3e-05,
@@ -4277,22 +4277,22 @@
     "sd_s": 0.000118
    },
    "traffic": {
-    "mean": 0.692924,
-    "sd": 0.07839,
+    "mean": 0.693029,
+    "sd": 0.078355,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.601886,
-    "sd_s": 0.068091
+    "mean_s": 0.601976,
+    "sd_s": 0.06806
    },
    "curve": {
-    "mean": -9.4e-05,
-    "sd": 0.000437,
+    "mean": -8.8e-05,
+    "sd": 0.000446,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -8.1e-05,
-    "sd_s": 0.00038
+    "mean_s": -7.7e-05,
+    "sd_s": 0.000388
    },
    "slope_SOFT": {
     "mean": 0.080241,
@@ -4304,22 +4304,22 @@
     "sd_s": 0.016909
    },
    "slope_MEDIUM": {
-    "mean": 0.085911,
-    "sd": 0.017869,
+    "mean": 0.085943,
+    "sd": 0.01798,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.074624,
-    "sd_s": 0.015521
+    "mean_s": 0.074651,
+    "sd_s": 0.015617
    },
    "slope_HARD": {
-    "mean": 0.093457,
-    "sd": 0.017973,
+    "mean": 0.094854,
+    "sd": 0.024144,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.081178,
-    "sd_s": 0.015611
+    "mean_s": 0.082391,
+    "sd_s": 0.020972
    },
    "offset_SOFT": {
     "mean": -0.118226,
@@ -4331,22 +4331,22 @@
     "sd_s": 0.16513
    },
    "offset_HARD": {
-    "mean": 0.052455,
-    "sd": 0.178348,
+    "mean": 0.051656,
+    "sd": 0.178158,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.045563,
-    "sd_s": 0.154916
+    "mean_s": 0.04487,
+    "sd_s": 0.154751
    },
    "sigma": {
-    "mean": 0.550778,
-    "sd": 0.013734,
+    "mean": 0.550774,
+    "sd": 0.013705,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.478415,
-    "sd_s": 0.01193
+    "mean_s": 0.478412,
+    "sd_s": 0.011904
    }
   },
   "pit": {
@@ -4364,40 +4364,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 0
   },
   "vsc_rate": {
-   "rate_per_race": 0.578802,
-   "sd": 0.114501,
+   "rate_per_race": 0.58514,
+   "sd": 0.094639,
    "n_races": 6,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.027456,
-   "sd": 0.059809,
+   "rate_per_race": 0.027253,
+   "sd": 0.059598,
    "n_races": 6,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.461343,
-   "se": 0.207857,
+   "intercept": -0.45564,
+   "se": 0.207833,
    "pairs": 3475.0,
    "passes": 176.0,
    "races": 7.0,
    "raw_pass_rate_within_1s": 0.144287
   },
   "start": {
-   "raw_ratio": 1.076312,
+   "raw_ratio": 1.074432,
    "n_races": 6,
    "n": 121,
-   "ratio": 1.072421
+   "ratio": 1.070655
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999958,
+   "rate": 0.146448,
+   "ratio": 1.000003,
    "starts": 182
   },
   "max_stint": {
@@ -5490,7 +5490,7 @@
   "has_dry_data": true,
   "total_laps": 63,
   "base_lap": {
-   "base_s": 83.185664,
+   "base_s": 83.106796,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -5501,40 +5501,40 @@
   "dry_races": 3,
   "pace": {
    "fuel": {
-    "mean": -0.038367,
-    "sd": 0.034524,
+    "mean": -0.038456,
+    "sd": 0.03452,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.031916,
-    "sd_s": 0.028719
+    "mean_s": -0.031959,
+    "sd_s": 0.028689
    },
    "fuel2": {
-    "mean": -0.000355,
-    "sd": 0.000493,
+    "mean": -0.000354,
+    "sd": 0.000492,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000295,
-    "sd_s": 0.00041
+    "mean_s": -0.000294,
+    "sd_s": 0.000409
    },
    "traffic": {
-    "mean": 0.358782,
-    "sd": 0.150113,
+    "mean": 0.359179,
+    "sd": 0.150095,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.298455,
-    "sd_s": 0.124873
+    "mean_s": 0.298503,
+    "sd_s": 0.124739
    },
    "curve": {
-    "mean": -0.000291,
-    "sd": 0.000962,
+    "mean": -0.00029,
+    "sd": 0.001062,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000242,
-    "sd_s": 0.0008
+    "mean_s": -0.000241,
+    "sd_s": 0.000883
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -5542,26 +5542,26 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.072848,
-    "sd_s": 0.062234
+    "mean_s": 0.072779,
+    "sd_s": 0.062175
    },
    "slope_MEDIUM": {
-    "mean": 0.074266,
-    "sd": 0.049003,
+    "mean": 0.07415,
+    "sd": 0.051218,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.061779,
-    "sd_s": 0.040763
+    "mean_s": 0.061623,
+    "sd_s": 0.042565
    },
    "slope_HARD": {
-    "mean": 0.073465,
-    "sd": 0.044251,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.061112,
-    "sd_s": 0.036811
+    "mean_s": 0.049589,
+    "sd_s": 0.048473
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -5569,30 +5569,30 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.175191,
-    "sd_s": 0.349793
+    "mean_s": -0.175025,
+    "sd_s": 0.349461
    },
    "offset_HARD": {
-    "mean": 0.213981,
-    "sd": 0.292436,
+    "mean": 0.211039,
+    "sd": 0.291797,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.178002,
-    "sd_s": 0.243265
+    "mean_s": 0.175388,
+    "sd_s": 0.242503
    },
    "sigma": {
-    "mean": 0.482163,
-    "sd": 0.114186,
+    "mean": 0.482145,
+    "sd": 0.113772,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.401091,
-    "sd_s": 0.094987
+    "mean_s": 0.400695,
+    "sd_s": 0.094552
    }
   },
   "pit": {
-   "green_loss_s": 28.455181,
+   "green_loss_s": 28.455178,
    "sd": 1.06161,
    "n_stops": 55,
    "years": [
@@ -5602,40 +5602,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 3,
    "observed": 2
   },
   "vsc_rate": {
-   "rate_per_race": 0.596698,
-   "sd": 0.120421,
+   "rate_per_race": 0.597259,
+   "sd": 0.097888,
    "n_races": 3,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.045073,
-   "sd": 0.098187,
+   "rate_per_race": 0.04475,
+   "sd": 0.09786,
    "n_races": 3,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.415677,
-   "se": 0.237323,
+   "intercept": -0.414796,
+   "se": 0.237319,
    "pairs": 1583.0,
    "passes": 67.0,
    "races": 3.0,
    "raw_pass_rate_within_1s": 0.111481
   },
   "start": {
-   "raw_ratio": 0.521337,
+   "raw_ratio": 0.520427,
    "n_races": 3,
    "n": 60,
-   "ratio": 0.554721
+   "ratio": 0.553718
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 100
   },
   "max_stint": {
@@ -5885,7 +5885,7 @@
   "has_dry_data": true,
   "total_laps": 71,
   "base_lap": {
-   "base_s": 75.837848,
+   "base_s": 75.765946,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -5896,40 +5896,40 @@
   "dry_races": 6,
   "pace": {
    "fuel": {
-    "mean": -0.041076,
-    "sd": 0.034492,
+    "mean": -0.041165,
+    "sd": 0.034489,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.031151,
-    "sd_s": 0.026158
+    "mean_s": -0.031189,
+    "sd_s": 0.026131
    },
    "fuel2": {
-    "mean": -0.000136,
+    "mean": -0.000135,
     "sd": 0.000491,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000103,
-    "sd_s": 0.000373
+    "mean_s": -0.000102,
+    "sd_s": 0.000372
    },
    "traffic": {
-    "mean": 0.374593,
-    "sd": 0.151036,
+    "mean": 0.374998,
+    "sd": 0.151018,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.284083,
-    "sd_s": 0.114543
+    "mean_s": 0.284121,
+    "sd_s": 0.114421
    },
    "curve": {
-    "mean": -0.000395,
-    "sd": 0.000956,
+    "mean": -0.000386,
+    "sd": 0.001058,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.0003,
-    "sd_s": 0.000725
+    "mean_s": -0.000292,
+    "sd_s": 0.000801
    },
    "slope_SOFT": {
     "mean": 0.112306,
@@ -5937,26 +5937,26 @@
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.085171,
-    "sd_s": 0.051047
+    "mean_s": 0.08509,
+    "sd_s": 0.050999
    },
    "slope_MEDIUM": {
-    "mean": 0.087149,
-    "sd": 0.04865,
+    "mean": 0.085904,
+    "sd": 0.050936,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.066092,
-    "sd_s": 0.036895
+    "mean_s": 0.065086,
+    "sd_s": 0.038592
    },
    "slope_HARD": {
-    "mean": 0.108874,
-    "sd": 0.04427,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 4,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.082568,
-    "sd_s": 0.033573
+    "mean_s": 0.045209,
+    "sd_s": 0.044191
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -5964,26 +5964,26 @@
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.159717,
-    "sd_s": 0.318895
+    "mean_s": -0.159565,
+    "sd_s": 0.318593
    },
    "offset_HARD": {
-    "mean": 0.192777,
-    "sd": 0.292655,
+    "mean": 0.189832,
+    "sd": 0.292016,
     "n_races": 4,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.146198,
-    "sd_s": 0.221943
+    "mean_s": 0.143828,
+    "sd_s": 0.221248
    },
    "sigma": {
-    "mean": 0.430653,
-    "sd": 0.114089,
+    "mean": 0.430641,
+    "sd": 0.113674,
     "n_races": 6,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.326598,
-    "sd_s": 0.086522
+    "mean_s": 0.326279,
+    "sd_s": 0.086126
    }
   },
   "pit": {
@@ -6000,40 +6000,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 7
   },
   "vsc_rate": {
-   "rate_per_race": 0.601453,
-   "sd": 0.11672,
+   "rate_per_race": 0.600447,
+   "sd": 0.095869,
    "n_races": 6,
    "observed": 4
   },
   "red_rate": {
-   "rate_per_race": 0.157743,
-   "sd": 0.143359,
+   "rate_per_race": 0.157582,
+   "sd": 0.143309,
    "n_races": 6,
    "observed": 1
   },
   "overtake": {
-   "intercept": -0.254034,
-   "se": 0.205142,
+   "intercept": -0.256108,
+   "se": 0.205158,
    "pairs": 2758.0,
    "passes": 193.0,
    "races": 6.0,
    "raw_pass_rate_within_1s": 0.157895
   },
   "start": {
-   "raw_ratio": 0.91035,
+   "raw_ratio": 0.908761,
    "n_races": 6,
    "n": 114,
-   "ratio": 0.914819
+   "ratio": 0.913287
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 158
   },
   "max_stint": {
@@ -6392,7 +6392,7 @@
   "has_dry_data": true,
   "total_laps": 50,
   "base_lap": {
-   "base_s": 96.649234,
+   "base_s": 96.5576,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -6403,40 +6403,40 @@
   "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.05303,
-    "sd": 0.034915,
+    "mean": -0.053123,
+    "sd": 0.034912,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.051253,
-    "sd_s": 0.033746
+    "mean_s": -0.051295,
+    "sd_s": 0.03371
    },
    "fuel2": {
-    "mean": -0.000127,
+    "mean": -0.000126,
     "sd": 0.000503,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000123,
-    "sd_s": 0.000486
+    "mean_s": -0.000121,
+    "sd_s": 0.000485
    },
    "traffic": {
-    "mean": 0.291636,
-    "sd": 0.147186,
+    "mean": 0.292007,
+    "sd": 0.147167,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.281864,
-    "sd_s": 0.142254
+    "mean_s": 0.281955,
+    "sd_s": 0.142101
    },
    "curve": {
-    "mean": -0.000153,
-    "sd": 0.000947,
+    "mean": -0.000156,
+    "sd": 0.001051,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000148,
-    "sd_s": 0.000915
+    "mean_s": -0.000151,
+    "sd_s": 0.001014
    },
    "slope_SOFT": {
     "mean": 0.095209,
@@ -6444,26 +6444,26 @@
     "n_races": 1,
     "last_year": 2024,
     "source": "track",
-    "mean_s": 0.092019,
-    "sd_s": 0.070964
+    "mean_s": 0.091932,
+    "sd_s": 0.070896
    },
    "slope_MEDIUM": {
-    "mean": 0.069433,
-    "sd": 0.048565,
+    "mean": 0.069814,
+    "sd": 0.050872,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.067107,
-    "sd_s": 0.046938
+    "mean_s": 0.067411,
+    "sd_s": 0.04912
    },
    "slope_HARD": {
-    "mean": 0.045272,
-    "sd": 0.043869,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.043755,
-    "sd_s": 0.042399
+    "mean_s": 0.057615,
+    "sd_s": 0.056318
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -6471,30 +6471,30 @@
     "n_races": 1,
     "last_year": 2024,
     "source": "track",
-    "mean_s": -0.203546,
-    "sd_s": 0.406407
+    "mean_s": -0.203353,
+    "sd_s": 0.406021
    },
    "offset_HARD": {
-    "mean": 0.245389,
-    "sd": 0.292639,
+    "mean": 0.242371,
+    "sd": 0.292,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.237167,
-    "sd_s": 0.282833
+    "mean_s": 0.234028,
+    "sd_s": 0.281948
    },
    "sigma": {
-    "mean": 0.387723,
-    "sd": 0.114078,
+    "mean": 0.387712,
+    "sd": 0.113663,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.374731,
-    "sd_s": 0.110255
+    "mean_s": 0.374365,
+    "sd_s": 0.10975
    }
   },
   "pit": {
-   "green_loss_s": 20.645815,
+   "green_loss_s": 20.64578,
    "sd": 1.121825,
    "n_stops": 37,
    "years": [
@@ -6505,40 +6505,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 5,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.661744,
-   "sd": 0.123841,
+   "rate_per_race": 0.640869,
+   "sd": 0.09981,
    "n_races": 5,
    "observed": 6
   },
   "red_rate": {
-   "rate_per_race": 0.331178,
-   "sd": 0.222737,
+   "rate_per_race": 0.331058,
+   "sd": 0.222738,
    "n_races": 5,
    "observed": 2
   },
   "overtake": {
-   "intercept": -0.036808,
-   "se": 0.216294,
+   "intercept": -0.038089,
+   "se": 0.216307,
    "pairs": 1963.0,
    "passes": 115.0,
    "races": 5.0,
    "raw_pass_rate_within_1s": 0.12948
   },
   "start": {
-   "raw_ratio": 0.828061,
+   "raw_ratio": 0.826615,
    "n_races": 5,
    "n": 97,
-   "ratio": 0.837614
+   "ratio": 0.836203
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999962,
+   "rate": 0.146449,
+   "ratio": 1.000007,
    "starts": 99
   },
   "max_stint": {
@@ -6900,51 +6900,49 @@
   "has_dry_data": true,
   "total_laps": 57,
   "base_lap": {
-   "base_s": 90.092026,
-   "from_year": 2025,
-   "scaled_by_years": [
-    2026
-   ],
-   "source": "track_scaled"
+   "base_s": 89.721506,
+   "from_year": 2026,
+   "scaled_by_years": [],
+   "source": "track"
   },
-  "mean_track_temp": 29.105,
-  "dry_races": 4,
+  "mean_track_temp": 28.946,
+  "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.078259,
-    "sd": 0.034563,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": -0.075428,
+    "sd": 0.008967,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": -0.070505,
-    "sd_s": 0.031138
+    "mean_s": -0.067675,
+    "sd_s": 0.008046
    },
    "fuel2": {
-    "mean": 9.4e-05,
-    "sd": 0.000495,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": 0.000231,
+    "sd": 0.000144,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 8.5e-05,
-    "sd_s": 0.000446
+    "mean_s": 0.000207,
+    "sd_s": 0.000129
    },
    "traffic": {
-    "mean": 0.318225,
-    "sd": 0.150252,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": 0.391107,
+    "sd": 0.065796,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 0.286695,
-    "sd_s": 0.135365
+    "mean_s": 0.350908,
+    "sd_s": 0.059033
    },
    "curve": {
-    "mean": 0.00015,
-    "sd": 0.00098,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": -0.003678,
+    "sd": 0.000557,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000135,
-    "sd_s": 0.000883
+    "mean_s": -0.0033,
+    "sd_s": 0.0005
    },
    "slope_SOFT": {
     "mean": 0.081634,
@@ -6952,45 +6950,26 @@
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.073546,
-    "sd_s": 0.060811
+    "mean_s": 0.073244,
+    "sd_s": 0.060561
    },
    "slope_MEDIUM": {
-    "mean": 0.077518,
-    "sd": 0.034219,
-    "n_races": 4,
-    "last_year": 2025,
-    "source": "track + weekend long runs",
-    "mean_s": 0.069837,
-    "sd_s": 0.030829,
-    "history": {
-     "mean": 0.050921,
-     "sd": 0.049117,
-     "source": "track"
-    },
-    "weekend": {
-     "race_key": "2026_22",
-     "sessions": [
-      "fp2"
-     ],
-     "practice_slope_pct": 0.108651,
-     "laps": 145,
-     "runs": 15,
-     "calibration": {
-      "a": 0.0326,
-      "b": 0.3747,
-      "resid_var": 0.0022
-     }
-    }
+    "mean": 0.180422,
+    "sd": 0.019117,
+    "n_races": 5,
+    "last_year": 2026,
+    "source": "track",
+    "mean_s": 0.161878,
+    "sd_s": 0.017152
    },
    "slope_HARD": {
-    "mean": 0.027374,
-    "sd": 0.044551,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": 0.172592,
+    "sd": 0.024669,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 0.024662,
-    "sd_s": 0.040137
+    "mean_s": 0.154852,
+    "sd_s": 0.022133
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -6998,92 +6977,93 @@
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.189736,
-    "sd_s": 0.378834
+    "mean_s": -0.188956,
+    "sd_s": 0.377276
    },
    "offset_HARD": {
-    "mean": 0.233826,
-    "sd": 0.292358,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": 0.019183,
+    "sd": 0.145445,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 0.210659,
-    "sd_s": 0.263391
+    "mean_s": 0.017212,
+    "sd_s": 0.130495
    },
    "sigma": {
-    "mean": 0.382869,
-    "sd": 0.114052,
-    "n_races": 4,
-    "last_year": 2025,
+    "mean": 0.408992,
+    "sd": 0.012112,
+    "n_races": 5,
+    "last_year": 2026,
     "source": "track",
-    "mean_s": 0.344934,
-    "sd_s": 0.102752
+    "mean_s": 0.366954,
+    "sd_s": 0.010867
    }
   },
   "pit": {
-   "green_loss_s": 27.010888,
-   "sd": 1.041464,
-   "n_stops": 95,
+   "green_loss_s": 27.763119,
+   "sd": 0.400934,
+   "n_stops": 126,
    "years": [
     2021,
     2023,
     2024,
-    2025
+    2025,
+    2026
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
-   "n_races": 4,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
+   "n_races": 5,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.582541,
-   "sd": 0.117564,
-   "n_races": 4,
-   "observed": 2
+   "rate_per_race": 0.594236,
+   "sd": 0.09611,
+   "n_races": 5,
+   "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.037131,
-   "sd": 0.080886,
-   "n_races": 4,
+   "rate_per_race": 0.031338,
+   "sd": 0.068529,
+   "n_races": 5,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.235146,
-   "se": 0.230041,
-   "pairs": 1747.0,
-   "passes": 90.0,
-   "races": 4.0,
-   "raw_pass_rate_within_1s": 0.134848
+   "intercept": -0.350616,
+   "se": 0.224411,
+   "pairs": 2141.0,
+   "passes": 111.0,
+   "races": 5.0,
+   "raw_pass_rate_within_1s": 0.134236
   },
   "start": {
-   "raw_ratio": 1.10051,
-   "n_races": 4,
-   "n": 76,
-   "ratio": 1.092474
+   "raw_ratio": 1.128705,
+   "n_races": 5,
+   "n": 98,
+   "ratio": 1.120538
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999962,
-   "starts": 79
+   "rate": 0.146449,
+   "ratio": 1.000006,
+   "starts": 101
   },
   "max_stint": {
    "SOFT": 21,
    "MEDIUM": 35,
-   "HARD": 25
+   "HARD": 27
   },
   "strategies": {
    "from_year": 2023,
-   "n": 14,
-   "races": 3,
+   "n": 26,
+   "races": 4,
    "dropped": {
-    "reactive_stop": 34,
+    "reactive_stop": 41,
     "short_stint": 0
    },
    "stop_count_share": {
-    "2": 0.142857,
-    "3": 0.857143
+    "2": 0.538462,
+    "3": 0.461538
    },
    "sequences": [
     {
@@ -7291,6 +7271,162 @@
       0.7368
      ],
      "grid": 1
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2807,
+      0.5789
+     ],
+     "grid": 17
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "MEDIUM",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2281,
+      0.5439
+     ],
+     "grid": 11
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "MEDIUM"
+     ],
+     "stop_fracs": [
+      0.1579,
+      0.5263
+     ],
+     "grid": 13
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.1579,
+      0.5263
+     ],
+     "grid": 21
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "MEDIUM"
+     ],
+     "stop_fracs": [
+      0.1754,
+      0.6491
+     ],
+     "grid": 18
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "HARD",
+      "HARD",
+      "MEDIUM"
+     ],
+     "stop_fracs": [
+      0.4737,
+      0.807
+     ],
+     "grid": 14
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2456,
+      0.7193
+     ],
+     "grid": 12
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2807,
+      0.6491
+     ],
+     "grid": 9
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "MEDIUM"
+     ],
+     "stop_fracs": [
+      0.1754,
+      0.6491
+     ],
+     "grid": 15
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2807,
+      0.5439
+     ],
+     "grid": 10
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "MEDIUM",
+      "HARD",
+      "HARD"
+     ],
+     "stop_fracs": [
+      0.2632,
+      0.5263
+     ],
+     "grid": 7
+    },
+    {
+     "race": "2026_22",
+     "compounds": [
+      "HARD",
+      "HARD",
+      "MEDIUM"
+     ],
+     "stop_fracs": [
+      0.3684,
+      0.7895
+     ],
+     "grid": 22
     }
    ]
   }
@@ -7313,13 +7449,13 @@
   "dry_races": 1,
   "pace": {
    "fuel": {
-    "mean": -0.144297,
-    "sd": 0.012647,
+    "mean": -0.144313,
+    "sd": 0.012637,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.148159,
-    "sd_s": 0.012986
+    "mean_s": -0.148175,
+    "sd_s": 0.012975
    },
    "fuel2": {
     "mean": 0.001145,
@@ -7331,22 +7467,22 @@
     "sd_s": 0.000208
    },
    "traffic": {
-    "mean": 0.61053,
-    "sd": 0.087886,
+    "mean": 0.610748,
+    "sd": 0.087855,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.626869,
-    "sd_s": 0.090238
+    "mean_s": 0.627093,
+    "sd_s": 0.090206
    },
    "curve": {
-    "mean": 0.000509,
-    "sd": 0.000342,
+    "mean": 0.000516,
+    "sd": 0.000345,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000522,
-    "sd_s": 0.000351
+    "mean_s": 0.00053,
+    "sd_s": 0.000354
    },
    "slope_SOFT": {
     "mean": 0.028707,
@@ -7358,22 +7494,22 @@
     "sd_s": 0.020635
    },
    "slope_MEDIUM": {
-    "mean": 0.06187,
-    "sd": 0.029387,
+    "mean": 0.062002,
+    "sd": 0.029541,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.063526,
-    "sd_s": 0.030173
+    "mean_s": 0.063661,
+    "sd_s": 0.030331
    },
    "slope_HARD": {
-    "mean": -0.010418,
-    "sd": 0.016481,
+    "mean": -0.010409,
+    "sd": 0.022676,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.010697,
-    "sd_s": 0.016922
+    "mean_s": -0.010688,
+    "sd_s": 0.023283
    },
    "offset_SOFT": {
     "mean": 0.131716,
@@ -7385,67 +7521,67 @@
     "sd_s": 0.233361
    },
    "offset_HARD": {
-    "mean": 0.359702,
-    "sd": 0.207484,
+    "mean": 0.357869,
+    "sd": 0.207225,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.369328,
-    "sd_s": 0.213037
+    "mean_s": 0.367446,
+    "sd_s": 0.212771
    },
    "sigma": {
-    "mean": 0.511332,
-    "sd": 0.014321,
+    "mean": 0.511327,
+    "sd": 0.014292,
     "n_races": 1,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.525016,
-    "sd_s": 0.014704
+    "mean_s": 0.525011,
+    "sd_s": 0.014675
    }
   },
   "pit": {
-   "green_loss_s": 26.646889,
-   "sd": 0.4157,
+   "green_loss_s": 26.643007,
+   "sd": 0.415604,
    "n_stops": 14,
    "years": [
     2026
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 1,
    "observed": 0
   },
   "vsc_rate": {
-   "rate_per_race": 0.601638,
-   "sd": 0.123969,
+   "rate_per_race": 0.600484,
+   "sd": 0.099766,
    "n_races": 1,
    "observed": 1
   },
   "red_rate": {
-   "rate_per_race": 0.078768,
-   "sd": 0.171587,
+   "rate_per_race": 0.078234,
+   "sd": 0.171084,
    "n_races": 1,
    "observed": 0
   },
   "overtake": {
-   "intercept": -1.261608,
-   "se": 0.393663,
+   "intercept": -1.23695,
+   "se": 0.393802,
    "pairs": 347.0,
    "passes": 8.0,
    "races": 1.0,
    "raw_pass_rate_within_1s": 0.065041
   },
   "start": {
-   "raw_ratio": 0.660566,
+   "raw_ratio": 0.659412,
    "n_races": 1,
    "n": 22,
-   "ratio": 0.726169
+   "ratio": 0.724975
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999962,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 22
   },
   "max_stint": {
@@ -7568,13 +7704,13 @@
   "dry_races": 6,
   "pace": {
    "fuel": {
-    "mean": -0.07512,
-    "sd": 0.008752,
+    "mean": -0.075125,
+    "sd": 0.008737,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.075397,
-    "sd_s": 0.008784
+    "mean_s": -0.075402,
+    "sd_s": 0.008769
    },
    "fuel2": {
     "mean": 0.000472,
@@ -7586,22 +7722,22 @@
     "sd_s": 0.000136
    },
    "traffic": {
-    "mean": 0.409184,
-    "sd": 0.068483,
+    "mean": 0.409266,
+    "sd": 0.068443,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.410691,
-    "sd_s": 0.068735
+    "mean_s": 0.410773,
+    "sd_s": 0.068695
    },
    "curve": {
-    "mean": 0.001451,
-    "sd": 0.000323,
+    "mean": 0.001473,
+    "sd": 0.000327,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.001456,
-    "sd_s": 0.000324
+    "mean_s": 0.001478,
+    "sd_s": 0.000328
    },
    "slope_SOFT": {
     "mean": 0.001765,
@@ -7613,22 +7749,22 @@
     "sd_s": 0.017098
    },
    "slope_MEDIUM": {
-    "mean": -0.002976,
-    "sd": 0.011757,
+    "mean": -0.003053,
+    "sd": 0.011801,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.002987,
-    "sd_s": 0.011801
+    "mean_s": -0.003064,
+    "sd_s": 0.011844
    },
    "slope_HARD": {
-    "mean": 0.048707,
-    "sd": 0.044225,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.048887,
-    "sd_s": 0.044388
+    "mean_s": 0.059889,
+    "sd_s": 0.058541
    },
    "offset_SOFT": {
     "mean": -0.34118,
@@ -7640,22 +7776,22 @@
     "sd_s": 0.150891
    },
    "offset_HARD": {
-    "mean": 0.216432,
-    "sd": 0.292944,
+    "mean": 0.213417,
+    "sd": 0.292304,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.217229,
-    "sd_s": 0.294023
+    "mean_s": 0.214203,
+    "sd_s": 0.293381
    },
    "sigma": {
-    "mean": 0.417863,
-    "sd": 0.01247,
+    "mean": 0.417865,
+    "sd": 0.012438,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.419401,
-    "sd_s": 0.012516
+    "mean_s": 0.419404,
+    "sd_s": 0.012483
    }
   },
   "pit": {
@@ -7672,40 +7808,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.578802,
-   "sd": 0.114501,
+   "rate_per_race": 0.58514,
+   "sd": 0.094639,
    "n_races": 6,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.027456,
-   "sd": 0.059809,
+   "rate_per_race": 0.027253,
+   "sd": 0.059598,
    "n_races": 6,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.683118,
-   "se": 0.218737,
+   "intercept": -0.676185,
+   "se": 0.218699,
    "pairs": 2962.0,
    "passes": 101.0,
    "races": 6.0,
    "raw_pass_rate_within_1s": 0.081301
   },
   "start": {
-   "raw_ratio": 0.817737,
+   "raw_ratio": 0.816309,
    "n_races": 6,
    "n": 119,
-   "ratio": 0.82601
+   "ratio": 0.824608
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 141
   },
   "max_stint": {
@@ -8354,13 +8490,13 @@
   "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.049779,
-    "sd": 0.019645,
+    "mean": -0.04981,
+    "sd": 0.019639,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.04717,
-    "sd_s": 0.018616
+    "mean_s": -0.0472,
+    "sd_s": 0.01861
    },
    "fuel2": {
     "mean": 0.000278,
@@ -8372,22 +8508,22 @@
     "sd_s": 0.000249
    },
    "traffic": {
-    "mean": 0.153539,
-    "sd": 0.065108,
+    "mean": 0.153608,
+    "sd": 0.065066,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.145493,
-    "sd_s": 0.061696
+    "mean_s": 0.145558,
+    "sd_s": 0.061656
    },
    "curve": {
-    "mean": -0.000159,
-    "sd": 0.000301,
+    "mean": -0.000157,
+    "sd": 0.000304,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000151,
-    "sd_s": 0.000285
+    "mean_s": -0.000149,
+    "sd_s": 0.000288
    },
    "slope_SOFT": {
     "mean": 0.004557,
@@ -8399,22 +8535,22 @@
     "sd_s": 0.01906
    },
    "slope_MEDIUM": {
-    "mean": 0.045414,
-    "sd": 0.019456,
+    "mean": 0.044712,
+    "sd": 0.019592,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.043034,
-    "sd_s": 0.018437
+    "mean_s": 0.042369,
+    "sd_s": 0.018565
    },
    "slope_HARD": {
-    "mean": 0.031656,
-    "sd": 0.014041,
+    "mean": 0.028886,
+    "sd": 0.021072,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.029997,
-    "sd_s": 0.013306
+    "mean_s": 0.027373,
+    "sd_s": 0.019968
    },
    "offset_SOFT": {
     "mean": -0.234166,
@@ -8426,26 +8562,26 @@
     "sd_s": 0.310937
    },
    "offset_HARD": {
-    "mean": 0.079612,
-    "sd": 0.238925,
+    "mean": 0.078075,
+    "sd": 0.238556,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.075441,
-    "sd_s": 0.226405
+    "mean_s": 0.073983,
+    "sd_s": 0.226055
    },
    "sigma": {
-    "mean": 0.331749,
-    "sd": 0.011691,
+    "mean": 0.331748,
+    "sd": 0.011657,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.314365,
-    "sd_s": 0.011078
+    "mean_s": 0.314364,
+    "sd_s": 0.011046
    }
   },
   "pit": {
-   "green_loss_s": 19.632952,
+   "green_loss_s": 19.632951,
    "sd": 0.300672,
    "n_stops": 75,
    "years": [
@@ -8457,40 +8593,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 4,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.582541,
-   "sd": 0.117564,
+   "rate_per_race": 0.587829,
+   "sd": 0.096342,
    "n_races": 4,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.037131,
-   "sd": 0.080886,
+   "rate_per_race": 0.036862,
+   "sd": 0.080609,
    "n_races": 4,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.506329,
-   "se": 0.212479,
+   "intercept": 0.508528,
+   "se": 0.212465,
    "pairs": 2010.0,
    "passes": 126.0,
    "races": 5.0,
    "raw_pass_rate_within_1s": 0.133259
   },
   "start": {
-   "raw_ratio": 0.965594,
+   "raw_ratio": 0.963907,
    "n_races": 4,
    "n": 82,
-   "ratio": 0.968005
+   "ratio": 0.966426
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 102
   },
   "max_stint": {
@@ -9236,13 +9372,13 @@
   "dry_races": 6,
   "pace": {
    "fuel": {
-    "mean": -0.000877,
-    "sd": 0.021534,
+    "mean": -0.000915,
+    "sd": 0.021528,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000692,
-    "sd_s": 0.016972
+    "mean_s": -0.000721,
+    "sd_s": 0.016967
    },
    "fuel2": {
     "mean": -0.000596,
@@ -9254,22 +9390,22 @@
     "sd_s": 0.000207
    },
    "traffic": {
-    "mean": 1.194583,
-    "sd": 0.139766,
+    "mean": 1.194999,
+    "sd": 0.139747,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.941514,
-    "sd_s": 0.110157
+    "mean_s": 0.941842,
+    "sd_s": 0.110142
    },
    "curve": {
-    "mean": 0.001669,
-    "sd": 0.000411,
+    "mean": 0.001737,
+    "sd": 0.000418,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.001316,
-    "sd_s": 0.000324
+    "mean_s": 0.001369,
+    "sd_s": 0.000329
    },
    "slope_SOFT": {
     "mean": -0.06841,
@@ -9281,22 +9417,22 @@
     "sd_s": 0.021222
    },
    "slope_MEDIUM": {
-    "mean": -0.042785,
-    "sd": 0.024035,
+    "mean": -0.044596,
+    "sd": 0.024251,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.033721,
-    "sd_s": 0.018943
+    "mean_s": -0.035149,
+    "sd_s": 0.019114
    },
    "slope_HARD": {
-    "mean": -0.026427,
-    "sd": 0.022022,
+    "mean": -0.034554,
+    "sd": 0.027551,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.020829,
-    "sd_s": 0.017356
+    "mean_s": -0.027234,
+    "sd_s": 0.021715
    },
    "offset_SOFT": {
     "mean": -0.239349,
@@ -9308,26 +9444,26 @@
     "sd_s": 0.216972
    },
    "offset_HARD": {
-    "mean": 0.105843,
-    "sd": 0.264169,
+    "mean": 0.103755,
+    "sd": 0.263689,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.083421,
-    "sd_s": 0.208206
+    "mean_s": 0.081774,
+    "sd_s": 0.207827
    },
    "sigma": {
-    "mean": 0.901307,
-    "sd": 0.02025,
+    "mean": 0.901337,
+    "sd": 0.020229,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.710368,
-    "sd_s": 0.01596
+    "mean_s": 0.710391,
+    "sd_s": 0.015943
    }
   },
   "pit": {
-   "green_loss_s": 21.830557,
+   "green_loss_s": 21.830556,
    "sd": 0.442122,
    "n_stops": 101,
    "years": [
@@ -9339,40 +9475,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 4,
    "observed": 4
   },
   "vsc_rate": {
-   "rate_per_race": 0.558815,
-   "sd": 0.115145,
+   "rate_per_race": 0.572039,
+   "sd": 0.09504,
    "n_races": 4,
    "observed": 1
   },
   "red_rate": {
-   "rate_per_race": 0.389531,
-   "sd": 0.261984,
+   "rate_per_race": 0.389416,
+   "sd": 0.262002,
    "n_races": 4,
    "observed": 2
   },
   "overtake": {
-   "intercept": -3.534015,
-   "se": 0.343153,
+   "intercept": -3.516477,
+   "se": 0.342858,
    "pairs": 2909.0,
    "passes": 12.0,
    "races": 6.0,
    "raw_pass_rate_within_1s": 0.005724
   },
   "start": {
-   "raw_ratio": 0.569568,
+   "raw_ratio": 0.568573,
    "n_races": 4,
    "n": 76,
-   "ratio": 0.594635
+   "ratio": 0.59358
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 162
   },
   "max_stint": {
@@ -9582,13 +9718,13 @@
   "dry_races": 9,
   "pace": {
    "fuel": {
-    "mean": -0.075441,
-    "sd": 0.015338,
+    "mean": -0.075458,
+    "sd": 0.015329,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.066307,
-    "sd_s": 0.013481
+    "mean_s": -0.066322,
+    "sd_s": 0.013473
    },
    "fuel2": {
     "mean": 0.000381,
@@ -9596,26 +9732,26 @@
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000334,
-    "sd_s": 0.000214
+    "mean_s": 0.000335,
+    "sd_s": 0.000213
    },
    "traffic": {
-    "mean": -0.025385,
-    "sd": 0.063692,
+    "mean": -0.025321,
+    "sd": 0.063649,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.022312,
-    "sd_s": 0.055981
+    "mean_s": -0.022255,
+    "sd_s": 0.055943
    },
    "curve": {
-    "mean": 0.00031,
-    "sd": 0.000296,
+    "mean": 0.000311,
+    "sd": 0.0003,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000272,
-    "sd_s": 0.000261
+    "mean_s": 0.000274,
+    "sd_s": 0.000264
    },
    "slope_SOFT": {
     "mean": 0.053606,
@@ -9627,22 +9763,22 @@
     "sd_s": 0.015393
    },
    "slope_MEDIUM": {
-    "mean": 0.012544,
-    "sd": 0.015397,
+    "mean": 0.012512,
+    "sd": 0.015475,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.011025,
-    "sd_s": 0.013533
+    "mean_s": 0.010997,
+    "sd_s": 0.013601
    },
    "slope_HARD": {
-    "mean": 0.003781,
-    "sd": 0.016219,
+    "mean": 0.005245,
+    "sd": 0.022734,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.003323,
-    "sd_s": 0.014255
+    "mean_s": 0.00461,
+    "sd_s": 0.019982
    },
    "offset_SOFT": {
     "mean": -0.294919,
@@ -9654,22 +9790,22 @@
     "sd_s": 0.17162
    },
    "offset_HARD": {
-    "mean": 0.300632,
-    "sd": 0.12426,
+    "mean": 0.300095,
+    "sd": 0.124134,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.264233,
-    "sd_s": 0.109215
+    "mean_s": 0.263761,
+    "sd_s": 0.109104
    },
    "sigma": {
-    "mean": 0.403931,
-    "sd": 0.012586,
+    "mean": 0.403926,
+    "sd": 0.012554,
     "n_races": 9,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.355025,
-    "sd_s": 0.011062
+    "mean_s": 0.355021,
+    "sd_s": 0.011034
    }
   },
   "pit": {
@@ -9688,40 +9824,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.618725,
-   "sd": 0.11579,
+   "rate_per_race": 0.612315,
+   "sd": 0.095363,
    "n_races": 8,
    "observed": 6
   },
   "red_rate": {
-   "rate_per_race": 0.228491,
-   "sd": 0.153674,
+   "rate_per_race": 0.228382,
+   "sd": 0.153657,
    "n_races": 8,
    "observed": 2
   },
   "overtake": {
-   "intercept": 0.239335,
-   "se": 0.199411,
+   "intercept": 0.242045,
+   "se": 0.199404,
    "pairs": 3682.0,
    "passes": 240.0,
    "races": 9.0,
    "raw_pass_rate_within_1s": 0.137163
   },
   "start": {
-   "raw_ratio": 0.803371,
+   "raw_ratio": 0.801968,
    "n_races": 8,
    "n": 159,
-   "ratio": 0.810055
+   "ratio": 0.808667
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.99996,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 180
   },
   "max_stint": {
@@ -10457,7 +10593,7 @@
   "has_dry_data": true,
   "total_laps": 59,
   "base_lap": {
-   "base_s": 85.17619,
+   "base_s": 85.095434,
    "from_year": 2020,
    "scaled_by_years": [
     2021,
@@ -10473,40 +10609,40 @@
   "dry_races": 1,
   "pace": {
    "fuel": {
-    "mean": -0.063259,
-    "sd": 0.03834,
+    "mean": -0.063414,
+    "sd": 0.038337,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.053881,
-    "sd_s": 0.032656
+    "mean_s": -0.053963,
+    "sd_s": 0.032623
    },
    "fuel2": {
-    "mean": 4.9e-05,
+    "mean": 5.1e-05,
     "sd": 0.000547,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 4.1e-05,
+    "mean_s": 4.3e-05,
     "sd_s": 0.000466
    },
    "traffic": {
-    "mean": 0.276327,
-    "sd": 0.214399,
+    "mean": 0.277679,
+    "sd": 0.214387,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.235365,
-    "sd_s": 0.182617
+    "mean_s": 0.236292,
+    "sd_s": 0.182433
    },
    "curve": {
-    "mean": -0.000123,
-    "sd": 0.001082,
+    "mean": -0.000137,
+    "sd": 0.001168,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.000105,
-    "sd_s": 0.000921
+    "mean_s": -0.000117,
+    "sd_s": 0.000994
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -10514,26 +10650,26 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.074591,
-    "sd_s": 0.063724
+    "mean_s": 0.074521,
+    "sd_s": 0.063663
    },
    "slope_MEDIUM": {
-    "mean": 0.069037,
-    "sd": 0.055457,
+    "mean": 0.069801,
+    "sd": 0.056496,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.058803,
-    "sd_s": 0.047236
+    "mean_s": 0.059398,
+    "sd_s": 0.048075
    },
    "slope_HARD": {
-    "mean": 0.05363,
-    "sd": 0.053811,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.04568,
-    "sd_s": 0.045834
+    "mean_s": 0.050776,
+    "sd_s": 0.049633
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -10541,71 +10677,71 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.179384,
-    "sd_s": 0.358163
+    "mean_s": -0.179214,
+    "sd_s": 0.357823
    },
    "offset_HARD": {
-    "mean": 0.238229,
-    "sd": 0.293508,
+    "mean": 0.235017,
+    "sd": 0.292866,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.202915,
-    "sd_s": 0.249999
+    "mean_s": 0.199989,
+    "sd_s": 0.249215
    },
    "sigma": {
-    "mean": 0.416846,
-    "sd": 0.149324,
+    "mean": 0.416812,
+    "sd": 0.14878,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.355053,
-    "sd_s": 0.127188
+    "mean_s": 0.354688,
+    "sd_s": 0.126605
    }
   },
   "pit": {
-   "green_loss_s": 24.208531,
-   "sd": 2.529663,
+   "green_loss_s": 24.202169,
+   "sd": 2.529579,
    "n_stops": 14,
    "years": [
     2020
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 1,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.576094,
-   "sd": 0.121308,
+   "rate_per_race": 0.583908,
+   "sd": 0.098379,
    "n_races": 1,
    "observed": 0
   },
   "red_rate": {
-   "rate_per_race": 0.826329,
-   "sd": 0.555756,
+   "rate_per_race": 0.826488,
+   "sd": 0.556068,
    "n_races": 1,
    "observed": 2
   },
   "overtake": {
-   "intercept": 0.558916,
-   "se": 0.378446,
+   "intercept": 0.557182,
+   "se": 0.378503,
    "pairs": 296.0,
    "passes": 15.0,
    "races": 1.0,
    "raw_pass_rate_within_1s": 0.245902
   },
   "start": {
-   "raw_ratio": 1.391122,
+   "raw_ratio": 1.388693,
    "n_races": 1,
    "n": 18,
-   "ratio": 1.273465
+   "ratio": 1.272168
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999964,
+   "rate": 0.146449,
+   "ratio": 1.000008,
    "starts": 20
   },
   "max_stint": null,
@@ -10620,7 +10756,7 @@
   "has_dry_data": true,
   "total_laps": 60,
   "base_lap": {
-   "base_s": 94.967748,
+   "base_s": 94.877709,
    "from_year": 2020,
    "scaled_by_years": [
     2021,
@@ -10636,40 +10772,40 @@
   "dry_races": 1,
   "pace": {
    "fuel": {
-    "mean": -0.063259,
-    "sd": 0.03834,
+    "mean": -0.063414,
+    "sd": 0.038337,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.060075,
-    "sd_s": 0.036411
+    "mean_s": -0.060166,
+    "sd_s": 0.036373
    },
    "fuel2": {
-    "mean": 4.9e-05,
+    "mean": 5.1e-05,
     "sd": 0.000547,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 4.6e-05,
-    "sd_s": 0.00052
+    "mean_s": 4.8e-05,
+    "sd_s": 0.000519
    },
    "traffic": {
-    "mean": 0.276327,
-    "sd": 0.214399,
+    "mean": 0.277679,
+    "sd": 0.214387,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.262421,
-    "sd_s": 0.20361
+    "mean_s": 0.263455,
+    "sd_s": 0.203405
    },
    "curve": {
-    "mean": -0.000123,
-    "sd": 0.001082,
+    "mean": -0.000137,
+    "sd": 0.001168,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.000117,
-    "sd_s": 0.001027
+    "mean_s": -0.00013,
+    "sd_s": 0.001108
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -10677,26 +10813,26 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.083166,
-    "sd_s": 0.071049
+    "mean_s": 0.083087,
+    "sd_s": 0.070982
    },
    "slope_MEDIUM": {
-    "mean": 0.069037,
-    "sd": 0.055457,
+    "mean": 0.069801,
+    "sd": 0.056496,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.065563,
-    "sd_s": 0.052666
+    "mean_s": 0.066226,
+    "sd_s": 0.053602
    },
    "slope_HARD": {
-    "mean": 0.05363,
-    "sd": 0.053811,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.050931,
-    "sd_s": 0.051103
+    "mean_s": 0.056613,
+    "sd_s": 0.055339
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -10704,31 +10840,31 @@
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.200005,
-    "sd_s": 0.399336
+    "mean_s": -0.199815,
+    "sd_s": 0.398957
    },
    "offset_HARD": {
-    "mean": 0.238229,
-    "sd": 0.293508,
+    "mean": 0.235017,
+    "sd": 0.292866,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.226241,
-    "sd_s": 0.278738
+    "mean_s": 0.222979,
+    "sd_s": 0.277864
    },
    "sigma": {
-    "mean": 0.420799,
-    "sd": 0.149323,
+    "mean": 0.420764,
+    "sd": 0.148779,
     "n_races": 1,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.399623,
-    "sd_s": 0.141809
+    "mean_s": 0.399212,
+    "sd_s": 0.141159
    }
   },
   "pit": {
-   "green_loss_s": 24.004474,
-   "sd": 2.474591,
+   "green_loss_s": 24.002569,
+   "sd": 2.474583,
    "n_stops": 16,
    "years": [
     2020
@@ -10738,8 +10874,8 @@
   "vsc_rate": null,
   "red_rate": null,
   "overtake": {
-   "intercept": -0.33441,
-   "se": 0.343605,
+   "intercept": -0.335658,
+   "se": 0.343583,
    "pairs": 358.0,
    "passes": 15.0,
    "races": 1.0,
@@ -10747,8 +10883,8 @@
   },
   "start": null,
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999962,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 20
   },
   "max_stint": null,
@@ -10853,7 +10989,7 @@
   "has_dry_data": true,
   "total_laps": 66,
   "base_lap": {
-   "base_s": 85.177199,
+   "base_s": 85.096443,
    "from_year": 2021,
    "scaled_by_years": [
     2022,
@@ -10868,40 +11004,40 @@
   "dry_races": 2,
   "pace": {
    "fuel": {
-    "mean": -0.063259,
-    "sd": 0.03834,
+    "mean": -0.063414,
+    "sd": 0.038337,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": -0.053882,
-    "sd_s": 0.032657
+    "mean_s": -0.053963,
+    "sd_s": 0.032623
    },
    "fuel2": {
-    "mean": 4.9e-05,
+    "mean": 5.1e-05,
     "sd": 0.000547,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 4.1e-05,
+    "mean_s": 4.3e-05,
     "sd_s": 0.000466
    },
    "traffic": {
-    "mean": 0.276327,
-    "sd": 0.214399,
+    "mean": 0.277679,
+    "sd": 0.214387,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.235368,
-    "sd_s": 0.182619
+    "mean_s": 0.236295,
+    "sd_s": 0.182435
    },
    "curve": {
-    "mean": -0.000123,
-    "sd": 0.001082,
+    "mean": -0.000137,
+    "sd": 0.001168,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": -0.000105,
-    "sd_s": 0.000921
+    "mean_s": -0.000117,
+    "sd_s": 0.000994
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -10909,26 +11045,26 @@
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.074592,
-    "sd_s": 0.063724
+    "mean_s": 0.074522,
+    "sd_s": 0.063664
    },
    "slope_MEDIUM": {
-    "mean": 0.069037,
-    "sd": 0.055457,
+    "mean": 0.069801,
+    "sd": 0.056496,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.058804,
-    "sd_s": 0.047236
+    "mean_s": 0.059398,
+    "sd_s": 0.048076
    },
    "slope_HARD": {
-    "mean": 0.05363,
-    "sd": 0.053811,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.04568,
-    "sd_s": 0.045835
+    "mean_s": 0.050777,
+    "sd_s": 0.049634
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -10936,31 +11072,31 @@
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": -0.179386,
-    "sd_s": 0.358167
+    "mean_s": -0.179216,
+    "sd_s": 0.357827
    },
    "offset_HARD": {
-    "mean": 0.238229,
-    "sd": 0.293508,
+    "mean": 0.235017,
+    "sd": 0.292866,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.202917,
-    "sd_s": 0.250002
+    "mean_s": 0.199991,
+    "sd_s": 0.249218
    },
    "sigma": {
-    "mean": 0.40516,
-    "sd": 0.148739,
+    "mean": 0.405128,
+    "sd": 0.148197,
     "n_races": 2,
     "last_year": 2021,
     "source": "track",
-    "mean_s": 0.345104,
-    "sd_s": 0.126692
+    "mean_s": 0.34475,
+    "sd_s": 0.126111
    }
   },
   "pit": {
-   "green_loss_s": 27.066276,
-   "sd": 2.271202,
+   "green_loss_s": 27.065407,
+   "sd": 2.271201,
    "n_stops": 46,
    "years": [
     2020,
@@ -10968,40 +11104,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 2,
    "observed": 1
   },
   "vsc_rate": {
-   "rate_per_race": 0.561745,
-   "sd": 0.118287,
+   "rate_per_race": 0.574388,
+   "sd": 0.096775,
    "n_races": 2,
    "observed": 0
   },
   "red_rate": {
-   "rate_per_race": 0.057337,
-   "sd": 0.124901,
+   "rate_per_race": 0.056934,
+   "sd": 0.124504,
    "n_races": 2,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.823824,
-   "se": 0.238091,
+   "intercept": 0.820766,
+   "se": 0.23809,
    "pairs": 1096.0,
    "passes": 71.0,
    "races": 2.0,
    "raw_pass_rate_within_1s": 0.19382
   },
   "start": {
-   "raw_ratio": 1.291015,
+   "raw_ratio": 1.28876,
    "n_races": 2,
    "n": 40,
-   "ratio": 1.246478
+   "ratio": 1.244752
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999959,
+   "rate": 0.146448,
+   "ratio": 1.000004,
    "starts": 40
   },
   "max_stint": null,
@@ -11243,13 +11379,13 @@
   "dry_races": 11,
   "pace": {
    "fuel": {
-    "mean": -0.074536,
-    "sd": 0.009233,
+    "mean": -0.074542,
+    "sd": 0.009219,
     "n_races": 11,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.054865,
-    "sd_s": 0.006796
+    "mean_s": -0.054869,
+    "sd_s": 0.006786
    },
    "fuel2": {
     "mean": 0.000315,
@@ -11261,22 +11397,22 @@
     "sd_s": 8.6e-05
    },
    "traffic": {
-    "mean": 0.189171,
-    "sd": 0.08889,
+    "mean": 0.189305,
+    "sd": 0.088859,
     "n_races": 11,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.139247,
-    "sd_s": 0.065431
+    "mean_s": 0.139346,
+    "sd_s": 0.065409
    },
    "curve": {
-    "mean": 0.001113,
-    "sd": 0.000585,
+    "mean": 0.001186,
+    "sd": 0.000605,
     "n_races": 11,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000819,
-    "sd_s": 0.000431
+    "mean_s": 0.000873,
+    "sd_s": 0.000446
    },
    "slope_SOFT": {
     "mean": 0.067965,
@@ -11288,22 +11424,22 @@
     "sd_s": 0.022062
    },
    "slope_MEDIUM": {
-    "mean": 0.07797,
-    "sd": 0.019712,
+    "mean": 0.07798,
+    "sd": 0.019851,
     "n_races": 11,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.057393,
-    "sd_s": 0.01451
+    "mean_s": 0.0574,
+    "sd_s": 0.014612
    },
    "slope_HARD": {
-    "mean": 0.05196,
-    "sd": 0.020003,
+    "mean": 0.051687,
+    "sd": 0.025898,
     "n_races": 10,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.038247,
-    "sd_s": 0.014724
+    "mean_s": 0.038046,
+    "sd_s": 0.019063
    },
    "offset_SOFT": {
     "mean": 0.029411,
@@ -11315,22 +11451,22 @@
     "sd_s": 0.181748
    },
    "offset_HARD": {
-    "mean": 0.292203,
-    "sd": 0.152297,
+    "mean": 0.291368,
+    "sd": 0.152148,
     "n_races": 10,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.215088,
-    "sd_s": 0.112104
+    "mean_s": 0.214473,
+    "sd_s": 0.111995
    },
    "sigma": {
-    "mean": 0.536279,
-    "sd": 0.013908,
+    "mean": 0.536272,
+    "sd": 0.013879,
     "n_races": 11,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.39475,
-    "sd_s": 0.010238
+    "mean_s": 0.394745,
+    "sd_s": 0.010216
    }
   },
   "pit": {
@@ -11350,40 +11486,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 11,
    "observed": 7
   },
   "vsc_rate": {
-   "rate_per_race": 0.580958,
-   "sd": 0.108722,
+   "rate_per_race": 0.586196,
+   "sd": 0.091295,
    "n_races": 11,
    "observed": 6
   },
   "red_rate": {
-   "rate_per_race": 0.016626,
-   "sd": 0.036217,
+   "rate_per_race": 0.016501,
+   "sd": 0.036084,
    "n_races": 11,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.619326,
-   "se": 0.195654,
+   "intercept": 0.62013,
+   "se": 0.195643,
    "pairs": 5516.0,
    "passes": 286.0,
    "races": 11.0,
    "raw_pass_rate_within_1s": 0.131931
   },
   "start": {
-   "raw_ratio": 1.023,
+   "raw_ratio": 1.021213,
    "n_races": 11,
    "n": 218,
-   "ratio": 1.022353
+   "ratio": 1.020619
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 221
   },
   "max_stint": {
@@ -12069,7 +12205,7 @@
   "has_dry_data": true,
   "total_laps": 53,
   "base_lap": {
-   "base_s": 99.773426,
+   "base_s": 99.678831,
    "from_year": 2022,
    "scaled_by_years": [
     2023,
@@ -12083,40 +12219,40 @@
   "dry_races": 4,
   "pace": {
    "fuel": {
-    "mean": -0.062802,
-    "sd": 0.038311,
+    "mean": -0.062952,
+    "sd": 0.038308,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": -0.06266,
-    "sd_s": 0.038225
+    "mean_s": -0.06275,
+    "sd_s": 0.038185
    },
    "fuel2": {
-    "mean": 3.4e-05,
+    "mean": 3.6e-05,
     "sd": 0.000547,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 3.4e-05,
-    "sd_s": 0.000546
+    "mean_s": 3.6e-05,
+    "sd_s": 0.000545
    },
    "traffic": {
-    "mean": 0.237223,
-    "sd": 0.204173,
+    "mean": 0.238174,
+    "sd": 0.20416,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 0.236686,
-    "sd_s": 0.203711
+    "mean_s": 0.237409,
+    "sd_s": 0.203504
    },
    "curve": {
-    "mean": -0.000141,
-    "sd": 0.00108,
+    "mean": -0.00015,
+    "sd": 0.001167,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": -0.000141,
-    "sd_s": 0.001078
+    "mean_s": -0.000149,
+    "sd_s": 0.001163
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -12124,26 +12260,26 @@
     "n_races": 1,
     "last_year": 2018,
     "source": "track",
-    "mean_s": 0.087375,
-    "sd_s": 0.074644
+    "mean_s": 0.087292,
+    "sd_s": 0.074574
    },
    "slope_MEDIUM": {
-    "mean": 0.07035,
-    "sd": 0.05536,
+    "mean": 0.070638,
+    "sd": 0.056453,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 0.070191,
-    "sd_s": 0.055234
+    "mean_s": 0.070411,
+    "sd_s": 0.056272
    },
    "slope_HARD": {
-    "mean": 0.057826,
-    "sd": 0.053408,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 0.057695,
-    "sd_s": 0.053287
+    "mean_s": 0.059478,
+    "sd_s": 0.058139
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -12151,30 +12287,30 @@
     "n_races": 1,
     "last_year": 2018,
     "source": "track",
-    "mean_s": -0.210126,
-    "sd_s": 0.419544
+    "mean_s": -0.209927,
+    "sd_s": 0.419146
    },
    "offset_HARD": {
-    "mean": 0.238235,
-    "sd": 0.293508,
+    "mean": 0.235023,
+    "sd": 0.292866,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 0.237695,
-    "sd_s": 0.292843
+    "mean_s": 0.234268,
+    "sd_s": 0.291925
    },
    "sigma": {
-    "mean": 0.396354,
-    "sd": 0.147354,
+    "mean": 0.396325,
+    "sd": 0.146817,
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": 0.395456,
-    "sd_s": 0.14702
+    "mean_s": 0.395052,
+    "sd_s": 0.146346
    }
   },
   "pit": {
-   "green_loss_s": 25.399466,
+   "green_loss_s": 25.399453,
    "sd": 2.170387,
    "n_stops": 61,
    "years": [
@@ -12185,40 +12321,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 4,
    "observed": 2
   },
   "vsc_rate": {
-   "rate_per_race": 0.606267,
-   "sd": 0.119934,
+   "rate_per_race": 0.603619,
+   "sd": 0.097628,
    "n_races": 4,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.037131,
-   "sd": 0.080886,
+   "rate_per_race": 0.036862,
+   "sd": 0.080609,
    "n_races": 4,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.659607,
-   "se": 0.221845,
+   "intercept": 0.659274,
+   "se": 0.221833,
    "pairs": 1585.0,
    "passes": 113.0,
    "races": 4.0,
    "raw_pass_rate_within_1s": 0.178322
   },
   "start": {
-   "raw_ratio": 1.380878,
+   "raw_ratio": 1.378467,
    "n_races": 4,
    "n": 78,
-   "ratio": 1.347997
+   "ratio": 1.345939
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.99996,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 80
   },
   "max_stint": {
@@ -12283,13 +12419,13 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.030076,
-    "sd": 0.007194,
+    "mean": -0.030079,
+    "sd": 0.007176,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.024775,
-    "sd_s": 0.005926
+    "mean_s": -0.024777,
+    "sd_s": 0.005911
    },
    "fuel2": {
     "mean": -9.8e-05,
@@ -12301,22 +12437,22 @@
     "sd_s": 8.3e-05
    },
    "traffic": {
-    "mean": 0.223832,
-    "sd": 0.074319,
+    "mean": 0.223923,
+    "sd": 0.074282,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.184379,
-    "sd_s": 0.06122
+    "mean_s": 0.184455,
+    "sd_s": 0.061189
    },
    "curve": {
-    "mean": 0.000122,
-    "sd": 0.000333,
+    "mean": 0.000131,
+    "sd": 0.000337,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000101,
-    "sd_s": 0.000274
+    "mean_s": 0.000108,
+    "sd_s": 0.000278
    },
    "slope_SOFT": {
     "mean": 0.039157,
@@ -12328,22 +12464,22 @@
     "sd_s": 0.013651
    },
    "slope_MEDIUM": {
-    "mean": 0.043246,
-    "sd": 0.013572,
+    "mean": 0.043049,
+    "sd": 0.013629,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.035624,
-    "sd_s": 0.011179
+    "mean_s": 0.035461,
+    "sd_s": 0.011227
    },
    "slope_HARD": {
-    "mean": 0.044795,
-    "sd": 0.050499,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 6,
     "last_year": 2024,
     "source": "track",
-    "mean_s": 0.0369,
-    "sd_s": 0.041598
+    "mean_s": 0.049152,
+    "sd_s": 0.048046
    },
    "offset_SOFT": {
     "mean": -0.181005,
@@ -12355,22 +12491,22 @@
     "sd_s": 0.088426
    },
    "offset_HARD": {
-    "mean": 0.240971,
-    "sd": 0.293499,
+    "mean": 0.237776,
+    "sd": 0.292857,
     "n_races": 6,
     "last_year": 2024,
     "source": "track",
-    "mean_s": 0.198498,
-    "sd_s": 0.241767
+    "mean_s": 0.195866,
+    "sd_s": 0.241238
    },
    "sigma": {
-    "mean": 0.419745,
-    "sd": 0.012209,
+    "mean": 0.419744,
+    "sd": 0.012176,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.345762,
-    "sd_s": 0.010057
+    "mean_s": 0.345761,
+    "sd_s": 0.01003
    }
   },
   "pit": {
@@ -12389,40 +12525,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 7
   },
   "vsc_rate": {
-   "rate_per_race": 0.662064,
-   "sd": 0.119777,
+   "rate_per_race": 0.642019,
+   "sd": 0.097649,
    "n_races": 8,
    "observed": 8
   },
   "red_rate": {
-   "rate_per_race": 0.228491,
-   "sd": 0.153674,
+   "rate_per_race": 0.228382,
+   "sd": 0.153657,
    "n_races": 8,
    "observed": 2
   },
   "overtake": {
-   "intercept": 0.241076,
-   "se": 0.206048,
+   "intercept": 0.247077,
+   "se": 0.206033,
    "pairs": 3703.0,
    "passes": 183.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.137116
   },
   "start": {
-   "raw_ratio": 1.203799,
+   "raw_ratio": 1.201696,
    "n_races": 8,
    "n": 158,
-   "ratio": 1.195327
+   "ratio": 1.193352
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999962,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 160
   },
   "max_stint": {
@@ -13011,8 +13147,8 @@
   "overtake": null,
   "start": null,
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 22
   },
   "max_stint": null,
@@ -13036,16 +13172,16 @@
   "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.073025,
-    "sd": 0.015746,
+    "mean": -0.073043,
+    "sd": 0.015738,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.072289,
-    "sd_s": 0.015587
+    "mean_s": -0.072307,
+    "sd_s": 0.015579
    },
    "fuel2": {
-    "mean": 0.000157,
+    "mean": 0.000158,
     "sd": 0.000277,
     "n_races": 5,
     "last_year": 2026,
@@ -13054,22 +13190,22 @@
     "sd_s": 0.000274
    },
    "traffic": {
-    "mean": 0.290213,
-    "sd": 0.063812,
+    "mean": 0.290279,
+    "sd": 0.063769,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.28729,
-    "sd_s": 0.063169
+    "mean_s": 0.287355,
+    "sd_s": 0.063127
    },
    "curve": {
-    "mean": -7.7e-05,
-    "sd": 0.000487,
+    "mean": -3e-05,
+    "sd": 0.0005,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -7.6e-05,
-    "sd_s": 0.000482
+    "mean_s": -3e-05,
+    "sd_s": 0.000495
    },
    "slope_SOFT": {
     "mean": 0.103964,
@@ -13082,21 +13218,21 @@
    },
    "slope_MEDIUM": {
     "mean": 0.121588,
-    "sd": 0.014559,
+    "sd": 0.014623,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
     "mean_s": 0.120363,
-    "sd_s": 0.014412
+    "sd_s": 0.014476
    },
    "slope_HARD": {
-    "mean": 0.036097,
-    "sd": 0.022242,
+    "mean": 0.028287,
+    "sd": 0.028033,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.035733,
-    "sd_s": 0.022018
+    "mean_s": 0.028002,
+    "sd_s": 0.027751
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -13108,26 +13244,26 @@
     "sd_s": 0.416261
    },
    "offset_HARD": {
-    "mean": 0.490355,
-    "sd": 0.157671,
+    "mean": 0.48923,
+    "sd": 0.157515,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.485416,
-    "sd_s": 0.156083
+    "mean_s": 0.484302,
+    "sd_s": 0.155929
    },
    "sigma": {
-    "mean": 0.33955,
-    "sd": 0.012018,
+    "mean": 0.339552,
+    "sd": 0.011984,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.33613,
-    "sd_s": 0.011896
+    "mean_s": 0.336132,
+    "sd_s": 0.011863
    }
   },
   "pit": {
-   "green_loss_s": 22.997256,
+   "green_loss_s": 22.997252,
    "sd": 1.037946,
    "n_stops": 86,
    "years": [
@@ -13138,40 +13274,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 5,
    "observed": 4
   },
   "vsc_rate": {
-   "rate_per_race": 0.56904,
-   "sd": 0.114839,
+   "rate_per_race": 0.578691,
+   "sd": 0.094845,
    "n_races": 5,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.031569,
-   "sd": 0.068769,
+   "rate_per_race": 0.031338,
+   "sd": 0.068529,
    "n_races": 5,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.648023,
-   "se": 0.218633,
+   "intercept": 0.655648,
+   "se": 0.218575,
    "pairs": 1666.0,
    "passes": 120.0,
    "races": 5.0,
    "raw_pass_rate_within_1s": 0.169435
   },
   "start": {
-   "raw_ratio": 1.098744,
+   "raw_ratio": 1.096826,
    "n_races": 5,
    "n": 98,
-   "ratio": 1.092532
+   "ratio": 1.090762
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999959,
+   "rate": 0.146448,
+   "ratio": 1.000005,
    "starts": 98
   },
   "max_stint": {
@@ -13466,40 +13602,40 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.045146,
-    "sd": 0.015404,
+    "mean": -0.045168,
+    "sd": 0.015396,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.043372,
-    "sd_s": 0.014799
+    "mean_s": -0.043393,
+    "sd_s": 0.014791
    },
    "fuel2": {
-    "mean": -0.000374,
+    "mean": -0.000373,
     "sd": 0.000264,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000359,
+    "mean_s": -0.000358,
     "sd_s": 0.000254
    },
    "traffic": {
-    "mean": 0.119053,
-    "sd": 0.066279,
+    "mean": 0.119139,
+    "sd": 0.066238,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.114375,
-    "sd_s": 0.063675
+    "mean_s": 0.114457,
+    "sd_s": 0.063635
    },
    "curve": {
-    "mean": -0.001151,
-    "sd": 0.000546,
+    "mean": -0.001189,
+    "sd": 0.000557,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.001106,
-    "sd_s": 0.000525
+    "mean_s": -0.001142,
+    "sd_s": 0.000535
    },
    "slope_SOFT": {
     "mean": 0.084038,
@@ -13511,22 +13647,22 @@
     "sd_s": 0.071584
    },
    "slope_MEDIUM": {
-    "mean": 0.081669,
-    "sd": 0.022442,
+    "mean": 0.08193,
+    "sd": 0.02253,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.07846,
-    "sd_s": 0.021561
+    "mean_s": 0.078711,
+    "sd_s": 0.021644
    },
    "slope_HARD": {
-    "mean": 0.109492,
-    "sd": 0.015773,
+    "mean": 0.110699,
+    "sd": 0.022179,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.10519,
-    "sd_s": 0.015154
+    "mean_s": 0.10635,
+    "sd_s": 0.021308
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -13538,22 +13674,22 @@
     "sd_s": 0.403973
    },
    "offset_HARD": {
-    "mean": -0.070277,
-    "sd": 0.182537,
+    "mean": -0.071,
+    "sd": 0.18234,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.067515,
-    "sd_s": 0.175365
+    "mean_s": -0.06821,
+    "sd_s": 0.175175
    },
    "sigma": {
-    "mean": 0.357648,
-    "sd": 0.012134,
+    "mean": 0.357649,
+    "sd": 0.012101,
     "n_races": 8,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.343594,
-    "sd_s": 0.011657
+    "mean_s": 0.343595,
+    "sd_s": 0.011625
    }
   },
   "pit": {
@@ -13571,40 +13707,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 8,
    "observed": 9
   },
   "vsc_rate": {
-   "rate_per_race": 0.553717,
-   "sd": 0.109538,
+   "rate_per_race": 0.567759,
+   "sd": 0.091828,
    "n_races": 8,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.228491,
-   "sd": 0.153674,
+   "rate_per_race": 0.228382,
+   "sd": 0.153657,
    "n_races": 8,
    "observed": 2
   },
   "overtake": {
-   "intercept": 0.2503,
-   "se": 0.209303,
+   "intercept": 0.25221,
+   "se": 0.209279,
    "pairs": 3024.0,
    "passes": 126.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.083856
   },
   "start": {
-   "raw_ratio": 1.053691,
+   "raw_ratio": 1.051851,
    "n_races": 8,
    "n": 157,
-   "ratio": 1.051582
+   "ratio": 1.049824
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999963,
+   "rate": 0.146449,
+   "ratio": 1.000007,
    "starts": 200
   },
   "max_stint": {
@@ -13716,7 +13852,7 @@
   "has_dry_data": true,
   "total_laps": 53,
   "base_lap": {
-   "base_s": 104.709576,
+   "base_s": 104.610301,
    "from_year": 2020,
    "scaled_by_years": [
     2021,
@@ -13732,40 +13868,40 @@
   "dry_races": 3,
   "pace": {
    "fuel": {
-    "mean": -0.063259,
-    "sd": 0.03834,
+    "mean": -0.063414,
+    "sd": 0.038337,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.066238,
-    "sd_s": 0.040146
+    "mean_s": -0.066338,
+    "sd_s": 0.040104
    },
    "fuel2": {
-    "mean": 4.9e-05,
+    "mean": 5.1e-05,
     "sd": 0.000547,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 5.1e-05,
+    "mean_s": 5.3e-05,
     "sd_s": 0.000573
    },
    "traffic": {
-    "mean": 0.276327,
-    "sd": 0.214399,
+    "mean": 0.277679,
+    "sd": 0.214387,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.289341,
-    "sd_s": 0.224497
+    "mean_s": 0.290481,
+    "sd_s": 0.22427
    },
    "curve": {
-    "mean": -0.000123,
-    "sd": 0.001082,
+    "mean": -0.000137,
+    "sd": 0.001168,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.000129,
-    "sd_s": 0.001133
+    "mean_s": -0.000144,
+    "sd_s": 0.001222
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -13773,26 +13909,26 @@
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.091697,
-    "sd_s": 0.078337
+    "mean_s": 0.091611,
+    "sd_s": 0.078263
    },
    "slope_MEDIUM": {
-    "mean": 0.069037,
-    "sd": 0.055457,
+    "mean": 0.069801,
+    "sd": 0.056496,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.072288,
-    "sd_s": 0.058068
+    "mean_s": 0.073019,
+    "sd_s": 0.0591
    },
    "slope_HARD": {
-    "mean": 0.05363,
-    "sd": 0.053811,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 2,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.056156,
-    "sd_s": 0.056345
+    "mean_s": 0.06242,
+    "sd_s": 0.061015
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -13800,30 +13936,30 @@
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": -0.220521,
-    "sd_s": 0.4403
+    "mean_s": -0.220312,
+    "sd_s": 0.439883
    },
    "offset_HARD": {
-    "mean": 0.238229,
-    "sd": 0.293508,
+    "mean": 0.235017,
+    "sd": 0.292866,
     "n_races": 2,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.249449,
-    "sd_s": 0.307331
+    "mean_s": 0.245852,
+    "sd_s": 0.306368
    },
    "sigma": {
-    "mean": 0.418263,
-    "sd": 0.149323,
+    "mean": 0.418229,
+    "sd": 0.148779,
     "n_races": 3,
     "last_year": 2020,
     "source": "track",
-    "mean_s": 0.437961,
-    "sd_s": 0.156355
+    "mean_s": 0.43751,
+    "sd_s": 0.155638
    }
   },
   "pit": {
-   "green_loss_s": 25.852821,
+   "green_loss_s": 25.852657,
    "sd": 2.489451,
    "n_stops": 44,
    "years": [
@@ -13833,40 +13969,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 3,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.596698,
-   "sd": 0.120421,
+   "rate_per_race": 0.597259,
+   "sd": 0.097888,
    "n_races": 3,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.045073,
-   "sd": 0.098187,
+   "rate_per_race": 0.04475,
+   "sd": 0.09786,
    "n_races": 3,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.593509,
-   "se": 0.252718,
+   "intercept": 0.596249,
+   "se": 0.252667,
    "pairs": 957.0,
    "passes": 55.0,
    "races": 3.0,
    "raw_pass_rate_within_1s": 0.192
   },
   "start": {
-   "raw_ratio": 1.17504,
+   "raw_ratio": 1.172988,
    "n_races": 3,
    "n": 57,
-   "ratio": 1.15626
+   "ratio": 1.154509
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000006,
    "starts": 80
   },
   "max_stint": null,
@@ -14291,16 +14427,16 @@
   "dry_races": 7,
   "pace": {
    "fuel": {
-    "mean": -0.048394,
-    "sd": 0.01595,
+    "mean": -0.048416,
+    "sd": 0.015941,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.054178,
-    "sd_s": 0.017856
+    "mean_s": -0.054203,
+    "sd_s": 0.017847
    },
    "fuel2": {
-    "mean": -9.5e-05,
+    "mean": -9.4e-05,
     "sd": 0.000293,
     "n_races": 7,
     "last_year": 2026,
@@ -14309,22 +14445,22 @@
     "sd_s": 0.000328
    },
    "traffic": {
-    "mean": 0.207246,
-    "sd": 0.074123,
+    "mean": 0.207345,
+    "sd": 0.074087,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.232016,
-    "sd_s": 0.082983
+    "mean_s": 0.232128,
+    "sd_s": 0.082942
    },
    "curve": {
-    "mean": -0.00093,
-    "sd": 0.000619,
+    "mean": -0.000918,
+    "sd": 0.000636,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.001041,
-    "sd_s": 0.000693
+    "mean_s": -0.001027,
+    "sd_s": 0.000712
    },
    "slope_SOFT": {
     "mean": 0.088371,
@@ -14336,22 +14472,22 @@
     "sd_s": 0.032108
    },
    "slope_MEDIUM": {
-    "mean": 0.103531,
-    "sd": 0.023937,
+    "mean": 0.103191,
+    "sd": 0.024071,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.115906,
-    "sd_s": 0.026798
+    "mean_s": 0.115524,
+    "sd_s": 0.026948
    },
    "slope_HARD": {
-    "mean": 0.07542,
-    "sd": 0.021571,
+    "mean": 0.072522,
+    "sd": 0.026859,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.084435,
-    "sd_s": 0.024149
+    "mean_s": 0.08119,
+    "sd_s": 0.03007
    },
    "offset_SOFT": {
     "mean": 0.018155,
@@ -14363,22 +14499,22 @@
     "sd_s": 0.273901
    },
    "offset_HARD": {
-    "mean": 0.388446,
-    "sd": 0.185419,
+    "mean": 0.386953,
+    "sd": 0.185216,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.434874,
-    "sd_s": 0.207581
+    "mean_s": 0.433202,
+    "sd_s": 0.207353
    },
    "sigma": {
-    "mean": 0.31135,
-    "sd": 0.011926,
+    "mean": 0.311352,
+    "sd": 0.011892,
     "n_races": 7,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.348564,
-    "sd_s": 0.013351
+    "mean_s": 0.348566,
+    "sd_s": 0.013313
    }
   },
   "pit": {
@@ -14396,40 +14532,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 5
   },
   "vsc_rate": {
-   "rate_per_race": 0.556151,
-   "sd": 0.112238,
+   "rate_per_race": 0.569833,
+   "sd": 0.093393,
    "n_races": 6,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.027456,
-   "sd": 0.059809,
+   "rate_per_race": 0.027253,
+   "sd": 0.059598,
    "n_races": 6,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.342333,
-   "se": 0.210493,
+   "intercept": 0.347571,
+   "se": 0.210479,
    "pairs": 2084.0,
    "passes": 171.0,
    "races": 7.0,
    "raw_pass_rate_within_1s": 0.184855
   },
   "start": {
-   "raw_ratio": 1.14152,
+   "raw_ratio": 1.139527,
    "n_races": 6,
    "n": 115,
-   "ratio": 1.133736
+   "ratio": 1.131888
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999959,
+   "rate": 0.146448,
+   "ratio": 1.000004,
    "starts": 162
   },
   "max_stint": {
@@ -15189,13 +15325,13 @@
   "dry_races": 6,
   "pace": {
    "fuel": {
-    "mean": -0.065812,
-    "sd": 0.016581,
+    "mean": -0.065832,
+    "sd": 0.016573,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.063661,
-    "sd_s": 0.016039
+    "mean_s": -0.06368,
+    "sd_s": 0.016031
    },
    "fuel2": {
     "mean": -8.4e-05,
@@ -15207,22 +15343,22 @@
     "sd_s": 0.000263
    },
    "traffic": {
-    "mean": 0.086014,
-    "sd": 0.051676,
+    "mean": 0.086054,
+    "sd": 0.051623,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.083202,
-    "sd_s": 0.049987
+    "mean_s": 0.083241,
+    "sd_s": 0.049936
    },
    "curve": {
-    "mean": 0.000476,
-    "sd": 0.000406,
+    "mean": 0.000477,
+    "sd": 0.000413,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
     "mean_s": 0.000461,
-    "sd_s": 0.000393
+    "sd_s": 0.0004
    },
    "slope_SOFT": {
     "mean": 0.074494,
@@ -15234,22 +15370,22 @@
     "sd_s": 0.064989
    },
    "slope_MEDIUM": {
-    "mean": 0.040151,
-    "sd": 0.019695,
+    "mean": 0.040324,
+    "sd": 0.019845,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.038839,
-    "sd_s": 0.019051
+    "mean_s": 0.039005,
+    "sd_s": 0.019196
    },
    "slope_HARD": {
-    "mean": 0.029104,
-    "sd": 0.015932,
+    "mean": 0.031497,
+    "sd": 0.022501,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.028153,
-    "sd_s": 0.015411
+    "mean_s": 0.030467,
+    "sd_s": 0.021766
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -15261,22 +15397,22 @@
     "sd_s": 0.40675
    },
    "offset_HARD": {
-    "mean": 0.0917,
-    "sd": 0.188713,
+    "mean": 0.090761,
+    "sd": 0.188501,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.088702,
-    "sd_s": 0.182544
+    "mean_s": 0.087794,
+    "sd_s": 0.182338
    },
    "sigma": {
-    "mean": 0.325033,
-    "sd": 0.011037,
+    "mean": 0.325032,
+    "sd": 0.011001,
     "n_races": 6,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.314407,
-    "sd_s": 0.010676
+    "mean_s": 0.314406,
+    "sd_s": 0.010641
    }
   },
   "pit": {
@@ -15293,40 +15429,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 6,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.556151,
-   "sd": 0.112238,
+   "rate_per_race": 0.569833,
+   "sd": 0.093393,
    "n_races": 6,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.157743,
-   "sd": 0.143359,
+   "rate_per_race": 0.157582,
+   "sd": 0.143309,
    "n_races": 6,
    "observed": 1
   },
   "overtake": {
-   "intercept": -0.045004,
-   "se": 0.211765,
+   "intercept": -0.03846,
+   "se": 0.211791,
    "pairs": 2483.0,
    "passes": 170.0,
    "races": 6.0,
    "raw_pass_rate_within_1s": 0.160931
   },
   "start": {
-   "raw_ratio": 0.928389,
+   "raw_ratio": 0.926767,
    "n_races": 6,
    "n": 120,
-   "ratio": 0.931819
+   "ratio": 0.930259
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999959,
+   "rate": 0.146448,
+   "ratio": 1.000004,
    "starts": 142
   },
   "max_stint": {
@@ -15859,16 +15995,16 @@
   "dry_races": 4,
   "pace": {
    "fuel": {
-    "mean": -0.079399,
-    "sd": 0.01575,
+    "mean": -0.079417,
+    "sd": 0.015741,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.079941,
-    "sd_s": 0.015857
+    "mean_s": -0.079959,
+    "sd_s": 0.015849
    },
    "fuel2": {
-    "mean": 0.0006,
+    "mean": 0.000601,
     "sd": 0.000295,
     "n_races": 4,
     "last_year": 2026,
@@ -15877,22 +16013,22 @@
     "sd_s": 0.000297
    },
    "traffic": {
-    "mean": 0.209475,
-    "sd": 0.064537,
+    "mean": 0.209543,
+    "sd": 0.064494,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.210903,
-    "sd_s": 0.064977
+    "mean_s": 0.210972,
+    "sd_s": 0.064934
    },
    "curve": {
-    "mean": 0.00082,
-    "sd": 0.000649,
+    "mean": 0.000887,
+    "sd": 0.000678,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.000826,
-    "sd_s": 0.000653
+    "mean_s": 0.000893,
+    "sd_s": 0.000682
    },
    "slope_SOFT": {
     "mean": -0.044056,
@@ -15904,22 +16040,22 @@
     "sd_s": 0.027247
    },
    "slope_MEDIUM": {
-    "mean": -0.049557,
-    "sd": 0.025553,
+    "mean": -0.051806,
+    "sd": 0.02587,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.049895,
-    "sd_s": 0.025727
+    "mean_s": -0.05216,
+    "sd_s": 0.026047
    },
    "slope_HARD": {
-    "mean": 0.035015,
-    "sd": 0.043705,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.035254,
-    "sd_s": 0.044003
+    "mean_s": 0.060076,
+    "sd_s": 0.058724
    },
    "offset_SOFT": {
     "mean": -0.40707,
@@ -15931,26 +16067,26 @@
     "sd_s": 0.180962
    },
    "offset_HARD": {
-    "mean": 0.233345,
-    "sd": 0.292285,
+    "mean": 0.230414,
+    "sd": 0.291645,
     "n_races": 3,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.234936,
-    "sd_s": 0.294278
+    "mean_s": 0.231985,
+    "sd_s": 0.293634
    },
    "sigma": {
-    "mean": 0.453766,
-    "sd": 0.014225,
+    "mean": 0.453759,
+    "sd": 0.014196,
     "n_races": 4,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.456861,
-    "sd_s": 0.014322
+    "mean_s": 0.456854,
+    "sd_s": 0.014293
    }
   },
   "pit": {
-   "green_loss_s": 22.330081,
+   "green_loss_s": 22.329962,
    "sd": 1.11193,
    "n_stops": 70,
    "years": [
@@ -15960,40 +16096,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 4,
    "observed": 3
   },
   "vsc_rate": {
-   "rate_per_race": 0.606267,
-   "sd": 0.119934,
+   "rate_per_race": 0.603619,
+   "sd": 0.097628,
    "n_races": 4,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.037131,
-   "sd": 0.080886,
+   "rate_per_race": 0.036862,
+   "sd": 0.080609,
    "n_races": 4,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.554226,
-   "se": 0.206733,
+   "intercept": 0.565307,
+   "se": 0.206637,
    "pairs": 1704.0,
    "passes": 193.0,
    "races": 4.0,
    "raw_pass_rate_within_1s": 0.181722
   },
   "start": {
-   "raw_ratio": 1.450444,
+   "raw_ratio": 1.44791,
    "n_races": 4,
    "n": 80,
-   "ratio": 1.411638
+   "ratio": 1.409495
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 81
   },
   "max_stint": {
@@ -16421,7 +16557,7 @@
   "has_dry_data": true,
   "total_laps": 70,
   "base_lap": {
-   "base_s": 78.227585,
+   "base_s": 78.153417,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -16432,40 +16568,40 @@
   "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.049814,
-    "sd": 0.034495,
+    "mean": -0.049903,
+    "sd": 0.034491,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.038968,
-    "sd_s": 0.026984
+    "mean_s": -0.039001,
+    "sd_s": 0.026956
    },
    "fuel2": {
-    "mean": -9.2e-05,
+    "mean": -9.1e-05,
     "sd": 0.000492,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -7.2e-05,
-    "sd_s": 0.000385
+    "mean_s": -7.1e-05,
+    "sd_s": 0.000384
    },
    "traffic": {
-    "mean": 0.422251,
-    "sd": 0.150515,
+    "mean": 0.42265,
+    "sd": 0.150497,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.330317,
-    "sd_s": 0.117744
+    "mean_s": 0.330316,
+    "sd_s": 0.117618
    },
    "curve": {
-    "mean": -3.1e-05,
-    "sd": 0.000942,
+    "mean": -4.8e-05,
+    "sd": 0.001046,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -2.5e-05,
-    "sd_s": 0.000737
+    "mean_s": -3.8e-05,
+    "sd_s": 0.000818
    },
    "slope_SOFT": {
     "mean": 0.087573,
@@ -16473,26 +16609,26 @@
     "n_races": 2,
     "last_year": 2019,
     "source": "track",
-    "mean_s": 0.068506,
-    "sd_s": 0.058525
+    "mean_s": 0.068441,
+    "sd_s": 0.05847
    },
    "slope_MEDIUM": {
-    "mean": 0.084884,
-    "sd": 0.048574,
+    "mean": 0.08383,
+    "sd": 0.050877,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.066403,
-    "sd_s": 0.037998
+    "mean_s": 0.065516,
+    "sd_s": 0.039762
    },
    "slope_HARD": {
-    "mean": 0.033367,
-    "sd": 0.043587,
+    "mean": 0.05967,
+    "sd": 0.058326,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.026102,
-    "sd_s": 0.034097
+    "mean_s": 0.046634,
+    "sd_s": 0.045584
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -16500,26 +16636,26 @@
     "n_races": 2,
     "last_year": 2019,
     "source": "track",
-    "mean_s": -0.16475,
-    "sd_s": 0.328944
+    "mean_s": -0.164593,
+    "sd_s": 0.328632
    },
    "offset_HARD": {
-    "mean": 0.282658,
-    "sd": 0.292542,
+    "mean": 0.2796,
+    "sd": 0.291902,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.221117,
-    "sd_s": 0.228848
+    "mean_s": 0.218517,
+    "sd_s": 0.228132
    },
    "sigma": {
-    "mean": 0.44443,
-    "sd": 0.114084,
+    "mean": 0.444416,
+    "sd": 0.113669,
     "n_races": 5,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.347667,
-    "sd_s": 0.089245
+    "mean_s": 0.347326,
+    "sd_s": 0.088836
    }
   },
   "pit": {
@@ -16535,40 +16671,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 5,
    "observed": 4
   },
   "vsc_rate": {
-   "rate_per_race": 0.592216,
-   "sd": 0.117154,
+   "rate_per_race": 0.594236,
+   "sd": 0.09611,
    "n_races": 5,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.031569,
-   "sd": 0.068769,
+   "rate_per_race": 0.031338,
+   "sd": 0.068529,
    "n_races": 5,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.49648,
-   "se": 0.214767,
+   "intercept": -0.498467,
+   "se": 0.214774,
    "pairs": 2578.0,
    "passes": 99.0,
    "races": 5.0,
    "raw_pass_rate_within_1s": 0.07732
   },
   "start": {
-   "raw_ratio": 0.593923,
+   "raw_ratio": 0.592886,
    "n_races": 5,
    "n": 98,
-   "ratio": 0.612849
+   "ratio": 0.61177
   },
   "dnf": {
-   "rate": 0.1465,
-   "ratio": 0.999962,
+   "rate": 0.146449,
+   "ratio": 1.000007,
    "starts": 141
   },
   "max_stint": {
@@ -16745,7 +16881,7 @@
   "has_dry_data": true,
   "total_laps": 58,
   "base_lap": {
-   "base_s": 91.57482,
+   "base_s": 91.487998,
    "from_year": 2025,
    "scaled_by_years": [
     2026
@@ -16756,67 +16892,105 @@
   "dry_races": 8,
   "pace": {
    "fuel": {
-    "mean": -0.063002,
-    "sd": 0.034504,
+    "mean": -0.06309,
+    "sd": 0.0345,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.057694,
-    "sd_s": 0.031597
+    "mean_s": -0.05772,
+    "sd_s": 0.031563
    },
    "fuel2": {
-    "mean": 4e-05,
+    "mean": 4.1e-05,
     "sd": 0.000493,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 3.7e-05,
-    "sd_s": 0.000452
+    "mean_s": 3.8e-05,
+    "sd_s": 0.000451
    },
    "traffic": {
-    "mean": 0.310564,
-    "sd": 0.151812,
+    "mean": 0.310966,
+    "sd": 0.151794,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.284398,
-    "sd_s": 0.139022
+    "mean_s": 0.284497,
+    "sd_s": 0.138873
    },
    "curve": {
-    "mean": -0.000431,
-    "sd": 0.00095,
+    "mean": -0.000419,
+    "sd": 0.001053,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": -0.000395,
-    "sd_s": 0.00087
+    "mean_s": -0.000383,
+    "sd_s": 0.000963
    },
    "slope_SOFT": {
-    "mean": 0.091125,
-    "sd": 0.074754,
+    "mean": 0.088216,
+    "sd": 0.040966,
     "n_races": 4,
     "last_year": 2022,
-    "source": "track",
-    "mean_s": 0.083447,
-    "sd_s": 0.068456
+    "source": "track + weekend long runs",
+    "mean_s": 0.080707,
+    "sd_s": 0.037479,
+    "history": {
+     "mean": 0.091125,
+     "sd": 0.074754,
+     "source": "track"
+    },
+    "weekend": {
+     "race_key": "2026_23",
+     "sessions": [
+      "fp2"
+     ],
+     "practice_slope_pct": 0.079895,
+     "laps": 108,
+     "runs": 13,
+     "calibration": {
+      "a": 0.0324,
+      "b": 0.3814,
+      "resid_var": 0.0023
+     }
+    }
    },
    "slope_MEDIUM": {
-    "mean": 0.098223,
-    "sd": 0.048334,
+    "mean": 0.095846,
+    "sd": 0.050691,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.089948,
-    "sd_s": 0.044261
+    "mean_s": 0.087687,
+    "sd_s": 0.046376
    },
    "slope_HARD": {
-    "mean": 0.071857,
-    "sd": 0.043927,
+    "mean": 0.081856,
+    "sd": 0.040986,
     "n_races": 8,
     "last_year": 2025,
-    "source": "track",
-    "mean_s": 0.065803,
-    "sd_s": 0.040226
+    "source": "track + weekend long runs",
+    "mean_s": 0.074889,
+    "sd_s": 0.037497,
+    "history": {
+     "mean": 0.05967,
+     "sd": 0.058326,
+     "source": "track"
+    },
+    "weekend": {
+     "race_key": "2026_23",
+     "sessions": [
+      "fp2"
+     ],
+     "practice_slope_pct": 0.123238,
+     "laps": 18,
+     "runs": 3,
+     "calibration": {
+      "a": 0.0324,
+      "b": 0.3814,
+      "resid_var": 0.0023
+     }
+    }
    },
    "offset_SOFT": {
     "mean": -0.210603,
@@ -16824,26 +16998,26 @@
     "n_races": 4,
     "last_year": 2022,
     "source": "track",
-    "mean_s": -0.192859,
-    "sd_s": 0.385069
+    "mean_s": -0.192676,
+    "sd_s": 0.384704
    },
    "offset_HARD": {
-    "mean": 0.25696,
-    "sd": 0.292322,
+    "mean": 0.254001,
+    "sd": 0.291683,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.235311,
-    "sd_s": 0.267693
+    "mean_s": 0.23238,
+    "sd_s": 0.266855
    },
    "sigma": {
-    "mean": 0.451106,
-    "sd": 0.114111,
+    "mean": 0.451088,
+    "sd": 0.113696,
     "n_races": 8,
     "last_year": 2025,
     "source": "track",
-    "mean_s": 0.413099,
-    "sd_s": 0.104497
+    "mean_s": 0.412691,
+    "sd_s": 0.104018
    }
   },
   "pit": {
@@ -16862,40 +17036,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 7,
    "observed": 2
   },
   "vsc_rate": {
-   "rate_per_race": 0.565982,
-   "sd": 0.111965,
+   "rate_per_race": 0.576318,
+   "sd": 0.093212,
    "n_races": 7,
    "observed": 3
   },
   "red_rate": {
-   "rate_per_race": 0.024291,
-   "sd": 0.052915,
+   "rate_per_race": 0.024111,
+   "sd": 0.052726,
    "n_races": 7,
    "observed": 0
   },
   "overtake": {
-   "intercept": 0.922326,
-   "se": 0.201064,
+   "intercept": 0.925898,
+   "se": 0.201049,
    "pairs": 3454.0,
    "passes": 254.0,
    "races": 8.0,
    "raw_pass_rate_within_1s": 0.18854
   },
   "start": {
-   "raw_ratio": 0.997077,
+   "raw_ratio": 0.995335,
    "n_races": 7,
    "n": 138,
-   "ratio": 0.997203
+   "ratio": 0.995536
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.99996,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 160
   },
   "max_stint": {
@@ -17792,13 +17966,13 @@
   "dry_races": 5,
   "pace": {
    "fuel": {
-    "mean": -0.024394,
-    "sd": 0.009603,
+    "mean": -0.0244,
+    "sd": 0.00959,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.01901,
-    "sd_s": 0.007484
+    "mean_s": -0.019015,
+    "sd_s": 0.007473
    },
    "fuel2": {
     "mean": -0.000372,
@@ -17810,22 +17984,22 @@
     "sd_s": 9.2e-05
    },
    "traffic": {
-    "mean": 0.575158,
-    "sd": 0.082431,
+    "mean": 0.575273,
+    "sd": 0.082398,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.448213,
-    "sd_s": 0.064237
+    "mean_s": 0.448303,
+    "sd_s": 0.064211
    },
    "curve": {
-    "mean": -0.000174,
-    "sd": 0.000453,
+    "mean": -0.000179,
+    "sd": 0.000463,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": -0.000136,
-    "sd_s": 0.000353
+    "mean_s": -0.000139,
+    "sd_s": 0.000361
    },
    "slope_SOFT": {
     "mean": 0.06459,
@@ -17837,22 +18011,22 @@
     "sd_s": 0.018142
    },
    "slope_MEDIUM": {
-    "mean": 0.102169,
-    "sd": 0.015626,
+    "mean": 0.102517,
+    "sd": 0.015703,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.079619,
-    "sd_s": 0.012177
+    "mean_s": 0.07989,
+    "sd_s": 0.012237
    },
    "slope_HARD": {
-    "mean": 0.064433,
-    "sd": 0.018397,
+    "mean": 0.065712,
+    "sd": 0.024492,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.050212,
-    "sd_s": 0.014337
+    "mean_s": 0.051208,
+    "sd_s": 0.019086
    },
    "offset_SOFT": {
     "mean": 0.246632,
@@ -17864,22 +18038,22 @@
     "sd_s": 0.167248
    },
    "offset_HARD": {
-    "mean": 0.301186,
-    "sd": 0.183082,
+    "mean": 0.299913,
+    "sd": 0.182883,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.23471,
-    "sd_s": 0.142674
+    "mean_s": 0.233718,
+    "sd_s": 0.142519
    },
    "sigma": {
-    "mean": 0.531873,
-    "sd": 0.014829,
+    "mean": 0.531866,
+    "sd": 0.014802,
     "n_races": 5,
     "last_year": 2026,
     "source": "track",
-    "mean_s": 0.414481,
-    "sd_s": 0.011556
+    "mean_s": 0.414476,
+    "sd_s": 0.011535
    }
   },
   "pit": {
@@ -17895,40 +18069,40 @@
    ]
   },
   "sc_rate": {
-   "rate_per_race": 0.754808,
-   "sd": 7.9e-05,
+   "rate_per_race": 0.750031,
+   "sd": 0.000105,
    "n_races": 4,
    "observed": 4
   },
   "vsc_rate": {
-   "rate_per_race": 0.582541,
-   "sd": 0.117564,
+   "rate_per_race": 0.587829,
+   "sd": 0.096342,
    "n_races": 4,
    "observed": 2
   },
   "red_rate": {
-   "rate_per_race": 0.037131,
-   "sd": 0.080886,
+   "rate_per_race": 0.036862,
+   "sd": 0.080609,
    "n_races": 4,
    "observed": 0
   },
   "overtake": {
-   "intercept": -0.930655,
-   "se": 0.214842,
+   "intercept": -0.927586,
+   "se": 0.214824,
    "pairs": 2678.0,
    "passes": 116.0,
    "races": 5.0,
    "raw_pass_rate_within_1s": 0.092451
   },
   "start": {
-   "raw_ratio": 0.550128,
+   "raw_ratio": 0.549168,
    "n_races": 4,
    "n": 80,
-   "ratio": 0.574634
+   "ratio": 0.573609
   },
   "dnf": {
-   "rate": 0.146499,
-   "ratio": 0.999961,
+   "rate": 0.146449,
+   "ratio": 1.000005,
    "starts": 122
   },
   "max_stint": {

@@ -831,5 +831,51 @@
     0.3353
    ]
   }
- ]
+ ],
+ "score": {
+  "winner": "ANT",
+  "p_winner": 0.3468,
+  "favourite": "RUS",
+  "favourite_won": false,
+  "rank_corr": 0.8846811759215116,
+  "metrics": {
+   "win": {
+    "brier_model": 0.028285037272727267,
+    "brier_grid": 0.04077619320070748
+   },
+   "podium": {
+    "brier_model": 0.04383443909090909,
+    "brier_grid": 0.03997585183682009
+   },
+   "points": {
+    "brier_model": 0.08413376727272727,
+    "brier_grid": 0.09412822458821556
+   }
+  },
+  "actual": {
+   "RUS": 2,
+   "ANT": 1,
+   "NOR": 5,
+   "PIA": 3,
+   "HAD": 8,
+   "VER": 4,
+   "LEC": 7,
+   "LIN": 23,
+   "HAM": 6,
+   "LAW": 9,
+   "BEA": 11,
+   "GAS": 14,
+   "BOR": 10,
+   "COL": 13,
+   "HUL": 12,
+   "SAI": 15,
+   "ALB": 17,
+   "CAM": 16,
+   "ALO": 23,
+   "STR": 23,
+   "BOT": 19,
+   "PER": 18
+  },
+  "scored_utc": "2026-12-04T21:59:57.688602+00:00"
+ }
 }

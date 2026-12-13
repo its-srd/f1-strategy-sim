@@ -33,7 +33,7 @@ Structural choices and every sample size are in
 
 | Phase | What | State |
 |---|---|---|
-| 1 | Data export | Done 2026-11-22: 194 races, 2018 R1 to 2026 R21 |
+| 1 | Data export | Done 2026-11-22: 195 races, 2018 R1 to 2026 R22 |
 | 2 | Model fitting (Python) | Done: `data/params/*.json` |
 | 3 | Simulation engine (TypeScript, Web Worker) | Done: `web/src/engine/` |
 | 4 | Website | Done: `web/` (static build in `web/dist/`) |

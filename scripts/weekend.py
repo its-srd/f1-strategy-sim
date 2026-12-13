@@ -321,6 +321,20 @@ def model_of(path: Path) -> str:
     return "ml" if path.stem.endswith("_ml") else "blend" if path.stem.endswith("_blend") else "sim"
 
 
+def live_measures(f: dict) -> tuple[float, float] | None:
+    """The two measures fixed in advance for the live test (ML4 in
+    docs/assumptions.md), lower = better: winner score = -log(chance given to
+    the winner); position score = average over drivers of -log(chance given to
+    the place they finished, retirement as the last bin), as in
+    model/score_backtest.py. Computed from the saved file, which is not changed."""
+    s = f.get("score")
+    if not s or s.get("p_winner") is None:
+        return None
+    ll = [-np.log(max(d["pos_hist"][min(s["actual"][d["code"]], len(d["pos_hist"])) - 1], 1e-4))
+          for d in f["drivers"] if d["code"] in s["actual"]]
+    return float(-np.log(max(s["p_winner"], 1e-4))), float(np.mean(ll))
+
+
 def write_live_record() -> bool:
     files = forecast_files()
     rows = [(model_of(p), json.loads(p.read_text())) for p in files]
@@ -335,20 +349,22 @@ def write_live_record() -> bool:
     if not rows:
         L += ["No forecasts saved yet. The first one is made once the next race's official starting grid is published.", ""]
     else:
-        L += ["| Race | Model | Saved (UTC) | Favourite | Winner | Forecast for the winner | Win / podium / points vs grid | Order match |",
-              "|---|---|---|---|---|---|---|---|"]
+        L += ["| Race | Model | Saved (UTC) | Favourite | Winner | Forecast for the winner | Winner score | Position score | Win / podium / points vs grid | Order match |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
         sk = {m: {o: [] for o in ("win", "podium", "points")} for m in MODEL_NAME}
         for m, f in rows:
             fav = max(f["drivers"], key=lambda d: d["win"])
             s = f.get("score")
             head = f"| {f['race']} {f['year']} | {MODEL_NAME[m]} | {f['created_utc'][:16]} | {fav['code']} {fav['win']:.0%} |"
             if not s:
-                L.append(f"{head} pending | – | – | – |")
+                L.append(f"{head} pending | – | – | – | – | – |")
                 continue
             for o in sk[m]:
                 sk[m][o].append(s["metrics"][o])
             skill = " / ".join(f"{1 - s['metrics'][o]['brier_model'] / s['metrics'][o]['brier_grid']:+.0%}" for o in ("win", "podium", "points"))
-            L.append(f"{head} {s['winner']} | {s['p_winner']:.0%} | {skill} | {s['rank_corr']:.2f} |")
+            lm = live_measures(f)
+            ws, ps = (f"{lm[0]:.2f}", f"{lm[1]:.2f}") if lm else ("–", "–")
+            L.append(f"{head} {s['winner']} | {s['p_winner']:.0%} | {ws} | {ps} | {skill} | {s['rank_corr']:.2f} |")
         so_far = []
         for m in MODEL_NAME:
             scored = [f for mm, f in rows if mm == m and f.get("score")]
@@ -356,11 +372,18 @@ def write_live_record() -> bool:
                 continue
             tot = " / ".join(f"{1 - np.mean([x['brier_model'] for x in sk[m][o]]) / np.mean([x['brier_grid'] for x in sk[m][o]]):+.0%}"
                              for o in sk[m])
+            lm = [x for x in (live_measures(f) for f in scored) if x]
+            meas = (f" Winner score {sum(x[0] for x in lm):.2f}, position score {sum(x[1] for x in lm):.2f} (summed; lower = better)."
+                    if lm else "")
             so_far.append(f"- **{MODEL_NAME[m]}:** {len(scored)} race(s) scored; favourite won "
-                          f"{sum(f['score']['favourite_won'] for f in scored)} of {len(scored)}; win / podium / points vs grid baseline: {tot}.")
+                          f"{sum(f['score']['favourite_won'] for f in scored)} of {len(scored)}; win / podium / points vs grid baseline: {tot}.{meas}")
         if so_far:
             L += ["", "**So far** (positive = better than the grid baseline):", "", *so_far, "",
-                  "A handful of races says little either way; read this together with the backtest below."]
+                  "**The test, fixed in advance** (ML4 in docs/assumptions.md): the blend counts as better than the simulator "
+                  "only if it has the lower winner score *and* the lower position score over the live races, with a paired "
+                  "race resample above 95%, judged after at least 10 races. Until then this is information, not a verdict. "
+                  "Winner score = −log of the chance given to the winner; position score = average −log of the chance "
+                  "given to the place each driver finished (lower = better)."]
         L += [""]
     out = ROOT / "docs" / "live_record.md"
     text = "\n".join(L) + "\n"

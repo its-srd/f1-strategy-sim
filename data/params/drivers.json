@@ -4,19 +4,19 @@
   "code": "SIR",
   "last_team": "williams",
   "last_season": 2018,
-  "skill_pct": 0.130057,
-  "sd_pct": 0.288827,
+  "skill_pct": 0.129779,
+  "sd_pct": 0.291979,
   "years_since_last": 8,
   "career_dry_races_fitted": 17,
   "first_season": 2018,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2018": {
-    "skill_pct": 0.130057,
-    "sd": 0.127892,
+    "skill_pct": 0.129779,
+    "sd": 0.12931,
     "races": 17
    }
   }
@@ -26,19 +26,19 @@
   "code": "ERI",
   "last_team": "sauber",
   "last_season": 2018,
-  "skill_pct": 0.142119,
-  "sd_pct": 0.288383,
+  "skill_pct": 0.141261,
+  "sd_pct": 0.291542,
   "years_since_last": 8,
   "career_dry_races_fitted": 19,
   "first_season": 2018,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2018": {
-    "skill_pct": 0.142119,
-    "sd": 0.126886,
+    "skill_pct": 0.141261,
+    "sd": 0.128319,
     "races": 19
    }
   }
@@ -48,19 +48,19 @@
   "code": "VAN",
   "last_team": "mclaren",
   "last_season": 2018,
-  "skill_pct": 0.179346,
-  "sd_pct": 0.293466,
+  "skill_pct": 0.177853,
+  "sd_pct": 0.296766,
   "years_since_last": 8,
   "career_dry_races_fitted": 19,
   "first_season": 2018,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2018": {
-    "skill_pct": 0.179346,
-    "sd": 0.13805,
+    "skill_pct": 0.177853,
+    "sd": 0.139783,
     "races": 19
    }
   }
@@ -70,19 +70,19 @@
   "code": "HAR",
   "last_team": "toro_rosso",
   "last_season": 2018,
-  "skill_pct": 0.167363,
-  "sd_pct": 0.28924,
+  "skill_pct": 0.167355,
+  "sd_pct": 0.292375,
   "years_since_last": 8,
   "career_dry_races_fitted": 16,
   "first_season": 2018,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2018": {
-    "skill_pct": 0.167363,
-    "sd": 0.128821,
+    "skill_pct": 0.167355,
+    "sd": 0.130203,
     "races": 16
    }
   }
@@ -92,19 +92,19 @@
   "code": "FIT",
   "last_team": "haas",
   "last_season": 2020,
-  "skill_pct": 0.121451,
-  "sd_pct": 0.286384,
+  "skill_pct": 0.123708,
+  "sd_pct": 0.289755,
   "years_since_last": 6,
   "career_dry_races_fitted": 2,
   "first_season": 2020,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2020": {
-    "skill_pct": 0.121451,
-    "sd": 0.178094,
+    "skill_pct": 0.123708,
+    "sd": 0.180444,
     "races": 2
    }
   }
@@ -114,24 +114,24 @@
   "code": "KVY",
   "last_team": "alphatauri",
   "last_season": 2020,
-  "skill_pct": 0.008243,
-  "sd_pct": 0.250552,
+  "skill_pct": 0.005562,
+  "sd_pct": 0.25317,
   "years_since_last": 6,
   "career_dry_races_fitted": 35,
   "first_season": 2019,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2019": {
-    "skill_pct": -0.069049,
-    "sd": 0.098531,
+    "skill_pct": -0.07222,
+    "sd": 0.099443,
     "races": 20
    },
    "2020": {
-    "skill_pct": 0.008243,
-    "sd": 0.111703,
+    "skill_pct": 0.005562,
+    "sd": 0.112681,
     "races": 15
    }
   }
@@ -141,19 +141,19 @@
   "code": "AIT",
   "last_team": "williams",
   "last_season": 2020,
-  "skill_pct": 0.081373,
-  "sd_pct": 0.293096,
+  "skill_pct": 0.083294,
+  "sd_pct": 0.296689,
   "years_since_last": 6,
   "career_dry_races_fitted": 1,
   "first_season": 2020,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2020": {
-    "skill_pct": 0.081373,
-    "sd": 0.188698,
+    "skill_pct": 0.083294,
+    "sd": 0.191381,
     "races": 1
    }
   }
@@ -163,29 +163,29 @@
   "code": "GRO",
   "last_team": "haas",
   "last_season": 2020,
-  "skill_pct": -0.029732,
-  "sd_pct": 0.265866,
+  "skill_pct": -0.030447,
+  "sd_pct": 0.268755,
   "years_since_last": 6,
   "career_dry_races_fitted": 49,
   "first_season": 2018,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2018": {
-    "skill_pct": -0.029192,
-    "sd": 0.127132,
+    "skill_pct": -0.029879,
+    "sd": 0.128819,
     "races": 18
    },
    "2019": {
-    "skill_pct": -0.036401,
-    "sd": 0.131453,
+    "skill_pct": -0.037162,
+    "sd": 0.133042,
     "races": 19
    },
    "2020": {
-    "skill_pct": -0.029732,
-    "sd": 0.14278,
+    "skill_pct": -0.030447,
+    "sd": 0.144331,
     "races": 12
    }
   }
@@ -195,29 +195,29 @@
   "code": "GIO",
   "last_team": "alfa",
   "last_season": 2021,
-  "skill_pct": 0.016524,
-  "sd_pct": 0.251844,
+  "skill_pct": 0.015621,
+  "sd_pct": 0.254542,
   "years_since_last": 5,
   "career_dry_races_fitted": 51,
   "first_season": 2019,
   "car_corr_2026": {},
-  "wet_extra_pct": 0.157235,
-  "wet_extra_sd": 0.482273,
+  "wet_extra_pct": 0.155854,
+  "wet_extra_sd": 0.48159,
   "wet_races": 1,
   "history": {
    "2019": {
-    "skill_pct": 0.074745,
-    "sd": 0.127708,
+    "skill_pct": 0.074205,
+    "sd": 0.12921,
     "races": 20
    },
    "2020": {
-    "skill_pct": 0.01948,
-    "sd": 0.137617,
+    "skill_pct": 0.018349,
+    "sd": 0.139143,
     "races": 14
    },
    "2021": {
-    "skill_pct": 0.016524,
-    "sd": 0.146663,
+    "skill_pct": 0.015621,
+    "sd": 0.148189,
     "races": 17
    }
   }
@@ -227,24 +227,24 @@
   "code": "KUB",
   "last_team": "alfa",
   "last_season": 2021,
-  "skill_pct": 0.531977,
-  "sd_pct": 0.258999,
+  "skill_pct": 0.534653,
+  "sd_pct": 0.261688,
   "years_since_last": 5,
   "career_dry_races_fitted": 22,
   "first_season": 2019,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2019": {
-    "skill_pct": 0.493234,
-    "sd": 0.11928,
+    "skill_pct": 0.495949,
+    "sd": 0.120574,
     "races": 20
    },
    "2021": {
-    "skill_pct": 0.531977,
-    "sd": 0.158635,
+    "skill_pct": 0.534653,
+    "sd": 0.160153,
     "races": 2
    }
   }
@@ -254,19 +254,19 @@
   "code": "MAZ",
   "last_team": "haas",
   "last_season": 2021,
-  "skill_pct": 0.342751,
-  "sd_pct": 0.247726,
+  "skill_pct": 0.345323,
+  "sd_pct": 0.250509,
   "years_since_last": 5,
   "career_dry_races_fitted": 15,
   "first_season": 2021,
   "car_corr_2026": {},
-  "wet_extra_pct": 0.349629,
-  "wet_extra_sd": 0.601969,
+  "wet_extra_pct": 0.348154,
+  "wet_extra_sd": 0.601169,
   "wet_races": 1,
   "history": {
    "2021": {
-    "skill_pct": 0.342751,
-    "sd": 0.139474,
+    "skill_pct": 0.345323,
+    "sd": 0.14115,
     "races": 15
    }
   }
@@ -276,34 +276,34 @@
   "code": "RAI",
   "last_team": "alfa",
   "last_season": 2021,
-  "skill_pct": -0.121828,
-  "sd_pct": 0.254259,
+  "skill_pct": -0.122885,
+  "sd_pct": 0.256988,
   "years_since_last": 5,
   "career_dry_races_fitted": 66,
   "first_season": 2018,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.157235,
-  "wet_extra_sd": 0.482273,
+  "wet_extra_pct": -0.155854,
+  "wet_extra_sd": 0.48159,
   "wet_races": 1,
   "history": {
    "2018": {
-    "skill_pct": -0.112516,
-    "sd": 0.110034,
+    "skill_pct": -0.114378,
+    "sd": 0.111304,
     "races": 17
    },
    "2019": {
-    "skill_pct": -0.143364,
-    "sd": 0.122228,
+    "skill_pct": -0.144872,
+    "sd": 0.123646,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.105998,
-    "sd": 0.137259,
+    "skill_pct": -0.106861,
+    "sd": 0.138779,
     "races": 15
    },
    "2021": {
-    "skill_pct": -0.121828,
-    "sd": 0.150772,
+    "skill_pct": -0.122885,
+    "sd": 0.152353,
     "races": 14
    }
   }
@@ -313,39 +313,39 @@
   "code": "VET",
   "last_team": "aston_martin",
   "last_season": 2022,
-  "skill_pct": -0.085715,
-  "sd_pct": 0.217291,
+  "skill_pct": -0.089082,
+  "sd_pct": 0.219487,
   "years_since_last": 4,
   "career_dry_races_fitted": 86,
   "first_season": 2018,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.828525,
-  "wet_extra_sd": 0.211031,
+  "wet_extra_pct": -0.818534,
+  "wet_extra_sd": 0.210867,
   "wet_races": 5,
   "history": {
    "2018": {
-    "skill_pct": -0.136835,
-    "sd": 0.102426,
+    "skill_pct": -0.13944,
+    "sd": 0.103635,
     "races": 20
    },
    "2019": {
-    "skill_pct": -0.150141,
-    "sd": 0.098126,
+    "skill_pct": -0.153276,
+    "sd": 0.099147,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.057983,
-    "sd": 0.100459,
+    "skill_pct": -0.060422,
+    "sd": 0.101398,
     "races": 13
    },
    "2021": {
-    "skill_pct": -0.074978,
-    "sd": 0.104428,
+    "skill_pct": -0.077929,
+    "sd": 0.10532,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.085715,
-    "sd": 0.116974,
+    "skill_pct": -0.089082,
+    "sd": 0.117937,
     "races": 16
    }
   }
@@ -355,24 +355,24 @@
   "code": "MSC",
   "last_team": "haas",
   "last_season": 2022,
-  "skill_pct": -0.094538,
-  "sd_pct": 0.222033,
+  "skill_pct": -0.094508,
+  "sd_pct": 0.224429,
   "years_since_last": 4,
   "career_dry_races_fitted": 33,
   "first_season": 2021,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.372813,
-  "wet_extra_sd": 0.233182,
+  "wet_extra_pct": -0.371349,
+  "wet_extra_sd": 0.233018,
   "wet_races": 5,
   "history": {
    "2021": {
-    "skill_pct": -0.131409,
-    "sd": 0.123432,
+    "skill_pct": -0.131311,
+    "sd": 0.124993,
     "races": 16
    },
    "2022": {
-    "skill_pct": -0.094538,
-    "sd": 0.125565,
+    "skill_pct": -0.094508,
+    "sd": 0.126897,
     "races": 17
    }
   }
@@ -382,29 +382,29 @@
   "code": "LAT",
   "last_team": "williams",
   "last_season": 2022,
-  "skill_pct": 0.253813,
-  "sd_pct": 0.212638,
+  "skill_pct": 0.253403,
+  "sd_pct": 0.214815,
   "years_since_last": 4,
   "career_dry_races_fitted": 49,
   "first_season": 2020,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.504078,
-  "wet_extra_sd": 0.285564,
+  "wet_extra_pct": -0.503629,
+  "wet_extra_sd": 0.285296,
   "wet_races": 2,
   "history": {
    "2020": {
-    "skill_pct": 0.109128,
-    "sd": 0.105045,
+    "skill_pct": 0.108822,
+    "sd": 0.106149,
     "races": 14
    },
    "2021": {
-    "skill_pct": 0.152268,
-    "sd": 0.102357,
+    "skill_pct": 0.151652,
+    "sd": 0.103322,
     "races": 17
    },
    "2022": {
-    "skill_pct": 0.253813,
-    "sd": 0.108086,
+    "skill_pct": 0.253403,
+    "sd": 0.108995,
     "races": 18
    }
   }
@@ -414,24 +414,24 @@
   "code": "DEV",
   "last_team": "alphatauri",
   "last_season": 2023,
-  "skill_pct": 0.27253,
-  "sd_pct": 0.206081,
+  "skill_pct": 0.271199,
+  "sd_pct": 0.208079,
   "years_since_last": 3,
   "career_dry_races_fitted": 10,
   "first_season": 2022,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.794647,
-  "wet_extra_sd": 0.435591,
+  "wet_extra_pct": -0.792225,
+  "wet_extra_sd": 0.435266,
   "wet_races": 1,
   "history": {
    "2022": {
-    "skill_pct": 0.22787,
-    "sd": 0.134829,
+    "skill_pct": 0.227184,
+    "sd": 0.136195,
     "races": 1
    },
    "2023": {
-    "skill_pct": 0.27253,
-    "sd": 0.131606,
+    "skill_pct": 0.271199,
+    "sd": 0.132657,
     "races": 9
    }
   }
@@ -441,49 +441,49 @@
   "code": "RIC",
   "last_team": "rb",
   "last_season": 2024,
-  "skill_pct": -0.009969,
-  "sd_pct": 0.172426,
+  "skill_pct": -0.013575,
+  "sd_pct": 0.174084,
   "years_since_last": 2,
   "career_dry_races_fitted": 110,
   "first_season": 2018,
   "car_corr_2026": {},
-  "wet_extra_pct": 0.260802,
-  "wet_extra_sd": 0.185315,
+  "wet_extra_pct": 0.265866,
+  "wet_extra_sd": 0.185137,
   "wet_races": 7,
   "history": {
    "2018": {
-    "skill_pct": -0.200091,
-    "sd": 0.094528,
+    "skill_pct": -0.20435,
+    "sd": 0.095523,
     "races": 19
    },
    "2019": {
-    "skill_pct": -0.187666,
-    "sd": 0.09024,
+    "skill_pct": -0.191859,
+    "sd": 0.091105,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.159902,
-    "sd": 0.091604,
+    "skill_pct": -0.164631,
+    "sd": 0.092449,
     "races": 15
    },
    "2021": {
-    "skill_pct": -0.053834,
-    "sd": 0.096581,
+    "skill_pct": -0.057613,
+    "sd": 0.097493,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.012911,
-    "sd": 0.100763,
+    "skill_pct": -0.016555,
+    "sd": 0.101697,
     "races": 17
    },
    "2023": {
-    "skill_pct": -0.02341,
-    "sd": 0.106525,
+    "skill_pct": -0.027342,
+    "sd": 0.107414,
     "races": 7
    },
    "2024": {
-    "skill_pct": -0.009969,
-    "sd": 0.113861,
+    "skill_pct": -0.013575,
+    "sd": 0.114771,
     "races": 15
    }
   }
@@ -493,24 +493,24 @@
   "code": "SAR",
   "last_team": "williams",
   "last_season": 2024,
-  "skill_pct": 0.147284,
-  "sd_pct": 0.180438,
+  "skill_pct": 0.14506,
+  "sd_pct": 0.182207,
   "years_since_last": 2,
   "career_dry_races_fitted": 32,
   "first_season": 2023,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.27086,
-  "wet_extra_sd": 0.293799,
+  "wet_extra_pct": -0.269771,
+  "wet_extra_sd": 0.293533,
   "wet_races": 3,
   "history": {
    "2023": {
-    "skill_pct": 0.095609,
-    "sd": 0.114842,
+    "skill_pct": 0.093213,
+    "sd": 0.115957,
     "races": 20
    },
    "2024": {
-    "skill_pct": 0.147284,
-    "sd": 0.125665,
+    "skill_pct": 0.14506,
+    "sd": 0.126755,
     "races": 12
    }
   }
@@ -520,29 +520,29 @@
   "code": "ZHO",
   "last_team": "sauber",
   "last_season": 2024,
-  "skill_pct": 0.274353,
-  "sd_pct": 0.192933,
+  "skill_pct": 0.274124,
+  "sd_pct": 0.194894,
   "years_since_last": 2,
   "career_dry_races_fitted": 56,
   "first_season": 2022,
   "car_corr_2026": {},
-  "wet_extra_pct": 1.129787,
-  "wet_extra_sd": 0.374788,
+  "wet_extra_pct": 1.126752,
+  "wet_extra_sd": 0.37439,
   "wet_races": 9,
   "history": {
    "2022": {
-    "skill_pct": 0.269895,
-    "sd": 0.127305,
+    "skill_pct": 0.270777,
+    "sd": 0.128715,
     "races": 16
    },
    "2023": {
-    "skill_pct": 0.227722,
-    "sd": 0.133316,
+    "skill_pct": 0.227365,
+    "sd": 0.134683,
     "races": 20
    },
    "2024": {
-    "skill_pct": 0.274353,
-    "sd": 0.143028,
+    "skill_pct": 0.274124,
+    "sd": 0.144398,
     "races": 20
    }
   }
@@ -552,44 +552,44 @@
   "code": "MAG",
   "last_team": "haas",
   "last_season": 2024,
-  "skill_pct": -0.005967,
-  "sd_pct": 0.182656,
+  "skill_pct": -0.007106,
+  "sd_pct": 0.184519,
   "years_since_last": 2,
   "career_dry_races_fitted": 105,
   "first_season": 2018,
   "car_corr_2026": {},
-  "wet_extra_pct": -0.094069,
-  "wet_extra_sd": 0.204154,
+  "wet_extra_pct": -0.094455,
+  "wet_extra_sd": 0.203978,
   "wet_races": 8,
   "history": {
    "2018": {
-    "skill_pct": -0.046109,
-    "sd": 0.125516,
+    "skill_pct": -0.04682,
+    "sd": 0.127226,
     "races": 18
    },
    "2019": {
-    "skill_pct": -0.053433,
-    "sd": 0.126219,
+    "skill_pct": -0.054158,
+    "sd": 0.127841,
     "races": 19
    },
    "2020": {
-    "skill_pct": -0.075938,
-    "sd": 0.123637,
+    "skill_pct": -0.076826,
+    "sd": 0.125114,
     "races": 13
    },
    "2022": {
-    "skill_pct": -0.064999,
-    "sd": 0.11529,
+    "skill_pct": -0.065936,
+    "sd": 0.11652,
     "races": 17
    },
    "2023": {
-    "skill_pct": -0.023491,
-    "sd": 0.1176,
+    "skill_pct": -0.02454,
+    "sd": 0.118745,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.005967,
-    "sd": 0.12883,
+    "skill_pct": -0.007106,
+    "sd": 0.130056,
     "races": 19
    }
   }
@@ -599,24 +599,24 @@
   "code": "DOO",
   "last_team": "alpine",
   "last_season": 2025,
-  "skill_pct": 0.132817,
-  "sd_pct": 0.188196,
+  "skill_pct": 0.128478,
+  "sd_pct": 0.190049,
   "years_since_last": 1,
   "career_dry_races_fitted": 5,
   "first_season": 2024,
   "car_corr_2026": {},
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2024": {
-    "skill_pct": 0.134057,
-    "sd": 0.157153,
+    "skill_pct": 0.130613,
+    "sd": 0.15889,
     "races": 1
    },
    "2025": {
-    "skill_pct": 0.132817,
-    "sd": 0.164422,
+    "skill_pct": 0.128478,
+    "sd": 0.165989,
     "races": 4
    }
   }
@@ -626,79 +626,80 @@
   "code": "SAI",
   "last_team": "williams",
   "last_season": 2026,
-  "skill_pct": -0.229997,
-  "sd_pct": 0.136216,
+  "skill_pct": -0.238072,
+  "sd_pct": 0.137215,
   "years_since_last": 0,
-  "career_dry_races_fitted": 160,
+  "career_dry_races_fitted": 161,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.498552,
-   "shanghai": -0.449275,
-   "suzuka": -0.530302,
-   "miami": -0.526963,
-   "monaco": -0.49184,
-   "catalunya": -0.51655,
-   "red_bull_ring": -0.512809,
-   "silverstone": -0.489922,
-   "spa": -0.510548,
-   "hungaroring": -0.481699,
-   "zandvoort": -0.476017,
-   "monza": -0.516524,
-   "madring": -0.495698,
-   "baku": -0.520122,
-   "marina_bay": -0.522965,
-   "americas": -0.497982,
-   "rodriguez": -0.504438,
-   "vegas": -0.431608
+   "albert_park": -0.502769,
+   "shanghai": -0.451249,
+   "suzuka": -0.534558,
+   "miami": -0.531268,
+   "monaco": -0.495833,
+   "catalunya": -0.520752,
+   "red_bull_ring": -0.517122,
+   "silverstone": -0.493612,
+   "spa": -0.51491,
+   "hungaroring": -0.485929,
+   "zandvoort": -0.479716,
+   "monza": -0.520928,
+   "madring": -0.500344,
+   "baku": -0.524488,
+   "marina_bay": -0.527195,
+   "americas": -0.502561,
+   "rodriguez": -0.508547,
+   "vegas": -0.433602,
+   "losail": -0.496103
   },
-  "wet_extra_pct": -0.114237,
-  "wet_extra_sd": 0.233219,
+  "wet_extra_pct": -0.109565,
+  "wet_extra_sd": 0.232915,
   "wet_races": 11,
   "history": {
    "2018": {
-    "skill_pct": -0.080064,
-    "sd": 0.099948,
+    "skill_pct": -0.082674,
+    "sd": 0.101045,
     "races": 20
    },
    "2019": {
-    "skill_pct": -0.167877,
-    "sd": 0.09837,
+    "skill_pct": -0.171406,
+    "sd": 0.099413,
     "races": 19
    },
    "2020": {
-    "skill_pct": -0.199558,
-    "sd": 0.100022,
+    "skill_pct": -0.203663,
+    "sd": 0.100999,
     "races": 12
    },
    "2021": {
-    "skill_pct": -0.19492,
-    "sd": 0.102382,
+    "skill_pct": -0.199341,
+    "sd": 0.103331,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.180904,
-    "sd": 0.108001,
+    "skill_pct": -0.185501,
+    "sd": 0.109009,
     "races": 16
    },
    "2023": {
-    "skill_pct": -0.18723,
-    "sd": 0.110602,
+    "skill_pct": -0.192112,
+    "sd": 0.111611,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.221066,
-    "sd": 0.110136,
+    "skill_pct": -0.22659,
+    "sd": 0.111085,
     "races": 20
    },
    "2025": {
-    "skill_pct": -0.205793,
-    "sd": 0.118719,
+    "skill_pct": -0.211267,
+    "sd": 0.119753,
     "races": 19
    },
    "2026": {
-    "skill_pct": -0.229997,
-    "sd": 0.136216,
-    "races": 18
+    "skill_pct": -0.238072,
+    "sd": 0.137215,
+    "races": 19
    }
   }
  },
@@ -707,71 +708,71 @@
   "code": "OCO",
   "last_team": "haas",
   "last_season": 2026,
-  "skill_pct": -0.103127,
-  "sd_pct": 0.133373,
+  "skill_pct": -0.142159,
+  "sd_pct": 0.13239,
   "years_since_last": 0,
   "career_dry_races_fitted": 136,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.509986,
-   "shanghai": -0.469765,
-   "suzuka": -0.512988,
-   "miami": -0.513906,
-   "monaco": -0.428464,
-   "catalunya": -0.478054,
-   "red_bull_ring": -0.504378,
-   "silverstone": -0.509467,
-   "spa": -0.509429,
-   "hungaroring": -0.460651,
-   "zandvoort": -0.341154,
-   "monza": -0.486301,
-   "madring": -0.492385,
-   "baku": -0.51646,
-   "marina_bay": -0.514066,
-   "americas": -0.508343
+   "albert_park": -0.503739,
+   "shanghai": -0.463176,
+   "suzuka": -0.506658,
+   "miami": -0.507608,
+   "monaco": -0.423541,
+   "catalunya": -0.471513,
+   "red_bull_ring": -0.498197,
+   "silverstone": -0.503269,
+   "spa": -0.503131,
+   "hungaroring": -0.454687,
+   "zandvoort": -0.338633,
+   "monza": -0.479896,
+   "madring": -0.486854,
+   "baku": -0.510162,
+   "marina_bay": -0.507797,
+   "americas": -0.502238
   },
-  "wet_extra_pct": 0.109129,
-  "wet_extra_sd": 0.160378,
+  "wet_extra_pct": 0.126834,
+  "wet_extra_sd": 0.160189,
   "wet_races": 11,
   "history": {
    "2018": {
-    "skill_pct": -0.024526,
-    "sd": 0.103696,
+    "skill_pct": -0.028032,
+    "sd": 0.104817,
     "races": 16
    },
    "2020": {
-    "skill_pct": 0.055417,
-    "sd": 0.096803,
+    "skill_pct": 0.050642,
+    "sd": 0.097644,
     "races": 14
    },
    "2021": {
-    "skill_pct": 0.017201,
-    "sd": 0.099571,
+    "skill_pct": 0.0103,
+    "sd": 0.100439,
     "races": 15
    },
    "2022": {
-    "skill_pct": -0.006507,
-    "sd": 0.098798,
+    "skill_pct": -0.015673,
+    "sd": 0.099573,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.033908,
-    "sd": 0.097641,
+    "skill_pct": -0.047288,
+    "sd": 0.09817,
     "races": 18
    },
    "2024": {
-    "skill_pct": -0.052112,
-    "sd": 0.102549,
+    "skill_pct": -0.071678,
+    "sd": 0.102732,
     "races": 18
    },
    "2025": {
-    "skill_pct": -0.049125,
-    "sd": 0.116022,
+    "skill_pct": -0.080372,
+    "sd": 0.115428,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.103127,
-    "sd": 0.133373,
+    "skill_pct": -0.142159,
+    "sd": 0.13239,
     "races": 16
    }
   }
@@ -781,72 +782,73 @@
   "code": "PER",
   "last_team": "cadillac",
   "last_season": 2026,
-  "skill_pct": -0.392144,
-  "sd_pct": 0.143183,
+  "skill_pct": -0.390008,
+  "sd_pct": 0.144334,
   "years_since_last": 0,
-  "career_dry_races_fitted": 142,
+  "career_dry_races_fitted": 143,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.419079,
-   "shanghai": -0.547797,
-   "suzuka": -0.532203,
-   "miami": -0.488605,
-   "monaco": -0.516726,
-   "catalunya": -0.537457,
-   "silverstone": -0.515965,
-   "hungaroring": -0.541427,
-   "zandvoort": -0.482082,
-   "monza": -0.489904,
-   "madring": -0.474028,
-   "baku": -0.537174,
-   "marina_bay": -0.527598,
-   "americas": -0.534341,
-   "rodriguez": -0.524047,
-   "vegas": -0.543641
+   "albert_park": -0.4244,
+   "shanghai": -0.55249,
+   "suzuka": -0.536544,
+   "miami": -0.492712,
+   "monaco": -0.521346,
+   "catalunya": -0.542169,
+   "silverstone": -0.520988,
+   "hungaroring": -0.546093,
+   "zandvoort": -0.487007,
+   "monza": -0.494751,
+   "madring": -0.478586,
+   "baku": -0.541916,
+   "marina_bay": -0.532427,
+   "americas": -0.539164,
+   "rodriguez": -0.528596,
+   "vegas": -0.548319,
+   "losail": -0.467717
   },
-  "wet_extra_pct": 0.1987,
-  "wet_extra_sd": 0.206489,
+  "wet_extra_pct": 0.200654,
+  "wet_extra_sd": 0.206324,
   "wet_races": 10,
   "history": {
    "2018": {
-    "skill_pct": -0.145503,
-    "sd": 0.1,
+    "skill_pct": -0.147862,
+    "sd": 0.101116,
     "races": 20
    },
    "2019": {
-    "skill_pct": -0.217669,
-    "sd": 0.095828,
+    "skill_pct": -0.220076,
+    "sd": 0.096797,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.279425,
-    "sd": 0.097413,
+    "skill_pct": -0.282083,
+    "sd": 0.098307,
     "races": 13
    },
    "2021": {
-    "skill_pct": -0.30141,
-    "sd": 0.100575,
+    "skill_pct": -0.303612,
+    "sd": 0.101475,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.339204,
-    "sd": 0.107236,
+    "skill_pct": -0.340956,
+    "sd": 0.108213,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.3585,
-    "sd": 0.111075,
+    "skill_pct": -0.35959,
+    "sd": 0.112058,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.354669,
-    "sd": 0.114635,
+    "skill_pct": -0.35475,
+    "sd": 0.115572,
     "races": 19
    },
    "2026": {
-    "skill_pct": -0.392144,
-    "sd": 0.143183,
-    "races": 16
+    "skill_pct": -0.390008,
+    "sd": 0.144334,
+    "races": 17
    }
   }
  },
@@ -855,67 +857,68 @@
   "code": "ALB",
   "last_team": "williams",
   "last_season": 2026,
-  "skill_pct": -0.177019,
-  "sd_pct": 0.135844,
+  "skill_pct": -0.177759,
+  "sd_pct": 0.136868,
   "years_since_last": 0,
-  "career_dry_races_fitted": 125,
+  "career_dry_races_fitted": 126,
   "first_season": 2019,
   "car_corr_2026": {
-   "albert_park": -0.496093,
-   "suzuka": -0.52939,
-   "miami": -0.528152,
-   "monaco": -0.480128,
-   "catalunya": -0.513122,
-   "red_bull_ring": -0.514231,
-   "silverstone": -0.465597,
-   "spa": -0.514147,
-   "hungaroring": -0.48072,
-   "zandvoort": -0.453036,
-   "monza": -0.521944,
-   "madring": -0.51223,
-   "baku": -0.523896,
-   "marina_bay": -0.520796,
-   "americas": -0.511424,
-   "rodriguez": -0.49716
+   "albert_park": -0.500429,
+   "suzuka": -0.533697,
+   "miami": -0.532414,
+   "monaco": -0.484649,
+   "catalunya": -0.517489,
+   "red_bull_ring": -0.51849,
+   "silverstone": -0.470367,
+   "spa": -0.518357,
+   "hungaroring": -0.485002,
+   "zandvoort": -0.457746,
+   "monza": -0.526113,
+   "madring": -0.516145,
+   "baku": -0.528102,
+   "marina_bay": -0.525135,
+   "americas": -0.51541,
+   "rodriguez": -0.501605,
+   "losail": -0.486713
   },
-  "wet_extra_pct": -0.251819,
-  "wet_extra_sd": 0.237957,
+  "wet_extra_pct": -0.252215,
+  "wet_extra_sd": 0.237656,
   "wet_races": 8,
   "history": {
    "2019": {
-    "skill_pct": -0.051296,
-    "sd": 0.094141,
+    "skill_pct": -0.054092,
+    "sd": 0.095058,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.021208,
-    "sd": 0.097322,
+    "skill_pct": -0.023124,
+    "sd": 0.098225,
     "races": 15
    },
    "2022": {
-    "skill_pct": -0.185697,
-    "sd": 0.100855,
+    "skill_pct": -0.188171,
+    "sd": 0.101804,
     "races": 16
    },
    "2023": {
-    "skill_pct": -0.170287,
-    "sd": 0.104527,
+    "skill_pct": -0.172896,
+    "sd": 0.105567,
     "races": 18
    },
    "2024": {
-    "skill_pct": -0.189682,
-    "sd": 0.105798,
+    "skill_pct": -0.193291,
+    "sd": 0.106777,
     "races": 19
    },
    "2025": {
-    "skill_pct": -0.202783,
-    "sd": 0.117584,
+    "skill_pct": -0.206272,
+    "sd": 0.118643,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.177019,
-    "sd": 0.135844,
-    "races": 16
+    "skill_pct": -0.177759,
+    "sd": 0.136868,
+    "races": 17
    }
   }
  },
@@ -924,52 +927,53 @@
   "code": "PIA",
   "last_team": "mclaren",
   "last_season": 2026,
-  "skill_pct": -0.052899,
-  "sd_pct": 0.170509,
+  "skill_pct": -0.063708,
+  "sd_pct": 0.172112,
   "years_since_last": 0,
-  "career_dry_races_fitted": 76,
+  "career_dry_races_fitted": 77,
   "first_season": 2023,
   "car_corr_2026": {
-   "suzuka": -0.629622,
-   "miami": -0.616349,
-   "monaco": -0.542649,
-   "catalunya": -0.630666,
-   "red_bull_ring": -0.589617,
-   "silverstone": -0.621917,
-   "spa": -0.622931,
-   "hungaroring": -0.598682,
-   "zandvoort": -0.60662,
-   "monza": -0.624407,
-   "madring": -0.619257,
-   "baku": -0.583767,
-   "marina_bay": -0.624129,
-   "americas": -0.615768,
-   "rodriguez": -0.603497,
-   "vegas": -0.620402
+   "suzuka": -0.634187,
+   "miami": -0.621107,
+   "monaco": -0.547785,
+   "catalunya": -0.635236,
+   "red_bull_ring": -0.594277,
+   "silverstone": -0.626628,
+   "spa": -0.627563,
+   "hungaroring": -0.603513,
+   "zandvoort": -0.61149,
+   "monza": -0.629022,
+   "madring": -0.623712,
+   "baku": -0.588959,
+   "marina_bay": -0.628799,
+   "americas": -0.620388,
+   "rodriguez": -0.608428,
+   "vegas": -0.625054,
+   "losail": -0.633807
   },
-  "wet_extra_pct": -0.083443,
-  "wet_extra_sd": 0.208882,
+  "wet_extra_pct": -0.075558,
+  "wet_extra_sd": 0.208713,
   "wet_races": 9,
   "history": {
    "2023": {
-    "skill_pct": -0.016619,
-    "sd": 0.131645,
+    "skill_pct": -0.019886,
+    "sd": 0.133157,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.066449,
-    "sd": 0.142899,
+    "skill_pct": -0.07059,
+    "sd": 0.144494,
     "races": 21
    },
    "2025": {
-    "skill_pct": -0.116822,
-    "sd": 0.156336,
+    "skill_pct": -0.122962,
+    "sd": 0.15804,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.052899,
-    "sd": 0.170509,
-    "races": 16
+    "skill_pct": -0.063708,
+    "sd": 0.172112,
+    "races": 17
    }
   }
  },
@@ -978,21 +982,21 @@
   "code": "HIR",
   "last_team": "haas",
   "last_season": 2026,
-  "skill_pct": 0.099215,
-  "sd_pct": 0.189757,
+  "skill_pct": 0.090774,
+  "sd_pct": 0.192364,
   "years_since_last": 0,
   "career_dry_races_fitted": 1,
   "first_season": 2026,
   "car_corr_2026": {
-   "rodriguez": -0.43335
+   "rodriguez": -0.436922
   },
   "wet_extra_pct": 0.0,
-  "wet_extra_sd": 0.649797,
+  "wet_extra_sd": 0.648794,
   "wet_races": 0,
   "history": {
    "2026": {
-    "skill_pct": 0.099215,
-    "sd": 0.189757,
+    "skill_pct": 0.090774,
+    "sd": 0.192364,
     "races": 1
    }
   }
@@ -1002,68 +1006,69 @@
   "code": "ALO",
   "last_team": "aston_martin",
   "last_season": 2026,
-  "skill_pct": -0.178323,
-  "sd_pct": 0.162315,
+  "skill_pct": -0.196381,
+  "sd_pct": 0.163569,
   "years_since_last": 0,
-  "career_dry_races_fitted": 129,
+  "career_dry_races_fitted": 130,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.567332,
-   "shanghai": -0.601093,
-   "suzuka": -0.566415,
-   "miami": -0.575006,
-   "monaco": -0.454053,
-   "catalunya": -0.485544,
-   "red_bull_ring": -0.578114,
-   "silverstone": -0.607214,
-   "spa": -0.515972,
-   "hungaroring": -0.575249,
-   "zandvoort": -0.568034,
-   "monza": -0.574582,
-   "madring": -0.573857,
-   "baku": -0.604986,
-   "marina_bay": -0.607652,
-   "americas": -0.605268,
-   "vegas": -0.515341
+   "albert_park": -0.571653,
+   "shanghai": -0.605212,
+   "suzuka": -0.571175,
+   "miami": -0.579197,
+   "monaco": -0.457872,
+   "catalunya": -0.487825,
+   "red_bull_ring": -0.582509,
+   "silverstone": -0.611453,
+   "spa": -0.52114,
+   "hungaroring": -0.579777,
+   "zandvoort": -0.572141,
+   "monza": -0.579169,
+   "madring": -0.578307,
+   "baku": -0.609188,
+   "marina_bay": -0.611874,
+   "americas": -0.60946,
+   "vegas": -0.520667,
+   "losail": -0.60347
   },
-  "wet_extra_pct": -0.586664,
-  "wet_extra_sd": 0.18305,
+  "wet_extra_pct": -0.574416,
+  "wet_extra_sd": 0.182873,
   "wet_races": 11,
   "history": {
    "2018": {
-    "skill_pct": -0.154183,
-    "sd": 0.124332,
+    "skill_pct": -0.157547,
+    "sd": 0.126004,
     "races": 16
    },
    "2021": {
-    "skill_pct": -0.143323,
-    "sd": 0.107614,
+    "skill_pct": -0.149618,
+    "sd": 0.108535,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.154585,
-    "sd": 0.104853,
+    "skill_pct": -0.161733,
+    "sd": 0.105686,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.162401,
-    "sd": 0.115693,
+    "skill_pct": -0.168473,
+    "sd": 0.116681,
     "races": 20
    },
    "2024": {
-    "skill_pct": -0.147111,
-    "sd": 0.131859,
+    "skill_pct": -0.153254,
+    "sd": 0.13306,
     "races": 21
    },
    "2025": {
-    "skill_pct": -0.157748,
-    "sd": 0.147018,
+    "skill_pct": -0.166422,
+    "sd": 0.148373,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.178323,
-    "sd": 0.162315,
-    "races": 17
+    "skill_pct": -0.196381,
+    "sd": 0.163569,
+    "races": 18
    }
   }
  },
@@ -1072,22 +1077,23 @@
   "code": "CAM",
   "last_team": "haas",
   "last_season": 2026,
-  "skill_pct": 0.08141,
-  "sd_pct": 0.189472,
+  "skill_pct": 0.199574,
+  "sd_pct": 0.177308,
   "years_since_last": 0,
-  "career_dry_races_fitted": 1,
+  "career_dry_races_fitted": 2,
   "first_season": 2026,
   "car_corr_2026": {
-   "vegas": -0.443271
+   "vegas": -0.450268,
+   "losail": -0.457215
   },
-  "wet_extra_pct": 0.93491,
-  "wet_extra_sd": 0.328131,
+  "wet_extra_pct": 0.822636,
+  "wet_extra_sd": 0.327947,
   "wet_races": 1,
   "history": {
    "2026": {
-    "skill_pct": 0.08141,
-    "sd": 0.189472,
-    "races": 1
+    "skill_pct": 0.199574,
+    "sd": 0.177308,
+    "races": 2
    }
   }
  },
@@ -1096,48 +1102,48 @@
   "code": "TSU",
   "last_team": "rb",
   "last_season": 2026,
-  "skill_pct": 0.216083,
-  "sd_pct": 0.130729,
+  "skill_pct": 0.220635,
+  "sd_pct": 0.131941,
   "years_since_last": 0,
   "career_dry_races_fitted": 92,
   "first_season": 2021,
   "car_corr_2026": {
-   "zandvoort": -0.407919,
-   "monza": -0.403264,
-   "madring": -0.370156
+   "zandvoort": -0.41145,
+   "monza": -0.406832,
+   "madring": -0.373741
   },
-  "wet_extra_pct": 0.004921,
-  "wet_extra_sd": 0.160658,
+  "wet_extra_pct": 0.013243,
+  "wet_extra_sd": 0.160467,
   "wet_races": 12,
   "history": {
    "2021": {
-    "skill_pct": 0.156535,
-    "sd": 0.102204,
+    "skill_pct": 0.152421,
+    "sd": 0.10325,
     "races": 15
    },
    "2022": {
-    "skill_pct": 0.112567,
-    "sd": 0.095539,
+    "skill_pct": 0.107128,
+    "sd": 0.096426,
     "races": 17
    },
    "2023": {
-    "skill_pct": 0.109803,
-    "sd": 0.093716,
+    "skill_pct": 0.105362,
+    "sd": 0.094589,
     "races": 18
    },
    "2024": {
-    "skill_pct": 0.157728,
-    "sd": 0.097445,
+    "skill_pct": 0.15422,
+    "sd": 0.098365,
     "races": 19
    },
    "2025": {
-    "skill_pct": 0.205445,
-    "sd": 0.10577,
+    "skill_pct": 0.205553,
+    "sd": 0.106724,
     "races": 20
    },
    "2026": {
-    "skill_pct": 0.216083,
-    "sd": 0.130729,
+    "skill_pct": 0.220635,
+    "sd": 0.131941,
     "races": 3
    }
   }
@@ -1147,73 +1153,74 @@
   "code": "NOR",
   "last_team": "mclaren",
   "last_season": 2026,
-  "skill_pct": -0.35202,
-  "sd_pct": 0.17034,
+  "skill_pct": -0.348823,
+  "sd_pct": 0.171952,
   "years_since_last": 0,
-  "career_dry_races_fitted": 148,
+  "career_dry_races_fitted": 149,
   "first_season": 2019,
   "car_corr_2026": {
-   "albert_park": -0.458137,
-   "suzuka": -0.628873,
-   "miami": -0.621034,
-   "monaco": -0.556834,
-   "catalunya": -0.630298,
-   "red_bull_ring": -0.587558,
-   "silverstone": -0.625578,
-   "spa": -0.623702,
-   "hungaroring": -0.603984,
-   "zandvoort": -0.614334,
-   "monza": -0.624712,
-   "madring": -0.612754,
-   "baku": -0.60188,
-   "marina_bay": -0.62652,
-   "americas": -0.615017,
-   "rodriguez": -0.613199,
-   "vegas": -0.621566
+   "albert_park": -0.46111,
+   "suzuka": -0.633483,
+   "miami": -0.625534,
+   "monaco": -0.561213,
+   "catalunya": -0.634891,
+   "red_bull_ring": -0.592332,
+   "silverstone": -0.630087,
+   "spa": -0.628294,
+   "hungaroring": -0.608525,
+   "zandvoort": -0.618779,
+   "monza": -0.629312,
+   "madring": -0.617573,
+   "baku": -0.606084,
+   "marina_bay": -0.631059,
+   "americas": -0.619681,
+   "rodriguez": -0.617595,
+   "vegas": -0.626156,
+   "losail": -0.633516
   },
-  "wet_extra_pct": 0.003325,
-  "wet_extra_sd": 0.201566,
+  "wet_extra_pct": 0.005925,
+  "wet_extra_sd": 0.201393,
   "wet_races": 14,
   "history": {
    "2019": {
-    "skill_pct": -0.129636,
-    "sd": 0.102361,
+    "skill_pct": -0.132468,
+    "sd": 0.103468,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.210189,
-    "sd": 0.100445,
+    "skill_pct": -0.213585,
+    "sd": 0.101435,
     "races": 15
    },
    "2021": {
-    "skill_pct": -0.327148,
-    "sd": 0.099667,
+    "skill_pct": -0.331375,
+    "sd": 0.100599,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.378825,
-    "sd": 0.105625,
+    "skill_pct": -0.383071,
+    "sd": 0.106635,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.379817,
-    "sd": 0.123902,
+    "skill_pct": -0.38368,
+    "sd": 0.125273,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.33408,
-    "sd": 0.141102,
+    "skill_pct": -0.33725,
+    "sd": 0.142685,
     "races": 21
    },
    "2025": {
-    "skill_pct": -0.286601,
-    "sd": 0.155876,
+    "skill_pct": -0.287936,
+    "sd": 0.157584,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.35202,
-    "sd": 0.17034,
-    "races": 17
+    "skill_pct": -0.348823,
+    "sd": 0.171952,
+    "races": 18
    }
   }
  },
@@ -1222,44 +1229,45 @@
   "code": "ANT",
   "last_team": "mercedes",
   "last_season": 2026,
-  "skill_pct": -0.181385,
-  "sd_pct": 0.14979,
+  "skill_pct": -0.194909,
+  "sd_pct": 0.151283,
   "years_since_last": 0,
-  "career_dry_races_fitted": 38,
+  "career_dry_races_fitted": 39,
   "first_season": 2025,
   "car_corr_2026": {
-   "albert_park": -0.548964,
-   "shanghai": -0.57527,
-   "suzuka": -0.570369,
-   "miami": -0.56874,
-   "monaco": -0.540494,
-   "catalunya": -0.565687,
-   "red_bull_ring": -0.569662,
-   "silverstone": -0.563829,
-   "spa": -0.436004,
-   "hungaroring": -0.559438,
-   "zandvoort": -0.557908,
-   "monza": -0.537317,
-   "madring": -0.526507,
-   "baku": -0.561213,
-   "marina_bay": -0.552441,
-   "americas": -0.557473,
-   "rodriguez": -0.554758,
-   "vegas": -0.563741
+   "albert_park": -0.553863,
+   "shanghai": -0.580059,
+   "suzuka": -0.575127,
+   "miami": -0.573467,
+   "monaco": -0.545251,
+   "catalunya": -0.57046,
+   "red_bull_ring": -0.574431,
+   "silverstone": -0.568666,
+   "spa": -0.439019,
+   "hungaroring": -0.564057,
+   "zandvoort": -0.562842,
+   "monza": -0.542431,
+   "madring": -0.531738,
+   "baku": -0.566147,
+   "marina_bay": -0.557376,
+   "americas": -0.562407,
+   "rodriguez": -0.559699,
+   "vegas": -0.568623,
+   "losail": -0.534517
   },
-  "wet_extra_pct": 0.286394,
-  "wet_extra_sd": 0.267258,
+  "wet_extra_pct": 0.290108,
+  "wet_extra_sd": 0.266984,
   "wet_races": 3,
   "history": {
    "2025": {
-    "skill_pct": -0.059969,
-    "sd": 0.136169,
+    "skill_pct": -0.065463,
+    "sd": 0.137765,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.181385,
-    "sd": 0.14979,
-    "races": 18
+    "skill_pct": -0.194909,
+    "sd": 0.151283,
+    "races": 19
    }
   }
  },
@@ -1268,39 +1276,40 @@
   "code": "LIN",
   "last_team": "rb",
   "last_season": 2026,
-  "skill_pct": -0.010163,
-  "sd_pct": 0.127565,
+  "skill_pct": 0.021127,
+  "sd_pct": 0.128231,
   "years_since_last": 0,
-  "career_dry_races_fitted": 18,
+  "career_dry_races_fitted": 19,
   "first_season": 2026,
   "car_corr_2026": {
-   "albert_park": -0.472834,
-   "shanghai": -0.460703,
-   "suzuka": -0.476015,
-   "miami": -0.365225,
-   "monaco": -0.454831,
-   "catalunya": -0.433182,
-   "red_bull_ring": -0.469297,
-   "silverstone": -0.468319,
-   "spa": -0.449813,
-   "hungaroring": -0.446122,
-   "zandvoort": -0.393103,
-   "monza": -0.39942,
-   "madring": -0.391081,
-   "baku": -0.477395,
-   "marina_bay": -0.441756,
-   "americas": -0.437359,
-   "rodriguez": -0.463378,
-   "vegas": -0.473297
+   "albert_park": -0.478503,
+   "shanghai": -0.46674,
+   "suzuka": -0.481694,
+   "miami": -0.366476,
+   "monaco": -0.460719,
+   "catalunya": -0.439641,
+   "red_bull_ring": -0.475187,
+   "silverstone": -0.474089,
+   "spa": -0.455855,
+   "hungaroring": -0.45183,
+   "zandvoort": -0.39606,
+   "monza": -0.402308,
+   "madring": -0.393805,
+   "baku": -0.483161,
+   "marina_bay": -0.446978,
+   "americas": -0.443786,
+   "rodriguez": -0.469211,
+   "vegas": -0.478948,
+   "losail": -0.477844
   },
-  "wet_extra_pct": 0.919215,
-  "wet_extra_sd": 0.295069,
+  "wet_extra_pct": 0.881393,
+  "wet_extra_sd": 0.294904,
   "wet_races": 1,
   "history": {
    "2026": {
-    "skill_pct": -0.010163,
-    "sd": 0.127565,
-    "races": 18
+    "skill_pct": 0.021127,
+    "sd": 0.128231,
+    "races": 19
    }
   }
  },
@@ -1309,73 +1318,74 @@
   "code": "RUS",
   "last_team": "mercedes",
   "last_season": 2026,
-  "skill_pct": -0.031706,
-  "sd_pct": 0.14783,
+  "skill_pct": -0.024355,
+  "sd_pct": 0.149365,
   "years_since_last": 0,
-  "career_dry_races_fitted": 148,
+  "career_dry_races_fitted": 149,
   "first_season": 2019,
   "car_corr_2026": {
-   "albert_park": -0.55089,
-   "shanghai": -0.574381,
-   "suzuka": -0.567454,
-   "miami": -0.564215,
-   "monaco": -0.535471,
-   "catalunya": -0.563016,
-   "red_bull_ring": -0.567196,
-   "silverstone": -0.563979,
-   "hungaroring": -0.549135,
-   "zandvoort": -0.56217,
-   "monza": -0.549055,
-   "madring": -0.543751,
-   "baku": -0.565729,
-   "marina_bay": -0.55631,
-   "americas": -0.561685,
-   "rodriguez": -0.559067,
-   "vegas": -0.566006
+   "albert_park": -0.555723,
+   "shanghai": -0.579226,
+   "suzuka": -0.572354,
+   "miami": -0.569154,
+   "monaco": -0.540455,
+   "catalunya": -0.567921,
+   "red_bull_ring": -0.572089,
+   "silverstone": -0.568827,
+   "hungaroring": -0.55421,
+   "zandvoort": -0.566939,
+   "monza": -0.55369,
+   "madring": -0.548274,
+   "baku": -0.570486,
+   "marina_bay": -0.561097,
+   "americas": -0.566455,
+   "rodriguez": -0.56384,
+   "vegas": -0.570807,
+   "losail": -0.51509
   },
-  "wet_extra_pct": -0.475439,
-  "wet_extra_sd": 0.239875,
+  "wet_extra_pct": -0.475889,
+  "wet_extra_sd": 0.23958,
   "wet_races": 11,
   "history": {
    "2019": {
-    "skill_pct": -0.153187,
-    "sd": 0.107039,
+    "skill_pct": -0.152712,
+    "sd": 0.108338,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.112424,
-    "sd": 0.10169,
+    "skill_pct": -0.112225,
+    "sd": 0.102765,
     "races": 15
    },
    "2021": {
-    "skill_pct": -0.084585,
-    "sd": 0.100959,
+    "skill_pct": -0.08457,
+    "sd": 0.101971,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.11636,
-    "sd": 0.10515,
+    "skill_pct": -0.117074,
+    "sd": 0.106205,
     "races": 17
    },
    "2023": {
-    "skill_pct": -0.115554,
-    "sd": 0.110829,
+    "skill_pct": -0.116294,
+    "sd": 0.111962,
     "races": 20
    },
    "2024": {
-    "skill_pct": -0.159453,
-    "sd": 0.114969,
+    "skill_pct": -0.160586,
+    "sd": 0.116149,
     "races": 21
    },
    "2025": {
-    "skill_pct": -0.150931,
-    "sd": 0.130087,
+    "skill_pct": -0.151409,
+    "sd": 0.131574,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.031706,
-    "sd": 0.14783,
-    "races": 17
+    "skill_pct": -0.024355,
+    "sd": 0.149365,
+    "races": 18
    }
   }
  },
@@ -1384,77 +1394,78 @@
   "code": "VER",
   "last_team": "red_bull",
   "last_season": 2026,
-  "skill_pct": -0.861354,
-  "sd_pct": 0.119588,
+  "skill_pct": -0.859951,
+  "sd_pct": 0.120377,
   "years_since_last": 0,
-  "career_dry_races_fitted": 160,
+  "career_dry_races_fitted": 161,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.421791,
-   "shanghai": -0.457122,
-   "suzuka": -0.464485,
-   "miami": -0.350672,
-   "catalunya": -0.427958,
-   "red_bull_ring": -0.442228,
-   "silverstone": -0.448901,
-   "spa": -0.452883,
-   "hungaroring": -0.447336,
-   "monza": -0.395959,
-   "madring": -0.37446,
-   "baku": -0.455098,
-   "marina_bay": -0.458271,
-   "americas": -0.443978,
-   "rodriguez": -0.424559,
-   "vegas": -0.442721
+   "albert_park": -0.42732,
+   "shanghai": -0.462112,
+   "suzuka": -0.469923,
+   "miami": -0.352296,
+   "catalunya": -0.432779,
+   "red_bull_ring": -0.447414,
+   "silverstone": -0.454071,
+   "spa": -0.457738,
+   "hungaroring": -0.45222,
+   "monza": -0.399052,
+   "madring": -0.37772,
+   "baku": -0.460586,
+   "marina_bay": -0.463735,
+   "americas": -0.449254,
+   "rodriguez": -0.430352,
+   "vegas": -0.447501,
+   "losail": -0.438164
   },
-  "wet_extra_pct": 0.441872,
-  "wet_extra_sd": 0.191833,
+  "wet_extra_pct": 0.441271,
+  "wet_extra_sd": 0.19166,
   "wet_races": 14,
   "history": {
    "2018": {
-    "skill_pct": -0.537271,
-    "sd": 0.093864,
+    "skill_pct": -0.5408,
+    "sd": 0.094856,
     "races": 18
    },
    "2019": {
-    "skill_pct": -0.684954,
-    "sd": 0.087807,
+    "skill_pct": -0.688173,
+    "sd": 0.088637,
     "races": 19
    },
    "2020": {
-    "skill_pct": -0.812348,
-    "sd": 0.093842,
+    "skill_pct": -0.815858,
+    "sd": 0.094717,
     "races": 13
    },
    "2021": {
-    "skill_pct": -0.826834,
-    "sd": 0.099627,
+    "skill_pct": -0.829466,
+    "sd": 0.100536,
     "races": 16
    },
    "2022": {
-    "skill_pct": -0.824482,
-    "sd": 0.106681,
+    "skill_pct": -0.826213,
+    "sd": 0.10767,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.83982,
-    "sd": 0.109473,
+    "skill_pct": -0.840847,
+    "sd": 0.110477,
     "races": 20
    },
    "2024": {
-    "skill_pct": -0.87782,
-    "sd": 0.107745,
+    "skill_pct": -0.87848,
+    "sd": 0.108691,
     "races": 20
    },
    "2025": {
-    "skill_pct": -0.893159,
-    "sd": 0.105457,
+    "skill_pct": -0.89355,
+    "sd": 0.106314,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.861354,
-    "sd": 0.119588,
-    "races": 16
+    "skill_pct": -0.859951,
+    "sd": 0.120377,
+    "races": 17
    }
   }
  },
@@ -1463,77 +1474,78 @@
   "code": "STR",
   "last_team": "aston_martin",
   "last_season": 2026,
-  "skill_pct": 0.076911,
-  "sd_pct": 0.162321,
+  "skill_pct": 0.085038,
+  "sd_pct": 0.163576,
   "years_since_last": 0,
-  "career_dry_races_fitted": 159,
+  "career_dry_races_fitted": 160,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.568031,
-   "shanghai": -0.596556,
-   "suzuka": -0.584088,
-   "miami": -0.571177,
-   "monaco": -0.441656,
-   "red_bull_ring": -0.582244,
-   "silverstone": -0.607959,
-   "spa": -0.549507,
-   "hungaroring": -0.584336,
-   "zandvoort": -0.560643,
-   "monza": -0.585941,
-   "madring": -0.579862,
-   "baku": -0.604104,
-   "marina_bay": -0.6078,
-   "americas": -0.604008,
-   "vegas": -0.555363
+   "albert_park": -0.572315,
+   "shanghai": -0.600923,
+   "suzuka": -0.587897,
+   "miami": -0.575575,
+   "monaco": -0.446104,
+   "red_bull_ring": -0.586415,
+   "silverstone": -0.612156,
+   "spa": -0.552916,
+   "hungaroring": -0.588373,
+   "zandvoort": -0.565146,
+   "monza": -0.589915,
+   "madring": -0.583988,
+   "baku": -0.608355,
+   "marina_bay": -0.612013,
+   "americas": -0.608269,
+   "vegas": -0.558593,
+   "losail": -0.601221
   },
-  "wet_extra_pct": -0.61234,
-  "wet_extra_sd": 0.192476,
+  "wet_extra_pct": -0.604773,
+  "wet_extra_sd": 0.192302,
   "wet_races": 12,
   "history": {
    "2018": {
-    "skill_pct": -0.002008,
-    "sd": 0.107791,
+    "skill_pct": -0.003364,
+    "sd": 0.109135,
     "races": 19
    },
    "2019": {
-    "skill_pct": 0.019829,
-    "sd": 0.097655,
+    "skill_pct": 0.017823,
+    "sd": 0.098657,
     "races": 20
    },
    "2020": {
-    "skill_pct": 0.030744,
-    "sd": 0.098298,
+    "skill_pct": 0.028275,
+    "sd": 0.0992,
     "races": 12
    },
    "2021": {
-    "skill_pct": 0.038415,
-    "sd": 0.101405,
+    "skill_pct": 0.035426,
+    "sd": 0.102313,
     "races": 17
    },
    "2022": {
-    "skill_pct": 0.039555,
-    "sd": 0.105726,
+    "skill_pct": 0.03594,
+    "sd": 0.10665,
     "races": 18
    },
    "2023": {
-    "skill_pct": 0.051101,
-    "sd": 0.115913,
+    "skill_pct": 0.046639,
+    "sd": 0.116922,
     "races": 19
    },
    "2024": {
-    "skill_pct": 0.039716,
-    "sd": 0.131919,
+    "skill_pct": 0.035549,
+    "sd": 0.133124,
     "races": 19
    },
    "2025": {
-    "skill_pct": 0.053703,
-    "sd": 0.147037,
+    "skill_pct": 0.052269,
+    "sd": 0.148392,
     "races": 19
    },
    "2026": {
-    "skill_pct": 0.076911,
-    "sd": 0.162321,
-    "races": 16
+    "skill_pct": 0.085038,
+    "sd": 0.163576,
+    "races": 17
    }
   }
  },
@@ -1542,40 +1554,41 @@
   "code": "HAD",
   "last_team": "red_bull",
   "last_season": 2026,
-  "skill_pct": -0.190658,
-  "sd_pct": 0.12566,
+  "skill_pct": -0.217531,
+  "sd_pct": 0.126239,
   "years_since_last": 0,
-  "career_dry_races_fitted": 35,
+  "career_dry_races_fitted": 36,
   "first_season": 2025,
   "car_corr_2026": {
-   "albert_park": -0.43636,
-   "shanghai": -0.446129,
-   "suzuka": -0.468943,
-   "monaco": -0.382831,
-   "catalunya": -0.415616,
-   "red_bull_ring": -0.440652,
-   "silverstone": -0.445674,
-   "spa": -0.437572,
-   "hungaroring": -0.433923,
-   "baku": -0.462609,
-   "marina_bay": -0.464476,
-   "americas": -0.445399,
-   "rodriguez": -0.448199,
-   "vegas": -0.426261
+   "albert_park": -0.440972,
+   "shanghai": -0.451574,
+   "suzuka": -0.473991,
+   "monaco": -0.383863,
+   "catalunya": -0.420961,
+   "red_bull_ring": -0.445784,
+   "silverstone": -0.450877,
+   "spa": -0.443116,
+   "hungaroring": -0.439392,
+   "baku": -0.467544,
+   "marina_bay": -0.469457,
+   "americas": -0.450458,
+   "rodriguez": -0.452582,
+   "vegas": -0.431788,
+   "losail": -0.428849
   },
-  "wet_extra_pct": 0.455212,
-  "wet_extra_sd": 0.190112,
+  "wet_extra_pct": 0.473393,
+  "wet_extra_sd": 0.189941,
   "wet_races": 2,
   "history": {
    "2025": {
-    "skill_pct": -0.168296,
-    "sd": 0.114031,
+    "skill_pct": -0.190273,
+    "sd": 0.114955,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.190658,
-    "sd": 0.12566,
-    "races": 14
+    "skill_pct": -0.217531,
+    "sd": 0.126239,
+    "races": 15
    }
   }
  },
@@ -1584,48 +1597,49 @@
   "code": "BEA",
   "last_team": "haas",
   "last_season": 2026,
-  "skill_pct": -0.115793,
-  "sd_pct": 0.130951,
+  "skill_pct": -0.163622,
+  "sd_pct": 0.128625,
   "years_since_last": 0,
-  "career_dry_races_fitted": 39,
+  "career_dry_races_fitted": 40,
   "first_season": 2024,
   "car_corr_2026": {
-   "albert_park": -0.508255,
-   "shanghai": -0.491292,
-   "suzuka": -0.513803,
-   "miami": -0.51319,
-   "monaco": -0.402799,
-   "catalunya": -0.495783,
-   "red_bull_ring": -0.501534,
-   "silverstone": -0.505944,
-   "spa": -0.509898,
-   "hungaroring": -0.462134,
-   "monza": -0.496904,
-   "madring": -0.467248,
-   "baku": -0.515069,
-   "marina_bay": -0.512159,
-   "americas": -0.501394,
-   "rodriguez": -0.35358,
-   "vegas": -0.350669
+   "albert_park": -0.50133,
+   "shanghai": -0.484396,
+   "suzuka": -0.506824,
+   "miami": -0.506222,
+   "monaco": -0.396979,
+   "catalunya": -0.488871,
+   "red_bull_ring": -0.494668,
+   "silverstone": -0.499044,
+   "spa": -0.502951,
+   "hungaroring": -0.4556,
+   "monza": -0.490019,
+   "madring": -0.460752,
+   "baku": -0.508089,
+   "marina_bay": -0.505204,
+   "americas": -0.494543,
+   "rodriguez": -0.348145,
+   "vegas": -0.385603,
+   "losail": -0.389727
   },
-  "wet_extra_pct": 0.063574,
-  "wet_extra_sd": 0.166138,
+  "wet_extra_pct": 0.084484,
+  "wet_extra_sd": 0.165953,
   "wet_races": 5,
   "history": {
    "2024": {
-    "skill_pct": -0.102196,
-    "sd": 0.124494,
+    "skill_pct": -0.130497,
+    "sd": 0.124554,
     "races": 2
    },
    "2025": {
-    "skill_pct": -0.137164,
-    "sd": 0.12061,
+    "skill_pct": -0.173244,
+    "sd": 0.119627,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.115793,
-    "sd": 0.130951,
-    "races": 17
+    "skill_pct": -0.163622,
+    "sd": 0.128625,
+    "races": 18
    }
   }
  },
@@ -1634,78 +1648,79 @@
   "code": "LEC",
   "last_team": "ferrari",
   "last_season": 2026,
-  "skill_pct": -0.278357,
-  "sd_pct": 0.137702,
+  "skill_pct": -0.283201,
+  "sd_pct": 0.138731,
   "years_since_last": 0,
-  "career_dry_races_fitted": 160,
+  "career_dry_races_fitted": 161,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.514261,
-   "shanghai": -0.538571,
-   "suzuka": -0.513037,
-   "miami": -0.529305,
-   "monaco": -0.48464,
-   "catalunya": -0.515229,
-   "red_bull_ring": -0.502847,
-   "silverstone": -0.510297,
-   "spa": -0.533756,
-   "hungaroring": -0.504861,
-   "zandvoort": -0.514032,
-   "madring": -0.4508,
-   "baku": -0.51695,
-   "marina_bay": -0.528053,
-   "americas": -0.532118,
-   "rodriguez": -0.480409,
-   "vegas": -0.535216
+   "albert_park": -0.518767,
+   "shanghai": -0.543003,
+   "suzuka": -0.517524,
+   "miami": -0.533632,
+   "monaco": -0.489345,
+   "catalunya": -0.519719,
+   "red_bull_ring": -0.507246,
+   "silverstone": -0.51505,
+   "spa": -0.53818,
+   "hungaroring": -0.509262,
+   "zandvoort": -0.518608,
+   "madring": -0.452836,
+   "baku": -0.521626,
+   "marina_bay": -0.532314,
+   "americas": -0.536608,
+   "rodriguez": -0.484808,
+   "vegas": -0.539636,
+   "losail": -0.524473
   },
-  "wet_extra_pct": -0.207384,
-  "wet_extra_sd": 0.231797,
+  "wet_extra_pct": -0.205457,
+  "wet_extra_sd": 0.231494,
   "wet_races": 12,
   "history": {
    "2018": {
-    "skill_pct": -0.207401,
-    "sd": 0.108589,
+    "skill_pct": -0.209377,
+    "sd": 0.109966,
     "races": 18
    },
    "2019": {
-    "skill_pct": -0.22081,
-    "sd": 0.099522,
+    "skill_pct": -0.22318,
+    "sd": 0.100576,
     "races": 19
    },
    "2020": {
-    "skill_pct": -0.337878,
-    "sd": 0.100279,
+    "skill_pct": -0.341832,
+    "sd": 0.101243,
     "races": 13
    },
    "2021": {
-    "skill_pct": -0.346232,
-    "sd": 0.102432,
+    "skill_pct": -0.350577,
+    "sd": 0.103377,
     "races": 16
    },
    "2022": {
-    "skill_pct": -0.363707,
-    "sd": 0.107943,
+    "skill_pct": -0.368583,
+    "sd": 0.10895,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.359536,
-    "sd": 0.110335,
+    "skill_pct": -0.364813,
+    "sd": 0.111342,
     "races": 18
    },
    "2024": {
-    "skill_pct": -0.32764,
-    "sd": 0.109022,
+    "skill_pct": -0.332964,
+    "sd": 0.109956,
     "races": 21
    },
    "2025": {
-    "skill_pct": -0.327767,
-    "sd": 0.119753,
+    "skill_pct": -0.332202,
+    "sd": 0.120827,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.278357,
-    "sd": 0.137702,
-    "races": 17
+    "skill_pct": -0.283201,
+    "sd": 0.138731,
+    "races": 18
    }
   }
  },
@@ -1714,43 +1729,44 @@
   "code": "BOR",
   "last_team": "audi",
   "last_season": 2026,
-  "skill_pct": -0.013804,
-  "sd_pct": 0.15409,
+  "skill_pct": -0.026285,
+  "sd_pct": 0.155496,
   "years_since_last": 0,
-  "career_dry_races_fitted": 35,
+  "career_dry_races_fitted": 36,
   "first_season": 2025,
   "car_corr_2026": {
-   "albert_park": -0.448591,
-   "suzuka": -0.571112,
-   "miami": -0.454416,
-   "monaco": -0.515165,
-   "catalunya": -0.549465,
-   "red_bull_ring": -0.48281,
-   "silverstone": -0.557742,
-   "spa": -0.564562,
-   "hungaroring": -0.566068,
-   "zandvoort": -0.550119,
-   "monza": -0.567287,
-   "madring": -0.573498,
-   "baku": -0.57475,
-   "marina_bay": -0.559977,
-   "americas": -0.570848,
-   "rodriguez": -0.545478,
-   "vegas": -0.531282
+   "albert_park": -0.451345,
+   "suzuka": -0.576434,
+   "miami": -0.45717,
+   "monaco": -0.520151,
+   "catalunya": -0.554983,
+   "red_bull_ring": -0.487752,
+   "silverstone": -0.562521,
+   "spa": -0.569855,
+   "hungaroring": -0.571341,
+   "zandvoort": -0.555739,
+   "monza": -0.572509,
+   "madring": -0.578749,
+   "baku": -0.580012,
+   "marina_bay": -0.565551,
+   "americas": -0.576266,
+   "rodriguez": -0.550316,
+   "vegas": -0.537188,
+   "losail": -0.574221
   },
-  "wet_extra_pct": -1.201234,
-  "wet_extra_sd": 0.196372,
+  "wet_extra_pct": -1.200125,
+  "wet_extra_sd": 0.196197,
   "wet_races": 3,
   "history": {
    "2025": {
-    "skill_pct": -0.030016,
-    "sd": 0.140424,
+    "skill_pct": -0.0365,
+    "sd": 0.142059,
     "races": 18
    },
    "2026": {
-    "skill_pct": -0.013804,
-    "sd": 0.15409,
-    "races": 17
+    "skill_pct": -0.026285,
+    "sd": 0.155496,
+    "races": 18
    }
   }
  },
@@ -1759,53 +1775,54 @@
   "code": "LAW",
   "last_team": "rb",
   "last_season": 2026,
-  "skill_pct": 0.06837,
-  "sd_pct": 0.122001,
+  "skill_pct": 0.039783,
+  "sd_pct": 0.122864,
   "years_since_last": 0,
-  "career_dry_races_fitted": 46,
+  "career_dry_races_fitted": 47,
   "first_season": 2023,
   "car_corr_2026": {
-   "albert_park": -0.465778,
-   "shanghai": -0.465281,
-   "suzuka": -0.468872,
-   "monaco": -0.456017,
-   "catalunya": -0.453202,
-   "red_bull_ring": -0.468776,
-   "silverstone": -0.464581,
-   "spa": -0.455917,
-   "hungaroring": -0.443528,
-   "zandvoort": -0.362096,
-   "monza": -0.395282,
-   "madring": -0.403958,
-   "baku": -0.47256,
-   "marina_bay": -0.426417,
-   "americas": -0.455882,
-   "rodriguez": -0.461951,
-   "vegas": -0.46569
+   "albert_park": -0.47203,
+   "shanghai": -0.471152,
+   "suzuka": -0.475141,
+   "monaco": -0.461955,
+   "catalunya": -0.458511,
+   "red_bull_ring": -0.474828,
+   "silverstone": -0.470719,
+   "spa": -0.461694,
+   "hungaroring": -0.449524,
+   "zandvoort": -0.363893,
+   "monza": -0.398462,
+   "madring": -0.40696,
+   "baku": -0.478768,
+   "marina_bay": -0.432729,
+   "americas": -0.461253,
+   "rodriguez": -0.468002,
+   "vegas": -0.471959,
+   "losail": -0.475978
   },
-  "wet_extra_pct": 0.354152,
-  "wet_extra_sd": 0.170588,
+  "wet_extra_pct": 0.372473,
+  "wet_extra_sd": 0.170404,
   "wet_races": 5,
   "history": {
    "2023": {
-    "skill_pct": 0.098637,
-    "sd": 0.123712,
+    "skill_pct": 0.086799,
+    "sd": 0.125066,
     "races": 4
    },
    "2024": {
-    "skill_pct": 0.08648,
-    "sd": 0.11568,
+    "skill_pct": 0.071023,
+    "sd": 0.116767,
     "races": 5
    },
    "2025": {
-    "skill_pct": 0.087228,
-    "sd": 0.111283,
+    "skill_pct": 0.065773,
+    "sd": 0.112221,
     "races": 20
    },
    "2026": {
-    "skill_pct": 0.06837,
-    "sd": 0.122001,
-    "races": 17
+    "skill_pct": 0.039783,
+    "sd": 0.122864,
+    "races": 18
    }
   }
  },
@@ -1814,73 +1831,74 @@
   "code": "BOT",
   "last_team": "cadillac",
   "last_season": 2026,
-  "skill_pct": 0.27182,
-  "sd_pct": 0.147758,
+  "skill_pct": 0.269281,
+  "sd_pct": 0.148795,
   "years_since_last": 0,
-  "career_dry_races_fitted": 146,
+  "career_dry_races_fitted": 147,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.463927,
-   "shanghai": -0.549918,
-   "suzuka": -0.517195,
-   "miami": -0.46464,
-   "monaco": -0.518256,
-   "catalunya": -0.540154,
-   "silverstone": -0.533716,
-   "spa": -0.46796,
-   "hungaroring": -0.542009,
-   "zandvoort": -0.497313,
-   "monza": -0.500658,
-   "madring": -0.472736,
-   "baku": -0.541323,
-   "marina_bay": -0.535878,
-   "americas": -0.542315,
-   "rodriguez": -0.518882,
-   "vegas": -0.544878
+   "albert_park": -0.467341,
+   "shanghai": -0.554455,
+   "suzuka": -0.522139,
+   "miami": -0.469712,
+   "monaco": -0.522683,
+   "catalunya": -0.544686,
+   "silverstone": -0.5379,
+   "spa": -0.469894,
+   "hungaroring": -0.546588,
+   "zandvoort": -0.501529,
+   "monza": -0.504985,
+   "madring": -0.477295,
+   "baku": -0.54582,
+   "marina_bay": -0.540282,
+   "americas": -0.546723,
+   "rodriguez": -0.523599,
+   "vegas": -0.54944,
+   "losail": -0.442582
   },
-  "wet_extra_pct": 0.591118,
-  "wet_extra_sd": 0.370989,
+  "wet_extra_pct": 0.586231,
+  "wet_extra_sd": 0.370594,
   "wet_races": 10,
   "history": {
    "2018": {
-    "skill_pct": 0.147988,
-    "sd": 0.117916,
+    "skill_pct": 0.147805,
+    "sd": 0.11945,
     "races": 20
    },
    "2019": {
-    "skill_pct": 0.130191,
-    "sd": 0.117082,
+    "skill_pct": 0.129442,
+    "sd": 0.118496,
     "races": 20
    },
    "2020": {
-    "skill_pct": 0.148024,
-    "sd": 0.115344,
+    "skill_pct": 0.147216,
+    "sd": 0.116621,
     "races": 15
    },
    "2021": {
-    "skill_pct": 0.214203,
-    "sd": 0.113342,
+    "skill_pct": 0.214035,
+    "sd": 0.114525,
     "races": 17
    },
    "2022": {
-    "skill_pct": 0.187364,
-    "sd": 0.121241,
+    "skill_pct": 0.186908,
+    "sd": 0.122533,
     "races": 17
    },
    "2023": {
-    "skill_pct": 0.252606,
-    "sd": 0.130306,
+    "skill_pct": 0.25261,
+    "sd": 0.131663,
     "races": 19
    },
    "2024": {
-    "skill_pct": 0.22858,
-    "sd": 0.136244,
+    "skill_pct": 0.227666,
+    "sd": 0.137565,
     "races": 21
    },
    "2026": {
-    "skill_pct": 0.27182,
-    "sd": 0.147758,
-    "races": 17
+    "skill_pct": 0.269281,
+    "sd": 0.148795,
+    "races": 18
    }
   }
  },
@@ -1889,72 +1907,73 @@
   "code": "HUL",
   "last_team": "audi",
   "last_season": 2026,
-  "skill_pct": -0.175619,
-  "sd_pct": 0.152044,
+  "skill_pct": -0.169963,
+  "sd_pct": 0.153511,
   "years_since_last": 0,
-  "career_dry_races_fitted": 115,
+  "career_dry_races_fitted": 116,
   "first_season": 2018,
   "car_corr_2026": {
-   "shanghai": -0.486816,
-   "suzuka": -0.571015,
-   "monaco": -0.503804,
-   "catalunya": -0.555396,
-   "red_bull_ring": -0.472585,
-   "silverstone": -0.538633,
-   "spa": -0.563165,
-   "hungaroring": -0.564049,
-   "zandvoort": -0.559606,
-   "monza": -0.563557,
-   "madring": -0.571074,
-   "baku": -0.572798,
-   "marina_bay": -0.568104,
-   "americas": -0.574066,
-   "rodriguez": -0.528259,
-   "vegas": -0.550658
+   "shanghai": -0.489723,
+   "suzuka": -0.576367,
+   "monaco": -0.509447,
+   "catalunya": -0.560598,
+   "red_bull_ring": -0.47811,
+   "silverstone": -0.544524,
+   "spa": -0.568562,
+   "hungaroring": -0.569462,
+   "zandvoort": -0.564706,
+   "monza": -0.569017,
+   "madring": -0.576489,
+   "baku": -0.578197,
+   "marina_bay": -0.573233,
+   "americas": -0.579322,
+   "rodriguez": -0.534095,
+   "vegas": -0.555487,
+   "losail": -0.569005
   },
-  "wet_extra_pct": -0.274008,
-  "wet_extra_sd": 0.187025,
+  "wet_extra_pct": -0.276792,
+  "wet_extra_sd": 0.186844,
   "wet_races": 8,
   "history": {
    "2018": {
-    "skill_pct": -0.168493,
-    "sd": 0.099067,
+    "skill_pct": -0.172076,
+    "sd": 0.100118,
     "races": 16
    },
    "2019": {
-    "skill_pct": -0.127384,
-    "sd": 0.095456,
+    "skill_pct": -0.130601,
+    "sd": 0.096318,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.101937,
-    "sd": 0.10996,
+    "skill_pct": -0.1042,
+    "sd": 0.110958,
     "races": 2
    },
    "2022": {
-    "skill_pct": -0.123777,
-    "sd": 0.118546,
+    "skill_pct": -0.125429,
+    "sd": 0.11963,
     "races": 2
    },
    "2023": {
-    "skill_pct": -0.156566,
-    "sd": 0.116723,
+    "skill_pct": -0.158127,
+    "sd": 0.117844,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.166478,
-    "sd": 0.12172,
+    "skill_pct": -0.167997,
+    "sd": 0.122955,
     "races": 20
    },
    "2025": {
-    "skill_pct": -0.159673,
-    "sd": 0.134813,
+    "skill_pct": -0.160032,
+    "sd": 0.136327,
     "races": 20
    },
    "2026": {
-    "skill_pct": -0.175619,
-    "sd": 0.152044,
-    "races": 16
+    "skill_pct": -0.169963,
+    "sd": 0.153511,
+    "races": 17
    }
   }
  },
@@ -1963,49 +1982,50 @@
   "code": "COL",
   "last_team": "alpine",
   "last_season": 2026,
-  "skill_pct": 0.00264,
-  "sd_pct": 0.133995,
+  "skill_pct": -0.013129,
+  "sd_pct": 0.134818,
   "years_since_last": 0,
-  "career_dry_races_fitted": 41,
+  "career_dry_races_fitted": 42,
   "first_season": 2024,
   "car_corr_2026": {
-   "albert_park": -0.483905,
-   "shanghai": -0.518909,
-   "suzuka": -0.520196,
-   "miami": -0.437508,
-   "monaco": -0.39745,
-   "catalunya": -0.48816,
-   "red_bull_ring": -0.447076,
-   "silverstone": -0.50184,
-   "spa": -0.513452,
-   "hungaroring": -0.506871,
-   "zandvoort": -0.471881,
-   "monza": -0.513455,
-   "madring": -0.498896,
-   "baku": -0.521115,
-   "marina_bay": -0.520629,
-   "americas": -0.513645,
-   "rodriguez": -0.512804,
-   "vegas": -0.511645
+   "albert_park": -0.487962,
+   "shanghai": -0.522902,
+   "suzuka": -0.524208,
+   "miami": -0.439057,
+   "monaco": -0.402323,
+   "catalunya": -0.492394,
+   "red_bull_ring": -0.450915,
+   "silverstone": -0.505968,
+   "spa": -0.517273,
+   "hungaroring": -0.510883,
+   "zandvoort": -0.47546,
+   "monza": -0.517456,
+   "madring": -0.503123,
+   "baku": -0.525119,
+   "marina_bay": -0.524656,
+   "americas": -0.517634,
+   "rodriguez": -0.516725,
+   "vegas": -0.51565,
+   "losail": -0.504439
   },
-  "wet_extra_pct": 0.389147,
-  "wet_extra_sd": 0.20231,
+  "wet_extra_pct": 0.400657,
+  "wet_extra_sd": 0.202154,
   "wet_races": 2,
   "history": {
    "2024": {
-    "skill_pct": -0.086697,
-    "sd": 0.116249,
+    "skill_pct": -0.096146,
+    "sd": 0.117315,
     "races": 7
    },
    "2025": {
-    "skill_pct": -0.05846,
-    "sd": 0.119066,
+    "skill_pct": -0.070407,
+    "sd": 0.119993,
     "races": 16
    },
    "2026": {
-    "skill_pct": 0.00264,
-    "sd": 0.133995,
-    "races": 18
+    "skill_pct": -0.013129,
+    "sd": 0.134818,
+    "races": 19
    }
   }
  },
@@ -2014,78 +2034,79 @@
   "code": "HAM",
   "last_team": "ferrari",
   "last_season": 2026,
-  "skill_pct": -0.185895,
-  "sd_pct": 0.13802,
+  "skill_pct": -0.187823,
+  "sd_pct": 0.139043,
   "years_since_last": 0,
-  "career_dry_races_fitted": 165,
+  "career_dry_races_fitted": 166,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.517406,
-   "shanghai": -0.538904,
-   "suzuka": -0.515453,
-   "miami": -0.525275,
-   "monaco": -0.497034,
-   "catalunya": -0.517728,
-   "red_bull_ring": -0.502032,
-   "silverstone": -0.523458,
-   "spa": -0.533635,
-   "hungaroring": -0.504081,
-   "zandvoort": -0.519987,
-   "monza": -0.443419,
-   "baku": -0.5269,
-   "marina_bay": -0.521419,
-   "americas": -0.534639,
-   "rodriguez": -0.480929,
-   "vegas": -0.534995
+   "albert_park": -0.521752,
+   "shanghai": -0.543316,
+   "suzuka": -0.519817,
+   "miami": -0.529803,
+   "monaco": -0.501126,
+   "catalunya": -0.52209,
+   "red_bull_ring": -0.506469,
+   "silverstone": -0.527548,
+   "spa": -0.538062,
+   "hungaroring": -0.508519,
+   "zandvoort": -0.524262,
+   "monza": -0.445445,
+   "baku": -0.531073,
+   "marina_bay": -0.526012,
+   "americas": -0.538999,
+   "rodriguez": -0.4853,
+   "vegas": -0.539424,
+   "losail": -0.527777
   },
-  "wet_extra_pct": -0.183482,
-  "wet_extra_sd": 0.233597,
+  "wet_extra_pct": -0.186565,
+  "wet_extra_sd": 0.233298,
   "wet_races": 13,
   "history": {
    "2018": {
-    "skill_pct": -0.164884,
-    "sd": 0.117938,
+    "skill_pct": -0.165864,
+    "sd": 0.119473,
     "races": 20
    },
    "2019": {
-    "skill_pct": -0.147996,
-    "sd": 0.117151,
+    "skill_pct": -0.148534,
+    "sd": 0.118572,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.16411,
-    "sd": 0.115622,
+    "skill_pct": -0.164658,
+    "sd": 0.116927,
     "races": 14
    },
    "2021": {
-    "skill_pct": -0.222991,
-    "sd": 0.109888,
+    "skill_pct": -0.224181,
+    "sd": 0.111051,
     "races": 17
    },
    "2022": {
-    "skill_pct": -0.187038,
-    "sd": 0.107331,
+    "skill_pct": -0.187905,
+    "sd": 0.108401,
     "races": 17
    },
    "2023": {
-    "skill_pct": -0.182487,
-    "sd": 0.110842,
+    "skill_pct": -0.183708,
+    "sd": 0.111963,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.132725,
-    "sd": 0.112846,
+    "skill_pct": -0.133923,
+    "sd": 0.113956,
     "races": 20
    },
    "2025": {
-    "skill_pct": -0.134729,
-    "sd": 0.120721,
+    "skill_pct": -0.136942,
+    "sd": 0.121824,
     "races": 21
    },
    "2026": {
-    "skill_pct": -0.185895,
-    "sd": 0.13802,
-    "races": 17
+    "skill_pct": -0.187823,
+    "sd": 0.139043,
+    "races": 18
    }
   }
  },
@@ -2094,78 +2115,79 @@
   "code": "GAS",
   "last_team": "alpine",
   "last_season": 2026,
-  "skill_pct": -0.314143,
-  "sd_pct": 0.131777,
+  "skill_pct": -0.319789,
+  "sd_pct": 0.132683,
   "years_since_last": 0,
-  "career_dry_races_fitted": 159,
+  "career_dry_races_fitted": 160,
   "first_season": 2018,
   "car_corr_2026": {
-   "albert_park": -0.485736,
-   "shanghai": -0.517378,
-   "suzuka": -0.519458,
-   "monaco": -0.442318,
-   "catalunya": -0.496805,
-   "red_bull_ring": -0.443343,
-   "silverstone": -0.505824,
-   "spa": -0.505111,
-   "hungaroring": -0.506128,
-   "zandvoort": -0.455791,
-   "monza": -0.512268,
-   "madring": -0.506904,
-   "baku": -0.520089,
-   "marina_bay": -0.520488,
-   "americas": -0.511957,
-   "rodriguez": -0.508454,
-   "vegas": -0.510601
+   "albert_park": -0.489742,
+   "shanghai": -0.521481,
+   "suzuka": -0.523542,
+   "monaco": -0.445194,
+   "catalunya": -0.500665,
+   "red_bull_ring": -0.447387,
+   "silverstone": -0.509798,
+   "spa": -0.509369,
+   "hungaroring": -0.510212,
+   "zandvoort": -0.460153,
+   "monza": -0.516363,
+   "madring": -0.510785,
+   "baku": -0.52418,
+   "marina_bay": -0.524559,
+   "americas": -0.516064,
+   "rodriguez": -0.512621,
+   "vegas": -0.514693,
+   "losail": -0.502766
   },
-  "wet_extra_pct": 0.363156,
-  "wet_extra_sd": 0.159616,
+  "wet_extra_pct": 0.371244,
+  "wet_extra_sd": 0.159429,
   "wet_races": 11,
   "history": {
    "2018": {
-    "skill_pct": -0.044252,
-    "sd": 0.104981,
+    "skill_pct": -0.045661,
+    "sd": 0.106265,
     "races": 17
    },
    "2019": {
-    "skill_pct": -0.022578,
-    "sd": 0.091542,
+    "skill_pct": -0.024569,
+    "sd": 0.092446,
     "races": 20
    },
    "2020": {
-    "skill_pct": -0.150398,
-    "sd": 0.09681,
+    "skill_pct": -0.154542,
+    "sd": 0.09778,
     "races": 14
    },
    "2021": {
-    "skill_pct": -0.20112,
-    "sd": 0.096712,
+    "skill_pct": -0.206935,
+    "sd": 0.097641,
     "races": 15
    },
    "2022": {
-    "skill_pct": -0.178858,
-    "sd": 0.09492,
+    "skill_pct": -0.186156,
+    "sd": 0.095732,
     "races": 18
    },
    "2023": {
-    "skill_pct": -0.198557,
-    "sd": 0.096367,
+    "skill_pct": -0.209688,
+    "sd": 0.097003,
     "races": 19
    },
    "2024": {
-    "skill_pct": -0.227743,
-    "sd": 0.100675,
+    "skill_pct": -0.24076,
+    "sd": 0.101249,
     "races": 20
    },
    "2025": {
-    "skill_pct": -0.25322,
-    "sd": 0.112163,
+    "skill_pct": -0.262743,
+    "sd": 0.113026,
     "races": 19
    },
    "2026": {
-    "skill_pct": -0.314143,
-    "sd": 0.131777,
-    "races": 17
+    "skill_pct": -0.319789,
+    "sd": 0.132683,
+    "races": 18
    }
   }
  }
